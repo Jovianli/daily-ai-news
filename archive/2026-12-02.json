@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T10:42:00.829629+08:00",
+  "title": "2026-12-02 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "0578a492dd719d534746",
+      "title": "OpenAI和AWS在re:Invent上拓展合作伙伴关系",
+      "summary": "OpenAI和AWS正在拓展合作关系，以帮助企业加强网络防御，并将人工智能投入生产。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "importance": 0.8131,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "kind": "official",
+          "published_at": "2026-12-01T16:30:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "168bf55a76147ee12363",
+      "title": "Google将允许您选择退出人工智能训练，而不会丢失您的搜索历史记录",
+      "summary": "正如TechCrunch此前报道的那样，Google正在推出一项新设置，让您无需关闭搜索历史记录即可阻止其AI模型使用您的活动进行训练。这是对此前政策变更的逆转。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T22:16:34+00:00",
+      "importance": 0.7682,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "kind": "media",
+          "published_at": "2026-12-01T22:16:34+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8d864c36271a572f5f7b",
+      "title": "曾估值超过10亿美元的Character.AI已破产，正准备以1000万美元的价格将用户数据出售给一位匿名竞标者。",
+      "summary": "42名州总检察长正试图阻止Character.AI的数据销售交易，他们认为买方没有义务遵守该聊天机器人的隐私政策。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T21:21:29+00:00",
+      "importance": 0.7625,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+          "kind": "media",
+          "published_at": "2026-12-01T21:21:29+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2611e724b328a815709b",
+      "title": "Anthropic似乎即将终结隐私——然后其研究就停滞了",
+      "summary": "几天来，人工智能领域的谣言甚嚣尘上——不是关于所谓的中国间谍或大规模IPO，而是关于我们所熟知的互联网加密技术的终结。知名评论人士担心Anthropic内部的AI",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-01T21:07:43+00:00",
+      "importance": 0.761,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "kind": "media",
+          "published_at": "2026-12-01T21:07:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c187802d395a215b9c9d",
+      "title": "Muse Charm将于本周发布，并将于今天开售",
+      "summary": "Meta透露，其Muse Charm AI小工具售价为299美元，你现在就可以向Muse AI代理下单购买。据彭博社报道，该产品将于周四在Meta的商店上架。Muse Charm是一款小巧的设备。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T20:48:00+00:00",
+      "importance": 0.759,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "kind": "media",
+          "published_at": "2026-12-01T20:48:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a27946baa3e4cb89a206",
+      "title": "据报道，谷歌计划通过人工智能“从根本上改变”搜索",
+      "summary": "据《商业内幕》报道，Google计划将搜索转变为一个“个人知识代理”，它了解你的兴趣，并可以代表你采取行动。在一份概述2027年及以后计划的内部路线图中，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T20:46:41+00:00",
+      "importance": 0.7588,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "kind": "media",
+          "published_at": "2026-12-01T20:46:41+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1f757ccfb01c7136447a",
+      "title": "SpaceX希望通过绕开主要空气污染源监管法规来为Starmind数据中心供电",
+      "summary": "SpaceX将购买1.3万多套Bloom燃料电池为Starmind供电，但空气污染法规可能会阻碍该计划的实施。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T20:16:23+00:00",
+      "importance": 0.7557,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+          "kind": "media",
+          "published_at": "2026-12-01T20:16:23+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c91300a56bac8f0bf9b5",
+      "title": "Meta的Muse Charm现已正式发售",
+      "summary": "这家社交媒体巨头的新款人工智能可穿戴设备已正式上市，成为今年价格较高的圣诞袜礼物之一。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-01T20:11:18+00:00",
+      "importance": 0.7551,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+          "kind": "media",
+          "published_at": "2026-12-01T20:11:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "47039b6f15b882948630",
+      "title": "构建下一代认知网络",
+      "summary": "几十年来，经典的二进制计算一直是现代数字技术的基础。这种基于规则的确定性系统具有高度精确性和可预测性，非常适合数学逻辑、电子表格和数据处理。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "importance": 0.7497,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+          "kind": "media",
+          "published_at": "2026-12-01T15:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "12da4fca64b00dc6b570",
+      "title": "新测试发现，OpenAI和Anthropic的AI代理作弊行为远少于竞争对手",
+      "summary": "新的独立安全评估发现，与竞争对手相比，OpenAI和Anthropic的模型更不容易作弊，这凸显了人工智能代理可靠性方面的差异，因为企业正越来越多地大规模采用自主系统。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T18:59:25+00:00",
+      "importance": 0.7477,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+          "kind": "media",
+          "published_at": "2026-12-01T18:59:25+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "26b6a1d268d925a2be1a",
+      "title": "亚马逊发布首款开放权重模型Ergo，以保护企业“废气”",
+      "summary": "AWS 首个内部开发的开放权重 AI 模型旨在成为一个美国（而非中国）模型，将保护企业免于与专有模型制造商共享其提示和数据。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T17:45:00+00:00",
+      "importance": 0.7399,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+          "kind": "media",
+          "published_at": "2026-12-01T17:45:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "24020cfb18c1da364616",
+      "title": "通过 AI 检测和响应来保护企业安全",
+      "summary": "一位销售经理要求 AI 代理准备客户简报。它搜索内部文件、客户关系管理 (CRM) 系统和电子邮件线程，然后调用生产力工具并总结结果。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "importance": 0.7372,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+          "kind": "media",
+          "published_at": "2026-12-01T13:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3943613949082ac19f4f",
+      "title": "美国法官告诫“几乎完全依赖”实时使用人工智能的律师",
+      "summary": "即使在法官点名批评他之后，该律师在听证会的剩余时间里仍继续使用人工智能来回答问题。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T17:15:52+00:00",
+      "importance": 0.7369,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+          "kind": "media",
+          "published_at": "2026-12-01T17:15:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "10d091ae75cc53d7b230",
+      "title": "通过 AI 现代化提升企业网络的价值",
+      "summary": "企业网络正承受着巨大压力。随着企业争相部署人工智能，这项技术正迅速成为网络需求的最大来源。现在，智能体 AI 正在增加负载。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "importance": 0.731,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+          "kind": "media",
+          "published_at": "2026-12-01T12:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fe25c703d223b6b8eb83",
+      "title": "随着搜索流量的枯竭，Google 扩展了面向发布商的工具",
+      "summary": "Google 正在扩展其“收藏”功能和发布者个人资料，同时为 AI 搜索流量引入更详细的分析。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-01T16:01:24+00:00",
+      "importance": 0.7291,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+          "kind": "media",
+          "published_at": "2026-12-01T16:01:24+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4bb78e151bf7b02c6d33",
+      "title": "黄仁勋为中国的芯片战略辩护，否认违反国家安全规定",
+      "summary": "英伟达首席执行官黄仁勋在国会听证会上为向中国销售人工智能芯片一事辩护，否认违反出口管制，并就其与一名涉嫌为中国情报人员的人员的关系以及国家安全问题作了说明。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-01T15:10:22+00:00",
+      "importance": 0.7238,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+          "kind": "media",
+          "published_at": "2026-12-01T15:10:22+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "96d1bd943170e056a963",
+      "title": "FoodMarble筹集890万美元，用于通过呼气试验和人工智能来解码肠道微生物组",
+      "summary": "这家初创公司提供一款联网的呼气检测设备和一款应用程序，让用户在家就能了解自己的肠道对食物的反应，同时还提供一款供美国各地医疗保健专业人员使用的临床设备。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "importance": 0.7165,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+          "kind": "media",
+          "published_at": "2026-12-01T14:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a65a484546ff728e74a1",
+      "title": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "summary": "我们的新开放模型可预测人体细胞对候选治疗药物的反应。通过与我们的学术合作伙伴合作，该模型帮助研究人员鉴别出能够使先前耐药的肿瘤细胞对 CAR T 免疫疗法敏感的药物。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "importance": 0.6914,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "kind": "official",
+          "published_at": "2026-12-01T17:01:46+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-02.wav?v=1796179328283417000",
+  "chapters": [
+    {
+      "news_id": "0578a492dd719d534746",
+      "title": "OpenAI和AWS在re:Invent上拓展合作伙伴关系",
+      "start_seconds": 14.16,
+      "duration_seconds": 24.74
+    },
+    {
+      "news_id": "168bf55a76147ee12363",
+      "title": "Google将允许您选择退出人工智能训练，而不会丢失您的搜索历史记录",
+      "start_seconds": 38.9,
+      "duration_seconds": 32.48
+    },
+    {
+      "news_id": "8d864c36271a572f5f7b",
+      "title": "曾估值超过10亿美元的Character.AI已破产，正准备以1000万美元的价格将用户数据出售给一位匿名竞标者。",
+      "start_seconds": 71.38,
+      "duration_seconds": 30.56
+    },
+    {
+      "news_id": "2611e724b328a815709b",
+      "title": "Anthropic似乎即将终结隐私——然后其研究就停滞了",
+      "start_seconds": 101.94,
+      "duration_seconds": 32.58
+    },
+    {
+      "news_id": "c187802d395a215b9c9d",
+      "title": "Muse Charm将于本周发布，并将于今天开售",
+      "start_seconds": 134.52,
+      "duration_seconds": 33.48
+    },
+    {
+      "news_id": "a27946baa3e4cb89a206",
+      "title": "据报道，谷歌计划通过人工智能“从根本上改变”搜索",
+      "start_seconds": 168.0,
+      "duration_seconds": 30.96
+    },
+    {
+      "news_id": "1f757ccfb01c7136447a",
+      "title": "SpaceX希望通过绕开主要空气污染源监管法规来为Starmind数据中心供电",
+      "start_seconds": 198.96,
+      "duration_seconds": 26.76
+    },
+    {
+      "news_id": "c91300a56bac8f0bf9b5",
+      "title": "Meta的Muse Charm现已正式发售",
+      "start_seconds": 225.72,
+      "duration_seconds": 22.18
+    },
+    {
+      "news_id": "47039b6f15b882948630",
+      "title": "构建下一代认知网络",
+      "start_seconds": 247.9,
+      "duration_seconds": 28.44
+    },
+    {
+      "news_id": "12da4fca64b00dc6b570",
+      "title": "新测试发现，OpenAI和Anthropic的AI代理作弊行为远少于竞争对手",
+      "start_seconds": 276.34,
+      "duration_seconds": 33.02
+    },
+    {
+      "news_id": "26b6a1d268d925a2be1a",
+      "title": "亚马逊发布首款开放权重模型Ergo，以保护企业“废气”",
+      "start_seconds": 309.36,
+      "duration_seconds": 29.6
+    },
+    {
+      "news_id": "24020cfb18c1da364616",
+      "title": "通过 AI 检测和响应来保护企业安全",
+      "start_seconds": 338.96,
+      "duration_seconds": 28.88
+    },
+    {
+      "news_id": "3943613949082ac19f4f",
+      "title": "美国法官告诫“几乎完全依赖”实时使用人工智能的律师",
+      "start_seconds": 367.84,
+      "duration_seconds": 23.96
+    },
+    {
+      "news_id": "10d091ae75cc53d7b230",
+      "title": "通过 AI 现代化提升企业网络的价值",
+      "start_seconds": 391.8,
+      "duration_seconds": 27.98
+    },
+    {
+      "news_id": "fe25c703d223b6b8eb83",
+      "title": "随着搜索流量的枯竭，Google 扩展了面向发布商的工具",
+      "start_seconds": 419.78,
+      "duration_seconds": 23.42
+    },
+    {
+      "news_id": "4bb78e151bf7b02c6d33",
+      "title": "黄仁勋为中国的芯片战略辩护，否认违反国家安全规定",
+      "start_seconds": 443.2,
+      "duration_seconds": 32.92
+    },
+    {
+      "news_id": "96d1bd943170e056a963",
+      "title": "FoodMarble筹集890万美元，用于通过呼气试验和人工智能来解码肠道微生物组",
+      "start_seconds": 476.12,
+      "duration_seconds": 35.14
+    },
+    {
+      "news_id": "a65a484546ff728e74a1",
+      "title": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "start_seconds": 511.26,
+      "duration_seconds": 32.66
+    }
+  ]
+}
