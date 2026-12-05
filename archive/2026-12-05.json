@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:14:21.114352+08:00",
+  "title": "2026-12-05 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "db164f27165d3f6f2d7e",
+      "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在进行，Nvidia将矛头指向了自己的高管。",
+      "summary": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-05T01:29:08+00:00",
+      "importance": 0.7651,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "kind": "media",
+          "published_at": "2026-12-05T01:29:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d60c96e50bc4918675ea",
+      "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "summary": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "importance": 0.7573,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+          "kind": "media",
+          "published_at": "2026-12-05T00:14:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ab09283efa5ed0cec9b6",
+      "title": "关于加密AI末日的传言层出不穷",
+      "summary": "警告变得严峻起来。“不要忽视这一点。不要低估它，”Cloudflare首席执行官Matthew Prince在X上写道。“听说……[比特币]可能已经玩完了，”一条热门的X帖子写道。更先进的加密标准",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T22:09:09+00:00",
+      "importance": 0.7442,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "kind": "media",
+          "published_at": "2026-12-04T22:09:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "650adfef360907d5cf76",
+      "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+      "summary": "OpenAI 在其实验室中邀请独立评估员参与的试点项目已经招致了投诉。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "importance": 0.7373,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+          "kind": "media",
+          "published_at": "2026-12-04T21:02:42+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1d455940003fd12010d4",
+      "title": "硅谷，这是你们的王者吗？",
+      "summary": "你知道，很多人工智能的推动者都告诉我，黄仁勋是一位不可或缺的天才，Nvidia——不，是整个人工智能行业——都离不开他，他能力超群，而且善于谈判。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T19:15:02+00:00",
+      "importance": 0.7261,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "kind": "media",
+          "published_at": "2026-12-04T19:15:02+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "215836d68b7127166b47",
+      "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+      "summary": "唐纳德·特朗普总统目前仍支持正处于困境中的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询后，特朗普对记者表示，他从听证会上了解到，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T18:45:03+00:00",
+      "importance": 0.723,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "kind": "media",
+          "published_at": "2026-12-04T18:45:03+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "94bcc8641b1b8f6ddf04",
+      "title": "OpenAI因气候污染问题遭到人权投诉",
+      "summary": "根据向联合国人权理事会提交的一份新投诉，OpenAI未能防止因耗能型人工智能数据中心对气候变化的影响而导致的“人权侵害”。该投诉称，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T17:44:43+00:00",
+      "importance": 0.7167,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "kind": "media",
+          "published_at": "2026-12-04T17:44:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c2b076fcd4c63414c92a",
+      "title": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+      "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客侵入了其系统。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T17:11:26+00:00",
+      "importance": 0.7132,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "kind": "media",
+          "published_at": "2026-12-04T17:11:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "48f4bde22a126992ec90",
+      "title": "AI视频现在可以重构现实，使人们比以往任何时候都更难分辨什么是真实的",
+      "summary": "AI 生成的视频不是真实的。但是，如果一个视频以真实画面开头，向您展示真实人物，但同时又以虚假的摄像机角度呈现他们，您会有什么感受？在2026年，这不再是一个假设性的想法。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T13:20:48+00:00",
+      "importance": 0.6892,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "kind": "media",
+          "published_at": "2026-12-04T13:20:48+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "01048bd8d003bebf80b5",
+      "title": "人工智能失控的最大障碍是计算成本",
+      "summary": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "importance": 0.687,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+          "kind": "media",
+          "published_at": "2026-12-04T13:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8f8f6c91d5e9bb951bc5",
+      "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
+      "summary": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "importance": 0.6191,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+          "kind": "media",
+          "published_at": "2026-12-04T22:07:35+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cc2b04bff32fdacedc46",
+      "title": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+      "summary": "来自两党的参议员对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "importance": 0.6095,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "kind": "media",
+          "published_at": "2026-12-04T00:35:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7d90f4cce3eee6f5aa96",
+      "title": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+      "summary": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静向司法部移交，以进行可能的刑事起诉。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "importance": 0.6073,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "kind": "media",
+          "published_at": "2026-12-04T00:14:12+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0924b22abc76a465bdcc",
+      "title": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
+      "summary": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T18:52:15+00:00",
+      "importance": 0.5987,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+          "kind": "media",
+          "published_at": "2026-12-04T18:52:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "adf2b8351cf17f13e3d8",
+      "title": "Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险迫在眉睫",
+      "summary": "由Google支持的Emergent和硅谷初创公司Replit正在将Google Ads整合到其AI编码平台中，以帮助用户吸引客户。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "importance": 0.5956,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+          "kind": "media",
+          "published_at": "2026-12-03T22:22:38+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e80007847ac4e2bdf452",
+      "title": "谷歌推出一款用于与人工智能“共同创作”的新游戏制作工具",
+      "summary": "根据一篇博客文章，Google 宣布推出一款名为 Pillowfort 的全新实验性 AI 游戏制作工具，该工具旨在“与 AI 共同创作”。Pillowfort 由 Gemini 4 模型系列提供支持，让人们能够构建……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T21:08:06+00:00",
+      "importance": 0.5879,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "kind": "media",
+          "published_at": "2026-12-03T21:08:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "954a5cab6888cd47b95a",
+      "title": "人工智能领域最重要的指标尚未亮红灯",
+      "summary": "在计算市场评估Nvidia状况之际，备受关注的GPU租赁价格保持稳定。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "importance": 0.5808,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+          "kind": "media",
+          "published_at": "2026-12-03T19:59:55+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "29eed7593d93fa8426fa",
+      "title": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+      "summary": "英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售其芯片，该公司将无法可靠地追踪这些芯片。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "importance": 0.58,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+          "kind": "media",
+          "published_at": "2026-12-03T19:52:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-05.wav?v=1796451269259750600",
+  "chapters": [
+    {
+      "news_id": "db164f27165d3f6f2d7e",
+      "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在进行，Nvidia将矛头指向了自己的高管。",
+      "start_seconds": 14.16,
+      "duration_seconds": 25.08
+    },
+    {
+      "news_id": "d60c96e50bc4918675ea",
+      "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "start_seconds": 39.24,
+      "duration_seconds": 27.56
+    },
+    {
+      "news_id": "ab09283efa5ed0cec9b6",
+      "title": "关于加密AI末日的传言层出不穷",
+      "start_seconds": 66.8,
+      "duration_seconds": 33.54
+    },
+    {
+      "news_id": "650adfef360907d5cf76",
+      "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+      "start_seconds": 100.34,
+      "duration_seconds": 22.56
+    },
+    {
+      "news_id": "1d455940003fd12010d4",
+      "title": "硅谷，这是你们的王者吗？",
+      "start_seconds": 122.9,
+      "duration_seconds": 28.32
+    },
+    {
+      "news_id": "215836d68b7127166b47",
+      "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+      "start_seconds": 151.22,
+      "duration_seconds": 34.28
+    },
+    {
+      "news_id": "94bcc8641b1b8f6ddf04",
+      "title": "OpenAI因气候污染问题遭到人权投诉",
+      "start_seconds": 185.5,
+      "duration_seconds": 27.94
+    },
+    {
+      "news_id": "c2b076fcd4c63414c92a",
+      "title": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+      "start_seconds": 213.44,
+      "duration_seconds": 29.46
+    },
+    {
+      "news_id": "48f4bde22a126992ec90",
+      "title": "AI视频现在可以重构现实，使人们比以往任何时候都更难分辨什么是真实的",
+      "start_seconds": 242.9,
+      "duration_seconds": 38.52
+    },
+    {
+      "news_id": "01048bd8d003bebf80b5",
+      "title": "人工智能失控的最大障碍是计算成本",
+      "start_seconds": 281.42,
+      "duration_seconds": 23.3
+    },
+    {
+      "news_id": "8f8f6c91d5e9bb951bc5",
+      "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
+      "start_seconds": 304.72,
+      "duration_seconds": 25.06
+    },
+    {
+      "news_id": "cc2b04bff32fdacedc46",
+      "title": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+      "start_seconds": 329.78,
+      "duration_seconds": 29.56
+    },
+    {
+      "news_id": "7d90f4cce3eee6f5aa96",
+      "title": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+      "start_seconds": 359.34,
+      "duration_seconds": 26.1
+    },
+    {
+      "news_id": "0924b22abc76a465bdcc",
+      "title": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
+      "start_seconds": 385.44,
+      "duration_seconds": 21.34
+    },
+    {
+      "news_id": "adf2b8351cf17f13e3d8",
+      "title": "Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险迫在眉睫",
+      "start_seconds": 406.78,
+      "duration_seconds": 27.88
+    },
+    {
+      "news_id": "e80007847ac4e2bdf452",
+      "title": "谷歌推出一款用于与人工智能“共同创作”的新游戏制作工具",
+      "start_seconds": 434.66,
+      "duration_seconds": 33.06
+    },
+    {
+      "news_id": "954a5cab6888cd47b95a",
+      "title": "人工智能领域最重要的指标尚未亮红灯",
+      "start_seconds": 467.72,
+      "duration_seconds": 20.92
+    },
+    {
+      "news_id": "29eed7593d93fa8426fa",
+      "title": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+      "start_seconds": 488.64,
+      "duration_seconds": 27.16
+    }
+  ]
+}
