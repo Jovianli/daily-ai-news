@@ -1,462 +1,462 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:16:52.506151+08:00",
-  "title": "2026-12-14 AI 新闻",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:28:15.180825+08:00",
+  "title": "2026-12-15 AI 新闻",
   "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
   "items": [
     {
-      "id": "caef79540627ec14a874",
-      "title": "Claude用户最迫切的需求是人工智能安全性",
-      "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对公司的期望。",
-      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
-      "category": "政策与安全",
-      "published_at": "2026-12-13T19:33:17+00:00",
-      "importance": 0.7286,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-          "kind": "media",
-          "published_at": "2026-12-13T19:33:17+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "be0d035cc46cc8586382",
-      "title": "在互联网上流传的AI维京人滑雪视频还有更多内容",
-      "summary": "这些视频呼应了极右翼政治运动中常见的维京主题意象。",
+      "id": "974ad9b2839a5e5f6e74",
+      "title": "OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜",
+      "summary": "在节日工坊中探索 OpenAI 和 NORAD 的三项节日活动。为小精灵打扮，设计您自己的玩具，或者为经典节日故事增添您自己的创意。",
       "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
       "category": "模型与产品",
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "importance": 0.7064,
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "importance": 0.8243,
       "sources": [
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-          "kind": "media",
-          "published_at": "2026-12-13T16:00:00+00:00",
-          "primary": false
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "kind": "official",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "primary": true
         }
       ],
       "follow_up_to": null
     },
     {
-      "id": "3651c963154d2b1618d8",
-      "title": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
-      "summary": "研究人员发现了一种不寻常的工具，该工具可以帮助应对由人工智能驱动的网络攻击日益加剧的威胁。",
+      "id": "07658956d3a447949aaa",
+      "title": "保险是解决之道吗？",
+      "summary": "Dean Ball探讨了保险公司如何利用独立评估来为研究实验室内部失去对前沿人工智能代理的控制的风险定价。",
       "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
       "category": "研究与开源",
-      "published_at": "2026-12-13T15:00:00+00:00",
-      "importance": 0.7001,
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "importance": 0.8118,
       "sources": [
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-          "kind": "media",
-          "published_at": "2026-12-13T15:00:00+00:00",
-          "primary": false
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "kind": "official",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "primary": true
         }
       ],
       "follow_up_to": null
     },
     {
-      "id": "19160af9e800082fcf8d",
-      "title": "2027年，苹果可能会推出智能眼镜和多款iPhone",
-      "summary": "苹果将以一系列新产品来庆祝iPhone问世20周年。",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-13T21:51:05+00:00",
-      "importance": 0.6179,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-          "kind": "media",
-          "published_at": "2026-12-13T21:51:05+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "0ab8e065042d92dc36e7",
-      "title": "Show HN：AI Slop Machine，一款讽刺的浏览器点击游戏",
-      "summary": "AI Slop Machine是一款简短的增量游戏，讲述了一个微小的人工智能实验室从零发展到登月的故事。在我之后，轮到你来创建“垃圾”了，点击提示按钮，尝试创建最好的“垃圾”模型……太“垃圾”了！我想要",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T05:38:02+00:00",
-      "importance": 0.6016,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://ai-slop-machine.pages.dev",
-          "kind": "social",
-          "published_at": "2026-12-14T05:38:02+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "9d72a8f1359420290198",
-      "title": "由人工智能生成的蝙蝠侠主题视频酷毙了",
-      "summary": "文章网址：https://www.youtube.com/watch?v=QtYaN5FlaOI评论网址：https://news.ycombinator.com/item?id=50885681积分：1 # 评论：1",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T05:26:29+00:00",
-      "importance": 0.6004,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.youtube.com/watch?v=QtYaN5FlaOI",
-          "kind": "social",
-          "published_at": "2026-12-14T05:26:29+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "a4186c9178b592b72d17",
-      "title": "Show HN：Planckstar Agents – 可在3D中打开的AI代理记忆",
-      "summary": "文章网址：https://agent.planckstar.com评论网址：https://news.ycombinator.com/item?id=50885656积分：1 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T05:23:39+00:00",
-      "importance": 0.6001,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://agent.planckstar.com",
-          "kind": "social",
-          "published_at": "2026-12-14T05:23:39+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "80102ecd29c89d6fbf8b",
-      "title": "构建个人 AI 管道以翻译漫画",
-      "summary": "文章网址： https://kana.haicon.moe/ 评论网址： https://news.ycombinator.com/item?id=50885452 得分： 1 # 评论数： 0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T04:58:43+00:00",
-      "importance": 0.5975,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://kana.haicon.moe",
-          "kind": "social",
-          "published_at": "2026-12-14T04:58:43+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "9b9e420c2d83ec78834e",
-      "title": "自主人工智能科学家的陷阱",
-      "summary": "文章网址：https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/ 评论网址：https://news.ycombinator.com/item?id=50885426 点赞数：2 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T04:54:56+00:00",
-      "importance": 0.5971,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820",
-          "kind": "social",
-          "published_at": "2026-12-14T04:54:56+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "8fce47d8d416b93d6901",
-      "title": "Anthropic表示“我们不知道”人工智能模型是如何运作的",
-      "summary": "文章网址：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo评论网址：https://news.ycombinator.com/item?id=50885355积分：3 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T04:46:55+00:00",
-      "importance": 0.5962,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-          "kind": "social",
-          "published_at": "2026-12-14T04:46:55+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "25f82994d9cbd8b3e049",
-      "title": "人工智能破坏了网络安全——它能修复吗？[视频]",
-      "summary": "文章网址：https://www.youtube.com/watch?v=AwqbYqltMbI评论网址：https://news.ycombinator.com/item?id=50884943积分：1 # 评论数：0",
-      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
-      "category": "政策与安全",
-      "published_at": "2026-12-14T03:53:18+00:00",
-      "importance": 0.5907,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
-          "kind": "social",
-          "published_at": "2026-12-14T03:53:18+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "a38c1b8eb0a3bd36f761",
-      "title": "印度的AI热潮离不开一条光纤",
-      "summary": "文章网址： https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand评论网址： https://news.ycombinator.com/item?id=50884869积分： 1 # 评论数： 0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T03:44:06+00:00",
-      "importance": 0.5897,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand",
-          "kind": "social",
-          "published_at": "2026-12-14T03:44:06+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "caa463911f2c730a47e5",
-      "title": "末日——11个月后，人工智能的进步将引发连锁反应",
-      "summary": "文章网址： https://foomsday.com/评论网址： https://news.ycombinator.com/item?id=50884846积分： 2评论数： 2",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T03:41:52+00:00",
-      "importance": 0.5895,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://foomsday.com",
-          "kind": "social",
-          "published_at": "2026-12-14T03:41:52+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "f95c27d3864091cdf6e8",
-      "title": "现代人工智能系统简史",
-      "summary": "文章网址： https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems 评论网址： https://news.ycombinator.com/item?id=50884843 点赞数：1 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T03:41:06+00:00",
-      "importance": 0.5894,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
-          "kind": "social",
-          "published_at": "2026-12-14T03:41:06+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "1b19df867ae79864a9b6",
-      "title": "Openbrowser-AI 在不到 1 分钟的时间内通关了《我不是机器人》游戏的全部 48 个关卡",
-      "summary": "文章网址：https://docs.openbrowser.me/blog/not-a-robot-speedrun评论网址：https://news.ycombinator.com/item?id=50884766积分：2 # 评论：2",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T03:29:33+00:00",
-      "importance": 0.5882,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://docs.openbrowser.me/blog/not-a-robot-speedrun",
-          "kind": "social",
-          "published_at": "2026-12-14T03:29:33+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "22ad6da6216a8279c3c8",
-      "title": "Show HN：Agentscm.ai – 减少CI/CD的代理返工和Runner分钟数",
-      "summary": "文章网址： https://agentscm.ai/ 评论网址： https://news.ycombinator.com/item?id=50884737 得分：3 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-14T03:26:16+00:00",
-      "importance": 0.5878,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://agentscm.ai",
-          "kind": "social",
-          "published_at": "2026-12-14T03:26:16+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "e3d1e773220085d6be1a",
-      "title": "用于 AI 代理的纯 Rust 3D 建模引擎",
-      "summary": "文章网址：https://github.com/wrong-nebula/sculta评论网址：https://news.ycombinator.com/item?id=50884637积分：1 # 评论数：0",
+      "id": "062ab09e0119b326dbd6",
+      "title": "在超智能时代保留人类的理解力",
+      "summary": "OpenAI概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为何其不会追求完全的递归自我改进。",
       "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
       "category": "研究与开源",
-      "published_at": "2026-12-14T03:13:59+00:00",
-      "importance": 0.5866,
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "importance": 0.7743,
       "sources": [
         {
-          "name": "Hacker News AI",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "kind": "social",
-          "published_at": "2026-12-14T03:13:59+00:00",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "kind": "official",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能的建设“资金充足”，直至2030年。",
+      "summary": "尽管如此，甲骨文的剩余履约义务仍表明了资本支出与收入之间的差距。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "importance": 0.7732,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "kind": "media",
+          "published_at": "2026-12-15T00:46:47+00:00",
           "primary": false
         }
       ],
       "follow_up_to": null
     },
     {
-      "id": "3255775826c7efe814b6",
-      "title": "人工智能只是数字塑料",
-      "summary": "文章网址：https://hassanshaikley.com/digital-plastic/评论网址：https://news.ycombinator.com/item?id=50884557积分：5 # 评论：1",
+      "id": "fa0d3ef09ce9df110f0c",
+      "title": "人工智能克隆经济",
+      "summary": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。10月份，我与半退休的Brian Michel进行了一次愉快但令人不安的通话。",
       "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
       "category": "模型与产品",
-      "published_at": "2026-12-14T03:04:46+00:00",
-      "importance": 0.5856,
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "importance": 0.7587,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+          "kind": "media",
+          "published_at": "2026-12-14T18:07:49+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a9c456a3b56e835a632b",
+      "title": "AI 粉丝电影不具备其低成本前作的人文魅力",
+      "summary": "今年大多数像《奥德修斯：陨落》这样的大型AI“电影”都只是对影院大片的拙劣模仿。这些作品都很粗糙，但您可以看到创作者是如何试图模仿专业电影的观感。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T20:44:15+00:00",
+      "importance": 0.748,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "kind": "media",
+          "published_at": "2026-12-14T20:44:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3d2aa9220e1a9c062738",
+      "title": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
+      "summary": "Perplexity 向企业人工智能的转型正在取得成效。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "importance": 0.7477,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+          "kind": "media",
+          "published_at": "2026-12-14T20:41:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2ee69351b67c683479d9",
+      "title": "OpenAI的Skydive提供高速语音控制的计算机使用体验",
+      "summary": "Skydive 让您能够直接与 OpenAI 的模型对话，从而控制您的计算机。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "importance": 0.7411,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "kind": "media",
+          "published_at": "2026-12-14T19:38:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "29af788cd2ea3f59e35a",
+      "title": "OpenAI声称，ChatGPT使用您的电脑的速度将比您使用Skydive的速度更快",
+      "summary": "OpenAI 正在对 ChatGPT 的 macOS 桌面应用程序进行重大升级，并表示现在该应用程序可以控制您的电脑，以“比人类所需时间短得多”的速度完成任务。它将这种更快的界面称为Skydiv。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:34:24+00:00",
+      "importance": 0.7407,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "kind": "media",
+          "published_at": "2026-12-14T19:34:24+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9828bdc533d4108b0a46",
+      "title": "苹果表示，Siri 摘要和实时回放功能不会随其最新软件更新一同发布",
+      "summary": "苹果表示，它正在继续完善其音频智能功能，同时在其应用程序和设备中推出新的Siri人工智能工具。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:32:28+00:00",
+      "importance": 0.7405,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+          "kind": "media",
+          "published_at": "2026-12-14T19:32:28+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b51abb30b89b27d7dfcf",
+      "title": "苹果iOS 27.3更新扩展了Siri AI功能",
+      "summary": "苹果刚刚发布了iOS 27.3，为Siri AI引入了更多功能，并对iPhone上的Safari、健康和Apple TV应用进行了额外更新。这是自苹果推出……以来的又一次重大软件更新。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T18:32:19+00:00",
+      "importance": 0.7342,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "kind": "media",
+          "published_at": "2026-12-14T18:32:19+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a8f9f6b7470cac8adbd5",
+      "title": "苹果首席运营官约翰·特努斯表示，他“每天都会多次”使用人工智能，而不仅仅是Siri。",
+      "summary": "如果你问约翰·特努斯（John Ternus），苹果在人工智能方面并不“被动”——它只是不想“为了技术而推出技术”。苹果公司在推出人工智能功能方面的缓慢步伐是其新任首席执行官面临的最大问题之一。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T17:37:01+00:00",
+      "importance": 0.7284,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+          "kind": "media",
+          "published_at": "2026-12-14T17:37:01+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a169ae359371af10b98f",
+      "title": "Gemini AI 正在进行一次类似 Muse 的自主性改造",
+      "summary": "Google 正在对 Gemini 进行重大升级，使其在外观和功能上更像 Meta 的 Muse 等热门 AI 代理。谷歌在这里有点在追赶。虽然可以说，Google凭借令人印象深刻的……在AI代理方面胜过了Meta，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T16:49:08+00:00",
+      "importance": 0.7235,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "kind": "media",
+          "published_at": "2026-12-14T16:49:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "34e3f7bbc21577ad158e",
+      "title": "出版商称，Meta计划开展图书扫描业务，以便利用数百万册图书来训练人工智能",
+      "summary": "据一位代表称，Meta在训练其人工智能模型时，通过购买数百万册实体书籍并使用工业扫描仪进行扫描（在此过程中可能会将书籍损毁），旨在避免书籍盗版问题。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-14T15:40:17+00:00",
+      "importance": 0.7163,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "kind": "media",
+          "published_at": "2026-12-14T15:40:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "145f5dd3b2f3ae577dae",
+      "title": "OpenAI的新用水量和用电量数据没有反映出整体情况",
+      "summary": "OpenAI正在以芝麻粒和观看电视的秒数来衡量其环境影响，而不是以数据中心对社区的实际影响来衡量。在tokenizer.net本周发布的一份新技术报告和博客文章中，OpenAI披露了",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T15:16:47+00:00",
+      "importance": 0.7138,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "kind": "media",
+          "published_at": "2026-12-14T15:16:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4d2081e7300d2add1478",
+      "title": "Stack Overflow 的老板坚称它并没有走向消亡",
+      "summary": "今天，我将与 Stack Overflow 首席执行官 Prashanth Chandrasekar 进行对话。这是 Prasanth 第三次参加我们的节目，可以说，我们关于 Stack Overflow 是什么以及面向哪些群体的讨论发生了翻天覆地的变化。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T15:05:50+00:00",
+      "importance": 0.7127,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+          "kind": "media",
+          "published_at": "2026-12-14T15:05:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "295fb28d665ddc086ced",
+      "title": "医生每小时可赚取500美元，用于创建自己的AI克隆体",
+      "summary": "制药公司每年向医生支付数十亿美元用于市场调研，试图了解他们为何以当前的方式开具处方，但一批初创公司正押注于一种更便宜、更快捷的方法：",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "importance": 0.7078,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+          "kind": "media",
+          "published_at": "2026-12-14T10:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "709e318d336d5960c8de",
+      "title": "伦敦抗议者呼吁对人工智能隐私进行公共监管",
+      "summary": "文章网址：https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands评论网址：https://news.ycombinator.com/item?id=50900339积分：2 # 评论数：1",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-15T02:55:26+00:00",
+      "importance": 0.5966,
       "sources": [
         {
           "name": "Hacker News AI",
-          "url": "https://hassanshaikley.com/digital-plastic",
+          "url": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
           "kind": "social",
-          "published_at": "2026-12-14T03:04:46+00:00",
+          "published_at": "2026-12-15T02:55:26+00:00",
           "primary": false
         }
       ],
       "follow_up_to": null
     }
   ],
-  "audio_url": "audio/2026-12-14.wav?v=1797229020083868900",
+  "audio_url": "audio/2026-12-15.wav?v=1797308902941669200",
   "chapters": [
     {
-      "news_id": "caef79540627ec14a874",
-      "title": "Claude用户最迫切的需求是人工智能安全性",
+      "news_id": "974ad9b2839a5e5f6e74",
+      "title": "OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜",
       "start_seconds": 14.16,
-      "duration_seconds": 24.2
+      "duration_seconds": 30.6
     },
     {
-      "news_id": "be0d035cc46cc8586382",
-      "title": "在互联网上流传的AI维京人滑雪视频还有更多内容",
-      "start_seconds": 38.36,
-      "duration_seconds": 20.02
+      "news_id": "07658956d3a447949aaa",
+      "title": "保险是解决之道吗？",
+      "start_seconds": 44.76,
+      "duration_seconds": 22.24
     },
     {
-      "news_id": "3651c963154d2b1618d8",
-      "title": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
-      "start_seconds": 58.38,
-      "duration_seconds": 27.12
+      "news_id": "062ab09e0119b326dbd6",
+      "title": "在超智能时代保留人类的理解力",
+      "start_seconds": 67.0,
+      "duration_seconds": 23.98
     },
     {
-      "news_id": "19160af9e800082fcf8d",
-      "title": "2027年，苹果可能会推出智能眼镜和多款iPhone",
-      "start_seconds": 85.5,
-      "duration_seconds": 20.34
+      "news_id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能的建设“资金充足”，直至2030年。",
+      "start_seconds": 90.98,
+      "duration_seconds": 25.64
     },
     {
-      "news_id": "0ab8e065042d92dc36e7",
-      "title": "Show HN：AI Slop Machine，一款讽刺的浏览器点击游戏",
-      "start_seconds": 105.84,
-      "duration_seconds": 36.86
+      "news_id": "fa0d3ef09ce9df110f0c",
+      "title": "人工智能克隆经济",
+      "start_seconds": 116.62,
+      "duration_seconds": 31.42
     },
     {
-      "news_id": "9d72a8f1359420290198",
-      "title": "由人工智能生成的蝙蝠侠主题视频酷毙了",
-      "start_seconds": 142.7,
-      "duration_seconds": 36.08
+      "news_id": "a9c456a3b56e835a632b",
+      "title": "AI 粉丝电影不具备其低成本前作的人文魅力",
+      "start_seconds": 148.04,
+      "duration_seconds": 30.06
     },
     {
-      "news_id": "a4186c9178b592b72d17",
-      "title": "Show HN：Planckstar Agents – 可在3D中打开的AI代理记忆",
-      "start_seconds": 178.78,
-      "duration_seconds": 33.86
+      "news_id": "3d2aa9220e1a9c062738",
+      "title": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
+      "start_seconds": 178.1,
+      "duration_seconds": 19.68
     },
     {
-      "news_id": "80102ecd29c89d6fbf8b",
-      "title": "构建个人 AI 管道以翻译漫画",
-      "start_seconds": 212.64,
-      "duration_seconds": 31.68
+      "news_id": "2ee69351b67c683479d9",
+      "title": "OpenAI的Skydive提供高速语音控制的计算机使用体验",
+      "start_seconds": 197.78,
+      "duration_seconds": 21.48
     },
     {
-      "news_id": "9b9e420c2d83ec78834e",
-      "title": "自主人工智能科学家的陷阱",
-      "start_seconds": 244.32,
-      "duration_seconds": 37.34
+      "news_id": "29af788cd2ea3f59e35a",
+      "title": "OpenAI声称，ChatGPT使用您的电脑的速度将比您使用Skydive的速度更快",
+      "start_seconds": 219.26,
+      "duration_seconds": 35.74
     },
     {
-      "news_id": "8fce47d8d416b93d6901",
-      "title": "Anthropic表示“我们不知道”人工智能模型是如何运作的",
-      "start_seconds": 281.66,
-      "duration_seconds": 38.28
+      "news_id": "9828bdc533d4108b0a46",
+      "title": "苹果表示，Siri 摘要和实时回放功能不会随其最新软件更新一同发布",
+      "start_seconds": 255.0,
+      "duration_seconds": 27.5
     },
     {
-      "news_id": "25f82994d9cbd8b3e049",
-      "title": "人工智能破坏了网络安全——它能修复吗？[视频]",
-      "start_seconds": 319.94,
-      "duration_seconds": 37.22
+      "news_id": "b51abb30b89b27d7dfcf",
+      "title": "苹果iOS 27.3更新扩展了Siri AI功能",
+      "start_seconds": 282.5,
+      "duration_seconds": 32.92
     },
     {
-      "news_id": "a38c1b8eb0a3bd36f761",
-      "title": "印度的AI热潮离不开一条光纤",
-      "start_seconds": 357.16,
-      "duration_seconds": 38.44
+      "news_id": "a8f9f6b7470cac8adbd5",
+      "title": "苹果首席运营官约翰·特努斯表示，他“每天都会多次”使用人工智能，而不仅仅是Siri。",
+      "start_seconds": 315.42,
+      "duration_seconds": 37.52
     },
     {
-      "news_id": "caa463911f2c730a47e5",
-      "title": "末日——11个月后，人工智能的进步将引发连锁反应",
-      "start_seconds": 395.6,
-      "duration_seconds": 33.04
+      "news_id": "a169ae359371af10b98f",
+      "title": "Gemini AI 正在进行一次类似 Muse 的自主性改造",
+      "start_seconds": 352.94,
+      "duration_seconds": 33.64
     },
     {
-      "news_id": "f95c27d3864091cdf6e8",
-      "title": "现代人工智能系统简史",
-      "start_seconds": 428.64,
-      "duration_seconds": 38.56
+      "news_id": "34e3f7bbc21577ad158e",
+      "title": "出版商称，Meta计划开展图书扫描业务，以便利用数百万册图书来训练人工智能",
+      "start_seconds": 386.58,
+      "duration_seconds": 34.5
     },
     {
-      "news_id": "1b19df867ae79864a9b6",
-      "title": "Openbrowser-AI 在不到 1 分钟的时间内通关了《我不是机器人》游戏的全部 48 个关卡",
-      "start_seconds": 467.2,
-      "duration_seconds": 40.3
+      "news_id": "145f5dd3b2f3ae577dae",
+      "title": "OpenAI的新用水量和用电量数据没有反映出整体情况",
+      "start_seconds": 421.08,
+      "duration_seconds": 33.56
     },
     {
-      "news_id": "22ad6da6216a8279c3c8",
-      "title": "Show HN：Agentscm.ai – 减少CI/CD的代理返工和Runner分钟数",
-      "start_seconds": 507.5,
-      "duration_seconds": 34.44
+      "news_id": "4d2081e7300d2add1478",
+      "title": "Stack Overflow 的老板坚称它并没有走向消亡",
+      "start_seconds": 454.64,
+      "duration_seconds": 32.76
     },
     {
-      "news_id": "e3d1e773220085d6be1a",
-      "title": "用于 AI 代理的纯 Rust 3D 建模引擎",
-      "start_seconds": 541.94,
-      "duration_seconds": 34.28
+      "news_id": "295fb28d665ddc086ced",
+      "title": "医生每小时可赚取500美元，用于创建自己的AI克隆体",
+      "start_seconds": 487.4,
+      "duration_seconds": 31.04
     },
     {
-      "news_id": "3255775826c7efe814b6",
-      "title": "人工智能只是数字塑料",
-      "start_seconds": 576.22,
-      "duration_seconds": 32.4
+      "news_id": "709e318d336d5960c8de",
+      "title": "伦敦抗议者呼吁对人工智能隐私进行公共监管",
+      "start_seconds": 518.44,
+      "duration_seconds": 47.14
     }
   ]
 }
