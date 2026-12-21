@@ -1,43 +1,328 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T15:08:52.250528+08:00",
-  "title": "2026-12-20 AI 新闻",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:58:19.395148+08:00",
+  "title": "2026-12-21 AI 新闻",
   "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
   "items": [
     {
-      "id": "a077186f78fc98deaefc",
-      "title": "人工智能进步的一年，反弹加剧的一年",
-      "summary": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。今年是人工智能从聊天机器人发展到生成式人工智能的一年。",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-20T00:06:08+00:00",
-      "importance": 0.752,
+      "id": "07e44abd1b4fe77c2225",
+      "title": "OpenAI 表示，一款实验性人工智能模型意外地“培养”出了一位“女儿”，并写下了诗歌。",
+      "summary": "在OpenAI的一个项目黑进了Hugging Face和其他公司之后，该公司对测试人工智能模型的安全控制进行了全面整改。几个月后，该公司于周日晚间表示，另一个实验性内部模型EIM1“被误解为”比GPT-4更强大”。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-21T02:08:49+00:00",
+      "importance": 0.7662,
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
           "kind": "media",
-          "published_at": "2026-12-20T00:06:08+00:00",
+          "published_at": "2026-12-21T02:08:49+00:00",
           "primary": false
         }
       ],
       "follow_up_to": null
     },
     {
-      "id": "ab0fb5c294ff6c6542bd",
-      "title": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
-      "summary": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+      "id": "6533b85e72a4e38066c0",
+      "title": "在印度，得益于人工智能的推动，占星应用已经超过了约会应用。",
+      "summary": "1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。",
       "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
       "category": "模型与产品",
-      "published_at": "2026-12-19T20:43:28+00:00",
-      "importance": 0.7308,
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "importance": 0.759,
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
           "kind": "media",
-          "published_at": "2026-12-19T20:43:28+00:00",
+          "published_at": "2026-12-21T01:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a077186f78fc98deaefc",
+      "title": "人工智能进步的一年，反弹加剧的一年",
+      "summary": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。今年是人工智能从聊天机器人发展到生成式人工智能的一年。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T23:34:02+00:00",
+      "importance": 0.7501,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "kind": "media",
+          "published_at": "2026-12-20T23:34:02+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0862516e6ecb2380dda2",
+      "title": "《沙丘》导演表示“电影中没有人工智能”",
+      "summary": "“如果它取代了人类的创造力，那就出问题了。”",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "importance": 0.7391,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+          "kind": "media",
+          "published_at": "2026-12-20T21:48:42+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "030052648d12f39bad95",
+      "title": "蒂莫西·查拉梅在《周六夜现场》的结尾呼吁建立人工智能防护机制",
+      "summary": "蒂莫西·查拉梅在第四次主持《周六夜现场》时，以一句脏话和一个对人工智能行业的呼吁结束了节目。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "importance": 0.7118,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "kind": "media",
+          "published_at": "2026-12-20T17:26:34+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9fbc684402e294246fcf",
+      "title": "a16z的Martin Casado在人工智能领域取得了如此大的成功，他正在打造自己的“西部世界”",
+      "summary": "Martin Casado 对人工智能的投入可谓倾其所有，他正在打造一个灵感源自《西部世界》的持久性世界，他还将自己的房子交给了 Grokbot，让它打造一个“怪咖科学”之家。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "importance": 0.7038,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "kind": "media",
+          "published_at": "2026-12-20T16:10:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8eb530568dbecf8eab5c",
+      "title": "OpenAI声称已解决了数学领域的另一项著名千禧年大奖难题",
+      "summary": "OpenAI表示，它已经解决了数学中最棘手的未决问题之一，克服了数十年来让世界上一些最优秀的数学家都束手无策的难题。如果得到证实，这将成为一系列不断增加的……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T11:59:15+00:00",
+      "importance": 0.6777,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "kind": "media",
+          "published_at": "2026-12-20T11:59:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "998e9911033b9622b49a",
+      "title": "美国参议院通过新的芯片出口管制法案",
+      "summary": "众议院可能在周一审议该法案。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "importance": 0.6096,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "kind": "media",
+          "published_at": "2026-12-20T21:05:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8c08bf7094723345d1aa",
+      "title": "现在，人工智能代理可以帮我们进行圣诞购物。但我们能信任它们吗？",
+      "summary": "文章网址：https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176评论网址：https://news.ycombinator.com/item?id=50986329积分：4 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T05:53:08+00:00",
+      "importance": 0.5996,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+          "kind": "social",
+          "published_at": "2026-12-21T05:53:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "00cc28e5535f16af08fd",
+      "title": "反草率AI游戏开发的又一次尝试",
+      "summary": "文章网址：https://tinycrab.itch.io/terminal-game-mood/devlog/1888239/another-experiment-in-anti-sloppy-ai-game-development评论网址：https://news.ycombinator.com/item?id=50986296积分：2 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T05:50:00+00:00",
+      "importance": 0.5992,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://tinycrab.itch.io/terminal-game-mood/devlog/1888239/another-experiment-in-anti-sloppy-ai-game-development",
+          "kind": "social",
+          "published_at": "2026-12-21T05:50:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3500ce389c47feee8fb2",
+      "title": "中国人工智能行业情绪低迷",
+      "summary": "文章网址：https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd评论网址：https://news.ycombinator.com/item?id=50986111积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T05:23:03+00:00",
+      "importance": 0.5964,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+          "kind": "social",
+          "published_at": "2026-12-21T05:23:03+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "84b3373dca9fb64f448d",
+      "title": "人工智能“需求”骗局【视频】",
+      "summary": "文章网址：https://www.youtube.com/watch?v=VCc0MMd1SWw评论网址：https://news.ycombinator.com/item?id=50985969积分：5 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T05:05:39+00:00",
+      "importance": 0.5946,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
+          "kind": "social",
+          "published_at": "2026-12-21T05:05:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b952af2a23c72ae58c7a",
+      "title": "人工智能可以使您的寿命翻倍（须遵守条款和条件）[视频]",
+      "summary": "文章网址：https://www.youtube.com/watch?v=e-qqA7CR_9g评论网址：https://news.ycombinator.com/item?id=50985850积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T04:51:06+00:00",
+      "importance": 0.5931,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=e-qqA7CR_9g",
+          "kind": "social",
+          "published_at": "2026-12-21T04:51:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d9374f3e843b9b6d9c33",
+      "title": "Napster – 具备语音、视频和记忆功能的可见式 AI 代理",
+      "summary": "文章网址：https://www.napster.com 评论网址：https://news.ycombinator.com/item?id=50985821 得分：4 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T04:46:38+00:00",
+      "importance": 0.5926,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.napster.com",
+          "kind": "social",
+          "published_at": "2026-12-21T04:46:38+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "277e8f1ba7bb5967b581",
+      "title": "人文主义人工智能：奇点时代工程宣言",
+      "summary": "文章网址： https://codinginparadise.org/humanistic-ai 评论网址： https://news.ycombinator.com/item?id=50985812 得分：1 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T04:45:25+00:00",
+      "importance": 0.5925,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://codinginparadise.org/humanistic-ai",
+          "kind": "social",
+          "published_at": "2026-12-21T04:45:25+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b86466c53d71d5e1a49c",
+      "title": "Show HN：面向AI编码代理的开源防护机制",
+      "summary": "我花了过去8个月的时间来解决这个问题： - 将所有AI工具（Claude Code、Codex、OpenCode等）的配置集中化 - 示例：域名允许列表、防护规则、防火墙、代币经济学等 - OS Ag",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-21T03:50:33+00:00",
+      "importance": 0.5868,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/sigmashakeinc/sigmashake",
+          "kind": "social",
+          "published_at": "2026-12-21T03:50:33+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "217dd44489c3a369ca18",
+      "title": "AI Lab 认为代理可以推动制造业发展。阅读其路演演示文稿",
+      "summary": "文章网址： https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12 评论网址： https://news.ycombinator.com/item?id=50985077 得分：1 # 评论数：0",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-21T03:25:42+00:00",
+      "importance": 0.5842,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+          "kind": "social",
+          "published_at": "2026-12-21T03:25:42+00:00",
           "primary": false
         }
       ],
@@ -50,7 +335,7 @@
       "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
       "category": "政策与安全",
       "published_at": "2026-12-19T20:05:57+00:00",
-      "importance": 0.7269,
+      "importance": 0.5784,
       "sources": [
         {
           "name": "TechCrunch AI",
@@ -61,402 +346,117 @@
         }
       ],
       "follow_up_to": null
-    },
-    {
-      "id": "b90502634573b200514b",
-      "title": "我们最喜爱的 2026 年安装程序功能",
-      "summary": "大家好！欢迎来到Installer第156期，这里为您提供世界上最棒、最符合The Verge风格的资讯。（如果您是新来的，欢迎您，请保暖，您还可以在Installer主页上阅读所有旧版。）本期我们",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-19T18:42:05+00:00",
-      "importance": 0.7182,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-          "kind": "media",
-          "published_at": "2026-12-19T18:42:05+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "b17f2fbfd07a386d2c3c",
-      "title": "当然，人工智能无法制作《GTA VI》",
-      "summary": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人们创作的。《侠盗猎车手6》是美国有史以来首发规模最大的电子游戏，是一款庞大的技术产品。",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-19T00:45:16+00:00",
-      "importance": 0.606,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-          "kind": "media",
-          "published_at": "2026-12-19T00:45:16+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "722f1ee2e718be49140b",
-      "title": "国防部将与人工智能初创公司合作，从乌克兰汲取战场经验教训",
-      "summary": "文章网址：https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc评论网址：https://news.ycombinator.com/item?id=50973921积分：1 # 评论数：1",
-      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
-      "category": "产业与商业",
-      "published_at": "2026-12-20T06:08:36+00:00",
-      "importance": 0.5997,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
-          "kind": "social",
-          "published_at": "2026-12-20T06:08:36+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "ea2adad4b04c46929953",
-      "title": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全灾难",
-      "summary": "Andreessen Horowitz的明星人工智能投资者Martin Casado表示，在所有让他对人工智能感到担忧的事情中（他有一份清单），网络安全并不让他感到害怕。",
-      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
-      "category": "政策与安全",
-      "published_at": "2026-12-18T23:43:27+00:00",
-      "importance": 0.5996,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-          "kind": "media",
-          "published_at": "2026-12-18T23:43:27+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "c9947b3feb2e6b6d71db",
-      "title": "为应对自主人工智能攻击做好准备：从Artex汲取的教训",
-      "summary": "文章网址：https://7ai.com/research/artex评论网址：https://news.ycombinator.com/item?id=50973820积分：1 # 评论数：0",
-      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
-      "category": "研究与开源",
-      "published_at": "2026-12-20T05:41:31+00:00",
-      "importance": 0.5969,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://7ai.com/research/artex",
-          "kind": "social",
-          "published_at": "2026-12-20T05:41:31+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "a4b00c5107cb38bc1fc1",
-      "title": "Show HN：浏览器中的对口型卡通头像（无需AI模型，无需上传）",
-      "summary": "文章网址：https://tools.spbasic.com/lip-sync-studio/评论网址：https://news.ycombinator.com/item?id=50973805积分：1 # 评论数：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-20T05:39:33+00:00",
-      "importance": 0.5967,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://tools.spbasic.com/lip-sync-studio",
-          "kind": "social",
-          "published_at": "2026-12-20T05:39:33+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "a6e5a764e5dc6f4a235d",
-      "title": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
-      "summary": "OpenAI 本周早些时候刚刚推出了适用于 macOS 电脑的 Skydive 语音控制模式，但 OpenAI 今天宣布，该模式现已在适用于 Windows 的 ChatGPT 桌面应用程序上推出。该公司还将开放Skydive",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-18T23:04:08+00:00",
-      "importance": 0.5955,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "kind": "media",
-          "published_at": "2026-12-18T23:04:08+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "459b9f1e320ff2ad340c",
-      "title": "美国联邦贸易委员会（FTC）和司法部（DOJ）表示，反向收购需要经过反垄断审查",
-      "summary": "一家公司从另一家公司收购人才和技术的交易已成为科技巨头吞并初创企业的常见做法，在人工智能时代尤其如此。现在，联邦贸易委员会（FTC）和司法部",
-      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
-      "category": "政策与安全",
-      "published_at": "2026-12-18T22:37:33+00:00",
-      "importance": 0.5927,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "kind": "media",
-          "published_at": "2026-12-18T22:37:33+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "4f5141162926b6560ce4",
-      "title": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
-      "summary": "该数字权利组织还推出了一个免费的浏览器扩展程序，用于删除Google和Bing中由人工智能生成的内容摘要。",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "importance": 0.5909,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-          "kind": "media",
-          "published_at": "2026-12-18T22:19:44+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "407287bd389928203fd6",
-      "title": "Nora AI 聊天机器人拒绝透露 2020 年和 2024 年大选的获胜者",
-      "summary": "文章网址：https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22评论网址：https://news.ycombinator.com/item?id=50973457积分：4 #评论：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-20T04:29:19+00:00",
-      "importance": 0.5894,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
-          "kind": "social",
-          "published_at": "2026-12-20T04:29:19+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "e4c500b31345821d2a2c",
-      "title": "Show HN：CapyRun – 将平实的任务转化为本地沙盒化AI应用",
-      "summary": "文章网址： https://capy.run/ 评论网址： https://news.ycombinator.com/item?id=50973385 得分： 1 评论数： 0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-20T04:15:15+00:00",
-      "importance": 0.5879,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://capy.run",
-          "kind": "social",
-          "published_at": "2026-12-20T04:15:15+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "fa60cc525b0186adad5b",
-      "title": "Anthropic希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
-      "summary": "尽管这家人工智能公司、安全研究人员和立法者正在推动对日益强大的人工智能模型的发展速度施加限制，但华尔街预计Anthropic的收入将达到万亿美元。",
-      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
-      "category": "政策与安全",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "importance": 0.5814,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-          "kind": "media",
-          "published_at": "2026-12-18T20:48:26+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "420e51e2099a2a38a435",
-      "title": "Show HN：代币购买平价——用于人工智能实验室积分的巨无霸指数",
-      "summary": "文章网址：https://tokenppr.com/评论网址：https://news.ycombinator.com/item?id=50972917积分：2 #评论：0",
-      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
-      "category": "模型与产品",
-      "published_at": "2026-12-20T02:50:49+00:00",
-      "importance": 0.5791,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://tokenppr.com",
-          "kind": "social",
-          "published_at": "2026-12-20T02:50:49+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "cd5913fc64843081a948",
-      "title": "模型在人工智能辩论中的立场取决于提问者是谁",
-      "summary": "文章网址： https://sophronresearch.org/singularity-sycophancy/ 评论网址： https://news.ycombinator.com/item?id=50972684 点赞数：2 # 评论数：0",
-      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
-      "category": "研究与开源",
-      "published_at": "2026-12-20T02:15:09+00:00",
-      "importance": 0.5754,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://sophronresearch.org/singularity-sycophancy",
-          "kind": "social",
-          "published_at": "2026-12-20T02:15:09+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
-    },
-    {
-      "id": "9a2a58b5b1026028d309",
-      "title": "阿里巴巴的HappyWan模型推动人工智能收入超过增长目标",
-      "summary": "文章网址：https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target评论网址：https://news.ycombinator.com/item?id=50972396积分：1 #",
-      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
-      "category": "产业与商业",
-      "published_at": "2026-12-20T01:28:24+00:00",
-      "importance": 0.5705,
-      "sources": [
-        {
-          "name": "Hacker News AI",
-          "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-          "kind": "social",
-          "published_at": "2026-12-20T01:28:24+00:00",
-          "primary": false
-        }
-      ],
-      "follow_up_to": null
     }
   ],
-  "audio_url": "audio/2026-12-20.wav?v=1797750539369597300",
+  "audio_url": "audio/2026-12-21.wav?v=1797836307378103000",
   "chapters": [
+    {
+      "news_id": "07e44abd1b4fe77c2225",
+      "title": "OpenAI 表示，一款实验性人工智能模型意外地“培养”出了一位“女儿”，并写下了诗歌。",
+      "start_seconds": 14.16,
+      "duration_seconds": 38.98
+    },
+    {
+      "news_id": "6533b85e72a4e38066c0",
+      "title": "在印度，得益于人工智能的推动，占星应用已经超过了约会应用。",
+      "start_seconds": 53.14,
+      "duration_seconds": 27.28
+    },
     {
       "news_id": "a077186f78fc98deaefc",
       "title": "人工智能进步的一年，反弹加剧的一年",
-      "start_seconds": 14.16,
+      "start_seconds": 80.42,
       "duration_seconds": 38.08
     },
     {
-      "news_id": "ab0fb5c294ff6c6542bd",
-      "title": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
-      "start_seconds": 52.24,
-      "duration_seconds": 31.5
+      "news_id": "0862516e6ecb2380dda2",
+      "title": "《沙丘》导演表示“电影中没有人工智能”",
+      "start_seconds": 118.5,
+      "duration_seconds": 17.36
+    },
+    {
+      "news_id": "030052648d12f39bad95",
+      "title": "蒂莫西·查拉梅在《周六夜现场》的结尾呼吁建立人工智能防护机制",
+      "start_seconds": 135.86,
+      "duration_seconds": 24.84
+    },
+    {
+      "news_id": "9fbc684402e294246fcf",
+      "title": "a16z的Martin Casado在人工智能领域取得了如此大的成功，他正在打造自己的“西部世界”",
+      "start_seconds": 160.7,
+      "duration_seconds": 33.82
+    },
+    {
+      "news_id": "8eb530568dbecf8eab5c",
+      "title": "OpenAI声称已解决了数学领域的另一项著名千禧年大奖难题",
+      "start_seconds": 194.52,
+      "duration_seconds": 33.02
+    },
+    {
+      "news_id": "998e9911033b9622b49a",
+      "title": "美国参议院通过新的芯片出口管制法案",
+      "start_seconds": 227.54,
+      "duration_seconds": 16.66
+    },
+    {
+      "news_id": "8c08bf7094723345d1aa",
+      "title": "现在，人工智能代理可以帮我们进行圣诞购物。但我们能信任它们吗？",
+      "start_seconds": 244.2,
+      "duration_seconds": 47.32
+    },
+    {
+      "news_id": "00cc28e5535f16af08fd",
+      "title": "反草率AI游戏开发的又一次尝试",
+      "start_seconds": 291.52,
+      "duration_seconds": 44.52
+    },
+    {
+      "news_id": "3500ce389c47feee8fb2",
+      "title": "中国人工智能行业情绪低迷",
+      "start_seconds": 336.04,
+      "duration_seconds": 40.38
+    },
+    {
+      "news_id": "84b3373dca9fb64f448d",
+      "title": "人工智能“需求”骗局【视频】",
+      "start_seconds": 376.42,
+      "duration_seconds": 36.4
+    },
+    {
+      "news_id": "b952af2a23c72ae58c7a",
+      "title": "人工智能可以使您的寿命翻倍（须遵守条款和条件）[视频]",
+      "start_seconds": 412.82,
+      "duration_seconds": 39.56
+    },
+    {
+      "news_id": "d9374f3e843b9b6d9c33",
+      "title": "Napster – 具备语音、视频和记忆功能的可见式 AI 代理",
+      "start_seconds": 452.38,
+      "duration_seconds": 33.52
+    },
+    {
+      "news_id": "277e8f1ba7bb5967b581",
+      "title": "人文主义人工智能：奇点时代工程宣言",
+      "start_seconds": 485.9,
+      "duration_seconds": 34.24
+    },
+    {
+      "news_id": "b86466c53d71d5e1a49c",
+      "title": "Show HN：面向AI编码代理的开源防护机制",
+      "start_seconds": 520.14,
+      "duration_seconds": 34.0
+    },
+    {
+      "news_id": "217dd44489c3a369ca18",
+      "title": "AI Lab 认为代理可以推动制造业发展。阅读其路演演示文稿",
+      "start_seconds": 554.14,
+      "duration_seconds": 44.6
     },
     {
       "news_id": "0a7cb7050698551fd426",
       "title": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
-      "start_seconds": 83.74,
+      "start_seconds": 598.74,
       "duration_seconds": 20.32
-    },
-    {
-      "news_id": "b90502634573b200514b",
-      "title": "我们最喜爱的 2026 年安装程序功能",
-      "start_seconds": 104.06,
-      "duration_seconds": 33.82
-    },
-    {
-      "news_id": "b17f2fbfd07a386d2c3c",
-      "title": "当然，人工智能无法制作《GTA VI》",
-      "start_seconds": 137.88,
-      "duration_seconds": 30.92
-    },
-    {
-      "news_id": "722f1ee2e718be49140b",
-      "title": "国防部将与人工智能初创公司合作，从乌克兰汲取战场经验教训",
-      "start_seconds": 168.8,
-      "duration_seconds": 45.0
-    },
-    {
-      "news_id": "ea2adad4b04c46929953",
-      "title": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全灾难",
-      "start_seconds": 213.8,
-      "duration_seconds": 31.14
-    },
-    {
-      "news_id": "c9947b3feb2e6b6d71db",
-      "title": "为应对自主人工智能攻击做好准备：从Artex汲取的教训",
-      "start_seconds": 244.94,
-      "duration_seconds": 35.62
-    },
-    {
-      "news_id": "a4b00c5107cb38bc1fc1",
-      "title": "Show HN：浏览器中的对口型卡通头像（无需AI模型，无需上传）",
-      "start_seconds": 280.56,
-      "duration_seconds": 38.52
-    },
-    {
-      "news_id": "a6e5a764e5dc6f4a235d",
-      "title": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
-      "start_seconds": 319.08,
-      "duration_seconds": 32.84
-    },
-    {
-      "news_id": "459b9f1e320ff2ad340c",
-      "title": "美国联邦贸易委员会（FTC）和司法部（DOJ）表示，反向收购需要经过反垄断审查",
-      "start_seconds": 351.92,
-      "duration_seconds": 36.18
-    },
-    {
-      "news_id": "4f5141162926b6560ce4",
-      "title": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
-      "start_seconds": 388.1,
-      "duration_seconds": 29.06
-    },
-    {
-      "news_id": "407287bd389928203fd6",
-      "title": "Nora AI 聊天机器人拒绝透露 2020 年和 2024 年大选的获胜者",
-      "start_seconds": 417.16,
-      "duration_seconds": 42.42
-    },
-    {
-      "news_id": "e4c500b31345821d2a2c",
-      "title": "Show HN：CapyRun – 将平实的任务转化为本地沙盒化AI应用",
-      "start_seconds": 459.58,
-      "duration_seconds": 33.52
-    },
-    {
-      "news_id": "fa60cc525b0186adad5b",
-      "title": "Anthropic希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
-      "start_seconds": 493.1,
-      "duration_seconds": 31.22
-    },
-    {
-      "news_id": "420e51e2099a2a38a435",
-      "title": "Show HN：代币购买平价——用于人工智能实验室积分的巨无霸指数",
-      "start_seconds": 524.32,
-      "duration_seconds": 34.62
-    },
-    {
-      "news_id": "cd5913fc64843081a948",
-      "title": "模型在人工智能辩论中的立场取决于提问者是谁",
-      "start_seconds": 558.94,
-      "duration_seconds": 36.82
-    },
-    {
-      "news_id": "9a2a58b5b1026028d309",
-      "title": "阿里巴巴的HappyWan模型推动人工智能收入超过增长目标",
-      "start_seconds": 595.76,
-      "duration_seconds": 49.84
     }
   ]
 }
