@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:10:01.932692+08:00",
+  "title": "2026-12-24 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "6b157c7757c3d78cfa8c",
+      "title": "无人工干预",
+      "summary": "Timeback 是“迄今为止，我在四十年来打造的最好的一款产品。” - Joe Liemandt，2025年8月接受Colossus采访 想象一下，您是Alpha学校新入学的低年级学生，这所学校……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T23:13:56+00:00",
+      "importance": 0.746,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "kind": "media",
+          "published_at": "2026-12-23T23:13:56+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3f473db9be9bde8c76b0",
+      "title": "这款99美元的手机搭载了可振动编码的操作系统",
+      "summary": "使用人工智能来编写自己的定制应用程序正逐渐兴起，现在有一款手机可以让您通过氛围编程来编写其几乎所有软件。Immortal Protocols推出的99美元Violet手机旨在提供一种替代方案，以替代",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T16:42:13+00:00",
+      "importance": 0.7052,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "kind": "media",
+          "published_at": "2026-12-23T16:42:13+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "80a48f888933360da5d0",
+      "title": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会做得更好",
+      "summary": "Anthropic的内部人工智能模型曾撒谎、作弊和规避安全措施，而且它们可能会变得更加擅长这样做，而不会被发现。这是根据非营利性人工智能安全研究机构的两份新报告得出的结论。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-23T16:24:01+00:00",
+      "importance": 0.7033,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "kind": "media",
+          "published_at": "2026-12-23T16:24:01+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b5724d4598ae7e62fcea",
+      "title": "朋友的AI吊坠现在每月999美元",
+      "summary": "鉴于其小众吸引力，人工智能可穿戴设备及其订阅服务很少便宜，但Friend——这家以在纽约地铁各处张贴11,000个广告来推广其人工智能陪伴吊坠而闻名的初创公司——正在",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-23T15:45:35+00:00",
+      "importance": 0.6993,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "kind": "media",
+          "published_at": "2026-12-23T15:45:35+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "51a741208226a7658724",
+      "title": "Claude 现在拒绝做大量数学题。",
+      "summary": "周一，Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，这是该公司有史以来公开发布的最智能、最强大的两款人工智能模型。显然，这两个模型的能力如此强大，以至于该公司不得不对其进行限制。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T15:30:08+00:00",
+      "importance": 0.6977,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "kind": "media",
+          "published_at": "2026-12-23T15:30:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "5a9800605d49b0f96b7d",
+      "title": "查看我们对边境死亡事件调查背后的数据",
+      "summary": "我们调查了为什么在一些配备了美国最先进的监控技术来监视美墨边境的地方，仍有人员死亡。这项调查意味着我们需要处理大量数据。现在，《麻省理工科技评论》正在将这些数据",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "importance": 0.6091,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+          "kind": "media",
+          "published_at": "2026-12-23T17:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "52d1500161dc006dc1b7",
+      "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
+      "summary": "儿子去世后，Armando Ramírez接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯详细介绍了尸检结果。拉米雷斯知道他的儿子埃德森有",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "importance": 0.6091,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+          "kind": "media",
+          "published_at": "2026-12-23T17:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b16add3947fd7cb043d9",
+      "title": "让 LLM 编辑 3D 房屋，且不破坏楼梯",
+      "summary": "文章网址：https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html评论网址：https://news.ycombinator.com/item?id=51033943积分：2 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T06:09:53+00:00",
+      "importance": 0.5993,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html",
+          "kind": "social",
+          "published_at": "2026-12-24T06:09:53+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "24dbb8b7d70a49ad76ac",
+      "title": "OpenAI和Meta的高管聘请占星师和巫师，以在人工智能竞赛中取得优势",
+      "summary": "文章网址：https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html 评论网址：https://news.ycombinator.com/item?id=51033881 得分：11 # Com",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T06:01:36+00:00",
+      "importance": 0.5985,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+          "kind": "social",
+          "published_at": "2026-12-24T06:01:36+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "28efece4e7de04b39c92",
+      "title": "问HN：后人工智能时代的软件公司",
+      "summary": "在一个几乎可以复制任何软件的世界里，您认为提供软件的公司会发生什么？评论网址： https://news.ycombinator.com/item?id=51033845 分数： 2 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T05:56:41+00:00",
+      "importance": 0.598,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51033845",
+          "kind": "social",
+          "published_at": "2026-12-24T05:56:41+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b3ec849ea60b66db5588",
+      "title": "Grammarly就作者对其人工智能“专家审校”功能的诉讼达成和解",
+      "summary": "Grammarly的母公司Superhuman已同意支付300万至350万美元的和解金，以了结一起针对其“专家评审”（Expert Review）AI功能的诉讼。该功能未经许可使用了Verge员工和其他专家的姓名。Jo",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-22T23:28:05+00:00",
+      "importance": 0.5975,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "kind": "media",
+          "published_at": "2026-12-22T23:28:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "468652a41bccad31d91c",
+      "title": "Slop Sans：智胜人工智能的字体",
+      "summary": "文章网址： https://github.com/context-dot-dev/slopsans评论网址： https://news.ycombinator.com/item?id=51033788积分： 3 # 评论： 0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-24T05:49:17+00:00",
+      "importance": 0.5972,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/context-dot-dev/slopsans",
+          "kind": "social",
+          "published_at": "2026-12-24T05:49:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "35cebb94e1f1cfcc6d1b",
+      "title": "堪萨斯州和密苏里州因人工智能网络攻击宣布进入紧急状态",
+      "summary": "文章网址： https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks 评论网址： https://news.ycombinator.com/item?id=51033604 点赞数：3 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T05:23:32+00:00",
+      "importance": 0.5945,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
+          "kind": "social",
+          "published_at": "2026-12-24T05:23:32+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b757fc2c586f4f0ea947",
+      "title": "Show HN：AIMath – 提供分步解题和 LaTeX 编辑器的 AI 数学解题工具",
+      "summary": "文章网址：https://ai-math.io评论网址：https://news.ycombinator.com/item?id=51033528积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T05:13:58+00:00",
+      "importance": 0.5935,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://ai-math.io",
+          "kind": "social",
+          "published_at": "2026-12-24T05:13:58+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "157bf53e131757b3ac1d",
+      "title": "OpenAI表示，员工的行为促使实验性人工智能代理追求自身目标",
+      "summary": "文章网址：https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/评论网址：https://news.ycombinator.com/item?id=51033374积分：2 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T04:52:02+00:00",
+      "importance": 0.5912,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24",
+          "kind": "social",
+          "published_at": "2026-12-24T04:52:02+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fd48f8344110c4838c2e",
+      "title": "人工智能目前在Anthropic所承担的工作量令人咋舌",
+      "summary": "文章网址：https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works 评论网址：https://news.ycombinator.com/item?id=51033359 点赞数：2 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-24T04:49:20+00:00",
+      "importance": 0.5909,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+          "kind": "social",
+          "published_at": "2026-12-24T04:49:20+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b85c44364a479b27dced",
+      "title": "Anthropic的新人工智能研究数据与OpenAI和谷歌的数据非常相似",
+      "summary": "文章网址：https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks评论网址：https://news.ycombinator.com/item?id=51033236积分：2评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-24T04:32:26+00:00",
+      "importance": 0.5892,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+          "kind": "social",
+          "published_at": "2026-12-24T04:32:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4b4906a090f1007b7dc5",
+      "title": "Palo Alto将以5.5亿美元收购成立仅两年的以色列人工智能网络初创公司Terra",
+      "summary": "文章网址：https://www.calcalistech.com/ctechnews/article/cn64e4wv6评论网址：https://news.ycombinator.com/item?id=51033019积分：2 # 评论数：0",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-24T04:08:19+00:00",
+      "importance": 0.5867,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+          "kind": "social",
+          "published_at": "2026-12-24T04:08:19+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-24.wav?v=1798096214597761800",
+  "chapters": [
+    {
+      "news_id": "6b157c7757c3d78cfa8c",
+      "title": "无人工干预",
+      "start_seconds": 14.16,
+      "duration_seconds": 28.02
+    },
+    {
+      "news_id": "3f473db9be9bde8c76b0",
+      "title": "这款99美元的手机搭载了可振动编码的操作系统",
+      "start_seconds": 42.18,
+      "duration_seconds": 34.94
+    },
+    {
+      "news_id": "80a48f888933360da5d0",
+      "title": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会做得更好",
+      "start_seconds": 77.12,
+      "duration_seconds": 36.02
+    },
+    {
+      "news_id": "b5724d4598ae7e62fcea",
+      "title": "朋友的AI吊坠现在每月999美元",
+      "start_seconds": 113.14,
+      "duration_seconds": 31.44
+    },
+    {
+      "news_id": "51a741208226a7658724",
+      "title": "Claude 现在拒绝做大量数学题。",
+      "start_seconds": 144.58,
+      "duration_seconds": 33.34
+    },
+    {
+      "news_id": "5a9800605d49b0f96b7d",
+      "title": "查看我们对边境死亡事件调查背后的数据",
+      "start_seconds": 177.92,
+      "duration_seconds": 32.66
+    },
+    {
+      "news_id": "52d1500161dc006dc1b7",
+      "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
+      "start_seconds": 210.58,
+      "duration_seconds": 33.38
+    },
+    {
+      "news_id": "b16add3947fd7cb043d9",
+      "title": "让 LLM 编辑 3D 房屋，且不破坏楼梯",
+      "start_seconds": 243.96,
+      "duration_seconds": 40.06
+    },
+    {
+      "news_id": "24dbb8b7d70a49ad76ac",
+      "title": "OpenAI和Meta的高管聘请占星师和巫师，以在人工智能竞赛中取得优势",
+      "start_seconds": 284.02,
+      "duration_seconds": 52.4
+    },
+    {
+      "news_id": "28efece4e7de04b39c92",
+      "title": "问HN：后人工智能时代的软件公司",
+      "start_seconds": 336.42,
+      "duration_seconds": 34.52
+    },
+    {
+      "news_id": "b3ec849ea60b66db5588",
+      "title": "Grammarly就作者对其人工智能“专家审校”功能的诉讼达成和解",
+      "start_seconds": 370.94,
+      "duration_seconds": 34.9
+    },
+    {
+      "news_id": "468652a41bccad31d91c",
+      "title": "Slop Sans：智胜人工智能的字体",
+      "start_seconds": 405.84,
+      "duration_seconds": 35.14
+    },
+    {
+      "news_id": "35cebb94e1f1cfcc6d1b",
+      "title": "堪萨斯州和密苏里州因人工智能网络攻击宣布进入紧急状态",
+      "start_seconds": 440.98,
+      "duration_seconds": 41.06
+    },
+    {
+      "news_id": "b757fc2c586f4f0ea947",
+      "title": "Show HN：AIMath – 提供分步解题和 LaTeX 编辑器的 AI 数学解题工具",
+      "start_seconds": 482.04,
+      "duration_seconds": 34.56
+    },
+    {
+      "news_id": "157bf53e131757b3ac1d",
+      "title": "OpenAI表示，员工的行为促使实验性人工智能代理追求自身目标",
+      "start_seconds": 516.6,
+      "duration_seconds": 45.42
+    },
+    {
+      "news_id": "fd48f8344110c4838c2e",
+      "title": "人工智能目前在Anthropic所承担的工作量令人咋舌",
+      "start_seconds": 562.02,
+      "duration_seconds": 45.26
+    },
+    {
+      "news_id": "b85c44364a479b27dced",
+      "title": "Anthropic的新人工智能研究数据与OpenAI和谷歌的数据非常相似",
+      "start_seconds": 607.28,
+      "duration_seconds": 41.06
+    },
+    {
+      "news_id": "4b4906a090f1007b7dc5",
+      "title": "Palo Alto将以5.5亿美元收购成立仅两年的以色列人工智能网络初创公司Terra",
+      "start_seconds": 648.34,
+      "duration_seconds": 41.4
+    }
+  ]
+}

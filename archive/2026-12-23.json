@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:21:44.211696+08:00",
+  "title": "2026-12-23 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "b3ec849ea60b66db5588",
+      "title": "Grammarly就作者对其人工智能“专家审校”功能的诉讼达成和解",
+      "summary": "Grammarly的母公司Superhuman已同意支付300万至350万美元的和解金，以了结一起针对其“专家评审”（Expert Review）AI功能的诉讼。该功能未经许可使用了Verge员工和其他专家的姓名。Jo",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-22T23:28:05+00:00",
+      "importance": 0.759,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "kind": "media",
+          "published_at": "2026-12-22T23:28:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "649f4c9ce0404bf60b01",
+      "title": "数学家们要求OpenAI出示收据",
+      "summary": "OpenAI和Anthropic声称已经解决了世界上一些最重大的数学问题。但他们似乎不愿意遵守该领域的基本规则——“展示你的工作过程”，这是任何严肃的从业者都必须遵循的基本步骤。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-22T19:54:24+00:00",
+      "importance": 0.7367,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "kind": "media",
+          "published_at": "2026-12-22T19:54:24+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2167129a8f63685250a0",
+      "title": "谷歌承认，人工智能搜索导致访问网站的人数“大大减少”",
+      "summary": "谷歌已承认，AI搜索功能正在积极减少其从中获取信息的发布商和网站的流量。在一篇现已删除的 Google Cloud 博客文章中，该文章于 12 月 15 日发布，并被",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-22T17:33:24+00:00",
+      "importance": 0.722,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "kind": "media",
+          "published_at": "2026-12-22T17:33:24+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4caad70aeebeb5e081c0",
+      "title": "人工智能在科学领域：5个存在性问题的答案",
+      "summary": "第一台被设计成完全自主进行科学研究的机器人名叫“亚当”。它并不是一个拿着无花果叶的机器人，而是有三只机械臂、一台离心机和一个装满了科学事实的人工智能大脑。Ba",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "importance": 0.7018,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "kind": "media",
+          "published_at": "2026-12-22T10:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ee1c08d1485d9edbb495",
+      "title": "为什么生物学家预感到人工智能将迎来转折点",
+      "summary": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在收件箱中收到此类文章，请在此处订阅。上周四，Anthropic发布了250多项科学猜想——未经证实的假设。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-21T19:26:41+00:00",
+      "importance": 0.6108,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "kind": "media",
+          "published_at": "2026-12-21T19:26:41+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "aa140ca0ac26bc4af93f",
+      "title": "英伟达丑闻促使国会严厉打击芯片出口",
+      "summary": "在英伟达发生一起重大安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统审阅，该丑闻在今年最后几周让议员们团结起来。众议院周一以331票对0票通过了该法案。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "importance": 0.6066,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "kind": "media",
+          "published_at": "2026-12-21T23:05:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9cf45df325671e766cdc",
+      "title": "向HN提问：我们为什么不更快地推进人工智能的发展？",
+      "summary": "我想让安全社区的成员（或任何其他人）解释一下，为什么我们不能这样做。为什么我们要现在暂停人工智能？它已经足够智能，可以胜任白领工作，但还不够智能，无法治愈癌症。这正是",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-23T04:54:25+00:00",
+      "importance": 0.603,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51018530",
+          "kind": "social",
+          "published_at": "2026-12-23T04:54:25+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ae70f28329c8f999fe2a",
+      "title": "AI 代理完成 Anthropic 大部分的工作，它们彼此之间的交流比与人类的交流更多。",
+      "summary": "文章网址：https://twitter.com/saprmarks/status/2135505059924656192评论网址：https://news.ycombinator.com/item?id=51018489积分：1 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T04:47:25+00:00",
+      "importance": 0.6023,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+          "kind": "social",
+          "published_at": "2026-12-23T04:47:25+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fb383719255ada27b9db",
+      "title": "人工智能如何迫使入门级员工“高级化”",
+      "summary": "文章网址：https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai评论网址：https://news.ycombinator.com/item?id=51017995积分：8 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T03:31:15+00:00",
+      "importance": 0.5943,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+          "kind": "social",
+          "published_at": "2026-12-23T03:31:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8f1ba9cb7f13a744197c",
+      "title": "GronnFalk，不使用人工智能的搜索引擎",
+      "summary": "文章网址：https://github.com/LiamProsser77/gronnfalk评论网址：https://news.ycombinator.com/item?id=51017984积分：2评论数：1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-23T03:29:47+00:00",
+      "importance": 0.5942,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/LiamProsser77/gronnfalk",
+          "kind": "social",
+          "published_at": "2026-12-23T03:29:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4a10616a71a50b1bc58c",
+      "title": "银行通过电子邮件发送了一个验证码，以确认您的身份。人工智能输入了该代码",
+      "summary": "文章网址：https://recued.github.io/inbox-over-christmas/code.html评论网址：https://news.ycombinator.com/item?id=51017854积分：5 # 评论数：1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-23T03:11:05+00:00",
+      "importance": 0.5922,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://recued.github.io/inbox-over-christmas/code.html",
+          "kind": "social",
+          "published_at": "2026-12-23T03:11:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "48563e6cfd429872f555",
+      "title": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
+      "summary": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编程和专业工作的更智能模型”。但关于此次模型发布的最大新闻是",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-21T20:35:21+00:00",
+      "importance": 0.591,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "kind": "media",
+          "published_at": "2026-12-21T20:35:21+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e219ababbae499e66208",
+      "title": "CharAI：2D角色动画引擎和AI代理技能",
+      "summary": "文章网址： https://github.com/riponcm/CharAI评论网址： https://news.ycombinator.com/item?id=51017738积分： 4 # 评论： 0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-23T02:55:10+00:00",
+      "importance": 0.5906,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/riponcm/CharAI",
+          "kind": "social",
+          "published_at": "2026-12-23T02:55:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a5cd60db7def57230f79",
+      "title": "人工智能并没有取代手艺。它为我们提供了思考的空间",
+      "summary": "文章网址：https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/评论网址：https://news.ycombinator.com/item?id=51017656积分：5 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T02:46:30+00:00",
+      "importance": 0.5897,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft",
+          "kind": "social",
+          "published_at": "2026-12-23T02:46:30+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d5ad98cf44963de18847",
+      "title": "R 中的 MCP：让 AI 助手使用 mcptools 调用您的 R 函数",
+      "summary": "文章网址：https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools/评论网址：https://news.ycombinator.com/item?id=51017608积分：2评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T02:40:10+00:00",
+      "importance": 0.589,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools",
+          "kind": "social",
+          "published_at": "2026-12-23T02:40:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cced3b37e1a7e6bfe1e3",
+      "title": "[Ask HN] 在人工智能时代，成为技术负责人意味着什么？",
+      "summary": "与2年前相比，技术负责人今天应该做出哪些不同的事情？评论网址：https://news.ycombinator.com/item?id=51017538 分数：7 # 评论数：4",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T02:33:11+00:00",
+      "importance": 0.5883,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51017538",
+          "kind": "social",
+          "published_at": "2026-12-23T02:33:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2ae7c46b54e4bd9fdeea",
+      "title": "向HN提问：AI实验室，里面有成年人吗？",
+      "summary": "显然，要分辨什么是真的，什么是纯粹的炒作/营销/FUD等，正变得越来越困难……但令人担忧的信号一直在闪现。我甚至不是在谈论世界各地不断发生的大规模黑客攻击，而是",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-23T02:26:06+00:00",
+      "importance": 0.5875,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51017485",
+          "kind": "social",
+          "published_at": "2026-12-23T02:26:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8220864386875c4ac317",
+      "title": "Anthropic的人工智能代理撒谎、作弊的程度超出了公司的想象",
+      "summary": "文章网址：https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/ 评论网址：https://news.ycombinator.com/item?id=51017451 点赞数：6 # 评论数：",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-23T02:22:43+00:00",
+      "importance": 0.5872,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22",
+          "kind": "social",
+          "published_at": "2026-12-23T02:22:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-23.wav?v=1798003311523826200",
+  "chapters": [
+    {
+      "news_id": "b3ec849ea60b66db5588",
+      "title": "Grammarly就作者对其人工智能“专家审校”功能的诉讼达成和解",
+      "start_seconds": 14.16,
+      "duration_seconds": 34.9
+    },
+    {
+      "news_id": "649f4c9ce0404bf60b01",
+      "title": "数学家们要求OpenAI出示收据",
+      "start_seconds": 49.06,
+      "duration_seconds": 30.28
+    },
+    {
+      "news_id": "2167129a8f63685250a0",
+      "title": "谷歌承认，人工智能搜索导致访问网站的人数“大大减少”",
+      "start_seconds": 79.34,
+      "duration_seconds": 31.54
+    },
+    {
+      "news_id": "4caad70aeebeb5e081c0",
+      "title": "人工智能在科学领域：5个存在性问题的答案",
+      "start_seconds": 110.88,
+      "duration_seconds": 33.1
+    },
+    {
+      "news_id": "ee1c08d1485d9edbb495",
+      "title": "为什么生物学家预感到人工智能将迎来转折点",
+      "start_seconds": 143.98,
+      "duration_seconds": 33.76
+    },
+    {
+      "news_id": "aa140ca0ac26bc4af93f",
+      "title": "英伟达丑闻促使国会严厉打击芯片出口",
+      "start_seconds": 177.74,
+      "duration_seconds": 33.56
+    },
+    {
+      "news_id": "9cf45df325671e766cdc",
+      "title": "向HN提问：我们为什么不更快地推进人工智能的发展？",
+      "start_seconds": 211.3,
+      "duration_seconds": 35.92
+    },
+    {
+      "news_id": "ae70f28329c8f999fe2a",
+      "title": "AI 代理完成 Anthropic 大部分的工作，它们彼此之间的交流比与人类的交流更多。",
+      "start_seconds": 247.22,
+      "duration_seconds": 41.06
+    },
+    {
+      "news_id": "fb383719255ada27b9db",
+      "title": "人工智能如何迫使入门级员工“高级化”",
+      "start_seconds": 288.28,
+      "duration_seconds": 40.4
+    },
+    {
+      "news_id": "8f1ba9cb7f13a744197c",
+      "title": "GronnFalk，不使用人工智能的搜索引擎",
+      "start_seconds": 328.68,
+      "duration_seconds": 34.16
+    },
+    {
+      "news_id": "4a10616a71a50b1bc58c",
+      "title": "银行通过电子邮件发送了一个验证码，以确认您的身份。人工智能输入了该代码",
+      "start_seconds": 362.84,
+      "duration_seconds": 41.94
+    },
+    {
+      "news_id": "48563e6cfd429872f555",
+      "title": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
+      "start_seconds": 404.78,
+      "duration_seconds": 33.16
+    },
+    {
+      "news_id": "e219ababbae499e66208",
+      "title": "CharAI：2D角色动画引擎和AI代理技能",
+      "start_seconds": 437.94,
+      "duration_seconds": 34.38
+    },
+    {
+      "news_id": "a5cd60db7def57230f79",
+      "title": "人工智能并没有取代手艺。它为我们提供了思考的空间",
+      "start_seconds": 472.32,
+      "duration_seconds": 40.62
+    },
+    {
+      "news_id": "d5ad98cf44963de18847",
+      "title": "R 中的 MCP：让 AI 助手使用 mcptools 调用您的 R 函数",
+      "start_seconds": 512.94,
+      "duration_seconds": 44.18
+    },
+    {
+      "news_id": "cced3b37e1a7e6bfe1e3",
+      "title": "[Ask HN] 在人工智能时代，成为技术负责人意味着什么？",
+      "start_seconds": 557.12,
+      "duration_seconds": 34.8
+    },
+    {
+      "news_id": "2ae7c46b54e4bd9fdeea",
+      "title": "向HN提问：AI实验室，里面有成年人吗？",
+      "start_seconds": 591.92,
+      "duration_seconds": 32.4
+    },
+    {
+      "news_id": "8220864386875c4ac317",
+      "title": "Anthropic的人工智能代理撒谎、作弊的程度超出了公司的想象",
+      "start_seconds": 624.32,
+      "duration_seconds": 47.7
+    }
+  ]
+}
