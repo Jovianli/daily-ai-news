@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:41:48.028969+08:00",
+  "title": "2026-12-31 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "fd4f1e2541cf0cd0b500",
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "summary": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "importance": 0.7425,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+          "kind": "media",
+          "published_at": "2026-12-30T15:27:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8fc32d8966601f43d36d",
+      "title": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+      "summary": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。英国《金融时报》援引“一位知情人士”的话说",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "importance": 0.7364,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "kind": "media",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "883136570bdb24c819a5",
+      "title": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能",
+      "summary": "去年在 Pixel 10 上首次亮相后，谷歌现在取消了旨在帮助您拍摄更好照片的相机教练功能。谷歌在发给 Pixel 用户的电子邮件中表示，Camera Coach 将实现自动化",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T11:00:48+00:00",
+      "importance": 0.7147,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "kind": "media",
+          "published_at": "2026-12-30T11:00:48+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cfa353ab78cfbcc42a22",
+      "title": "2026 年我们发布的 60 项重大公告",
+      "summary": "大型奶油色 2026 位于动画 3D 彩色块的深色网格上，显示 Google 产品、硬件和 AI 发布视觉效果",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "importance": 0.6707,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "kind": "official",
+          "published_at": "2026-12-29T15:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e69ef195ac7c92080dfb",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻",
+      "summary": "浅蓝色的 Gemini Titanium、Nano Banana 3 和 Lyria 4 卡片上方的弧形突出显示 Frontier 和创意模型。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "importance": 0.6707,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "kind": "official",
+          "published_at": "2026-12-29T15:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "307960b2b7004a7526bd",
+      "title": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+      "summary": "如果您认为有什么事情是私人的，请询问 Alexandr Wang 今天过得怎么样。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "importance": 0.6462,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+          "kind": "media",
+          "published_at": "2026-12-30T00:02:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "38c697830291ac26fc78",
+      "title": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
+      "summary": "以下是我们最喜欢的一些项目列表，涵盖网络安全和国防、人工智能、电动汽车和自动驾驶汽车、风险投资和气候技术。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "importance": 0.6422,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+          "kind": "media",
+          "published_at": "2026-12-29T23:23:56+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1e753c59111cefed5683",
+      "title": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
+      "summary": "据报道，Meta 公司 29 岁的人工智能主管 Alexandr Wang 在今年的一次私人活动中对一屋子初创公司创始人表示，他的公司和其他公司正在开发的人工智能在某个时候“显然”会超出他们的能力",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-29T23:02:50+00:00",
+      "importance": 0.64,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "kind": "media",
+          "published_at": "2026-12-29T23:02:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b693adb911cd1e4fee1b",
+      "title": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
+      "summary": "克劳德版本的 Google 文档非常有意义。如果您在工作中花了很多时间与 Claude 在一起，而且我知道有人这样做，那么为什么不在聊天机器人旁边有一个方便的地方来构建可共享文档呢？但",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T16:07:27+00:00",
+      "importance": 0.6217,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "kind": "media",
+          "published_at": "2026-12-30T16:07:27+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1c83ee1062fabd963adf",
+      "title": "后AI时代最重要的问题",
+      "summary": "文章网址：https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote 评论网址：https://news.ycombinator.com/item?id=51126021 积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T23:16:43+00:00",
+      "importance": 0.6014,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+          "kind": "social",
+          "published_at": "2026-12-30T23:16:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0ccc7434297a006c0151",
+      "title": "被苹果禁止的中国人工智能伴侣应用价值 10 亿美元",
+      "summary": "文章网址：https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value 评论网址：https://news.ycombinator.com/item?id=51125983 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T23:13:09+00:00",
+      "importance": 0.601,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+          "kind": "social",
+          "published_at": "2026-12-30T23:13:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "6a2d48e9ccad291e6c0e",
+      "title": "否认、愤怒和讨价还价：当数学遇到机器[视频]",
+      "summary": "文章网址：https://media.ccc.de/v/40c3-3478-denial-anger-and-bargaining-when-mathematics-meets-the-machine 评论网址：https://news.ycombinator.com/item?id=51125816 积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T22:56:07+00:00",
+      "importance": 0.5993,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://media.ccc.de/v/40c3-3478-denial-anger-and-bargaining-when-mathematics-meets-the-machine",
+          "kind": "social",
+          "published_at": "2026-12-30T22:56:07+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b8ace4d5c15a8aed8bad",
+      "title": "半人马阶段结束了。人工智能实验室已启动 Talos",
+      "summary": "文章网址：https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai 评论网址：https://news.ycombinator.com/item?id=51125665 积分：2 # 评论：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T22:41:23+00:00",
+      "importance": 0.5977,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+          "kind": "social",
+          "published_at": "2026-12-30T22:41:23+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "6850e9092864c132cfee",
+      "title": "上下文 Copyleft AI 许可证",
+      "summary": "文章网址：https://arxiv.org/abs/2507.12713 评论网址：https://news.ycombinator.com/item?id=51125639 积分：1 # 评论：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-30T22:39:32+00:00",
+      "importance": 0.5975,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://arxiv.org/abs/2507.12713",
+          "kind": "social",
+          "published_at": "2026-12-30T22:39:32+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d783dc15ffbbc1546c61",
+      "title": "特拉维斯·卡兰尼克提出“人工智能权利法案”",
+      "summary": "文章网址：https://twitter.com/travisk/status/2137593864391152126 评论网址：https://news.ycombinator.com/item?id=51125541 积分：1 # 评论：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T22:32:30+00:00",
+      "importance": 0.5968,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://twitter.com/travisk/status/2137593864391152126",
+          "kind": "social",
+          "published_at": "2026-12-30T22:32:30+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e002be22f0d8040df3b9",
+      "title": "Meta AI 负责人：人类是“弱智”，科技将取代他们",
+      "summary": "文章网址：https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief- humans-alexandr-wang-ttnk5qg9g 评论网址：https://news.ycombinator.com/item?id=51125536 积分：9 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-30T22:32:15+00:00",
+      "importance": 0.5968,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+          "kind": "social",
+          "published_at": "2026-12-30T22:32:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c811e9ab336cedf091ed",
+      "title": "Show HN：估算任何 GitHub 存储库的 AI 代币账单",
+      "summary": "软件价值现在是代币价值。因此，只有估计作者在最受欢迎的存储库上投入的代币成本才有意义。如果你扫描一个你知道你真实代币账单的仓库，我很想看看如何",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-30T22:29:52+00:00",
+      "importance": 0.5965,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://repobankroll.com",
+          "kind": "social",
+          "published_at": "2026-12-30T22:29:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1b541ee49c9594c2a85f",
+      "title": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+      "summary": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。以下是这家半导体巨头最大的投资。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "importance": 0.5964,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+          "kind": "media",
+          "published_at": "2026-12-29T16:05:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-31.wav?v=1798674115697151000",
+  "chapters": [
+    {
+      "news_id": "fd4f1e2541cf0cd0b500",
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "start_seconds": 14.16,
+      "duration_seconds": 20.5
+    },
+    {
+      "news_id": "8fc32d8966601f43d36d",
+      "title": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+      "start_seconds": 34.66,
+      "duration_seconds": 30.78
+    },
+    {
+      "news_id": "883136570bdb24c819a5",
+      "title": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能",
+      "start_seconds": 65.44,
+      "duration_seconds": 31.54
+    },
+    {
+      "news_id": "cfa353ab78cfbcc42a22",
+      "title": "2026 年我们发布的 60 项重大公告",
+      "start_seconds": 96.98,
+      "duration_seconds": 23.9
+    },
+    {
+      "news_id": "e69ef195ac7c92080dfb",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻",
+      "start_seconds": 120.88,
+      "duration_seconds": 23.46
+    },
+    {
+      "news_id": "307960b2b7004a7526bd",
+      "title": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+      "start_seconds": 144.34,
+      "duration_seconds": 26.6
+    },
+    {
+      "news_id": "38c697830291ac26fc78",
+      "title": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
+      "start_seconds": 170.94,
+      "duration_seconds": 29.18
+    },
+    {
+      "news_id": "1e753c59111cefed5683",
+      "title": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
+      "start_seconds": 200.12,
+      "duration_seconds": 36.7
+    },
+    {
+      "news_id": "b693adb911cd1e4fee1b",
+      "title": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
+      "start_seconds": 236.82,
+      "duration_seconds": 34.74
+    },
+    {
+      "news_id": "1c83ee1062fabd963adf",
+      "title": "后AI时代最重要的问题",
+      "start_seconds": 271.56,
+      "duration_seconds": 36.76
+    },
+    {
+      "news_id": "0ccc7434297a006c0151",
+      "title": "被苹果禁止的中国人工智能伴侣应用价值 10 亿美元",
+      "start_seconds": 308.32,
+      "duration_seconds": 47.26
+    },
+    {
+      "news_id": "6a2d48e9ccad291e6c0e",
+      "title": "否认、愤怒和讨价还价：当数学遇到机器[视频]",
+      "start_seconds": 355.58,
+      "duration_seconds": 45.18
+    },
+    {
+      "news_id": "b8ace4d5c15a8aed8bad",
+      "title": "半人马阶段结束了。人工智能实验室已启动 Talos",
+      "start_seconds": 400.76,
+      "duration_seconds": 40.04
+    },
+    {
+      "news_id": "6850e9092864c132cfee",
+      "title": "上下文 Copyleft AI 许可证",
+      "start_seconds": 440.8,
+      "duration_seconds": 33.66
+    },
+    {
+      "news_id": "d783dc15ffbbc1546c61",
+      "title": "特拉维斯·卡兰尼克提出“人工智能权利法案”",
+      "start_seconds": 474.46,
+      "duration_seconds": 37.1
+    },
+    {
+      "news_id": "e002be22f0d8040df3b9",
+      "title": "Meta AI 负责人：人类是“弱智”，科技将取代他们",
+      "start_seconds": 511.56,
+      "duration_seconds": 45.32
+    },
+    {
+      "news_id": "c811e9ab336cedf091ed",
+      "title": "Show HN：估算任何 GitHub 存储库的 AI 代币账单",
+      "start_seconds": 556.88,
+      "duration_seconds": 32.74
+    },
+    {
+      "news_id": "1b541ee49c9594c2a85f",
+      "title": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+      "start_seconds": 589.62,
+      "duration_seconds": 29.32
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:54:21.058726+08:00",
+  "title": "2026-12-29 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "5a5a3ce35c17703f7934",
+      "title": "我已准备好将收件箱交给人工智能处理",
+      "summary": "我再也不想直接查看我的电子邮件收件箱了。我删掉电子邮件，然后它们第二天又回来了。我取消订阅某个邮件列表，然后不知怎么的又被重新订阅了。管理收件箱是一项繁琐的工作。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T16:33:04+00:00",
+      "importance": 0.7057,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "kind": "media",
+          "published_at": "2026-12-28T16:33:04+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cff45173d5416087ebe5",
+      "title": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律",
+      "summary": "正如CNBC此前报道的那样，唐纳德·特朗普总统表示，他不会签署一项限制中国获得先进人工智能芯片的出口管制法案，但他将允许该法案成为法律。特朗普周日在Truth Social上发帖写道：",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-28T15:13:10+00:00",
+      "importance": 0.6974,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "kind": "media",
+          "published_at": "2026-12-28T15:13:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fee685afe811fd49ad1c",
+      "title": "美国人工智能监管：从原则到（缺乏）行动",
+      "summary": "文章网址：https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/评论网址：https://news.ycombinator.com/item?id=51099875积分：1 # 评论：0",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-29T06:31:48+00:00",
+      "importance": 0.6031,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "kind": "social",
+          "published_at": "2026-12-29T06:31:48+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "05f4c26a044189ae827d",
+      "title": "Show HN：The Climb，一项自主人工智能研究的基准测试",
+      "summary": "文章网址： https://the-climb-bench.ai/#/blog评论网址： https://news.ycombinator.com/item?id=51099847积分： 1 # 评论数： 0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-29T06:28:20+00:00",
+      "importance": 0.6027,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://the-climb-bench.ai",
+          "kind": "social",
+          "published_at": "2026-12-29T06:28:20+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "03979beaa06b879d987d",
+      "title": "我们分析了 53002 条 AI 引用：88.8% 的付费撰稿人文章域名未获得任何引用",
+      "summary": "文章网址： https://chatsights.com/blog/ai-search-citation-study-53000-citations评论网址： https://news.ycombinator.com/item?id=51099831积分： 1 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T06:26:44+00:00",
+      "importance": 0.6026,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://chatsights.com/blog/ai-search-citation-study-53000-citations",
+          "kind": "social",
+          "published_at": "2026-12-29T06:26:44+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "81eb275ea91cd1ed402e",
+      "title": "Show HN：日本人工智能名录，日本人工智能市场的自动跟踪器和名录",
+      "summary": "我在东京的人工智能/科技领域工作已有 10 多年。我感觉，日本媒体中有关本地公司/产品的信息在质量和深度上与最终出现在",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-29T06:22:03+00:00",
+      "importance": 0.6021,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.japanailist.com",
+          "kind": "social",
+          "published_at": "2026-12-29T06:22:03+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c886f0231e82a9916df2",
+      "title": "Sunday Tokens 是一个由剩余的AI构建的小型可玩网络实验集合",
+      "summary": "文章网址： https://sundaytokens.com评论网址： https://news.ycombinator.com/item?id=51099781积分： 1 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T06:18:36+00:00",
+      "importance": 0.6017,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://sundaytokens.com",
+          "kind": "social",
+          "published_at": "2026-12-29T06:18:36+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ffc5a9629a3c7d3ae70a",
+      "title": "Quack 现在有了一个 AI 伴侣，名叫 Quackie",
+      "summary": "文章网址： https://quackeditor.com/extensions/quack.quackie/ 评论网址： https://news.ycombinator.com/item?id=51099712 得分： 2 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T06:11:23+00:00",
+      "importance": 0.601,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://quackeditor.com/extensions/quack.quackie",
+          "kind": "social",
+          "published_at": "2026-12-29T06:11:23+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "72fa526c7d36970bf123",
+      "title": "人工智能让一切听起来都一样",
+      "summary": "文章网址： https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ 评论网址： https://news.ycombinator.com/item?id=51099528 得分：13 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T05:47:47+00:00",
+      "importance": 0.5985,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "kind": "social",
+          "published_at": "2026-12-29T05:47:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8be9a79cceeb5553d171",
+      "title": "Nvidia的Rubin是否会加速人工智能计算的部署？",
+      "summary": "文章网址：https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout评论网址：https://news.ycombinator.com/item?id=51099499积分：2评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T05:44:30+00:00",
+      "importance": 0.5982,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+          "kind": "social",
+          "published_at": "2026-12-29T05:44:30+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "565189847b19bd4b589b",
+      "title": "英特尔的Lip-Bu Tan透露22亿美元的AI GPU承诺",
+      "summary": "文章网址：https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html评论网址：https://news.ycombinator.com/item?id=51099381积分：1 # 评论：0",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-29T05:31:26+00:00",
+      "importance": 0.5968,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+          "kind": "social",
+          "published_at": "2026-12-29T05:31:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fe4545b8c5d28e559ae2",
+      "title": "AI 代理使人工客服人员的工作变得更加复杂",
+      "summary": "文章网址：https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff 评论网址：https://news.ycombinator.com/item?id=51099204 点赞数：3 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T05:10:57+00:00",
+      "importance": 0.5947,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff",
+          "kind": "social",
+          "published_at": "2026-12-29T05:10:57+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "eb78dec69a478d9439e1",
+      "title": "美国能在开放人工智能模型上击败中国吗？",
+      "summary": "文章网址：https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models 评论网址：https://news.ycombinator.com/item?id=51099180 点赞数：4 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T05:08:22+00:00",
+      "importance": 0.5944,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "kind": "social",
+          "published_at": "2026-12-29T05:08:22+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "44a058f2816866296eab",
+      "title": "问HN：我可以使用人工智能自动爬取和翻译吗？",
+      "summary": "我想用自己的语言轻松阅读Hacker News。每次翻译都很困难。评论网址：https://news.ycombinator.com/item?id=51099120 点赞数：1 评论数：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T04:59:39+00:00",
+      "importance": 0.5935,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51099120",
+          "kind": "social",
+          "published_at": "2026-12-29T04:59:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "89d3b363ffd5731d0bf8",
+      "title": "Show HN：将AAA级HTN和实用型AI引入一款20年前的《魔兽世界》模拟器",
+      "summary": "文章网址：https://github.com/HearthCraft-Dev/hearthcraft评论网址：https://news.ycombinator.com/item?id=51099059积分：1 # 评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-29T04:53:48+00:00",
+      "importance": 0.5929,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/HearthCraft-Dev/hearthcraft",
+          "kind": "social",
+          "published_at": "2026-12-29T04:53:48+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "13f29e9ef637c2321c23",
+      "title": "数学改变的那一天：人工智能危机[视频]",
+      "summary": "文章网址：https://www.youtube.com/watch?v=gnOr9TbViPk评论网址：https://news.ycombinator.com/item?id=51098961积分：1 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T04:43:40+00:00",
+      "importance": 0.5918,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+          "kind": "social",
+          "published_at": "2026-12-29T04:43:40+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d1af7ba948333ce62076",
+      "title": "7,644 个手工绘制的图标，适用于设计师、开发者和 AI 驱动的工作流程",
+      "summary": "文章网址：https://icons.stylokit.com/评论网址：https://news.ycombinator.com/item?id=51098945积分：1 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T04:41:35+00:00",
+      "importance": 0.5916,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://icons.stylokit.com",
+          "kind": "social",
+          "published_at": "2026-12-29T04:41:35+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "65bed853c6a1736d4117",
+      "title": "告诉HN：人工智能的诞生是人类历史上最重要的时刻之一",
+      "summary": "评论网址：https://news.ycombinator.com/item?id=51098941 点赞数：1 # 评论数：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T04:41:13+00:00",
+      "importance": 0.5916,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51098941",
+          "kind": "social",
+          "published_at": "2026-12-29T04:41:13+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-29.wav?v=1798527272553954100",
+  "chapters": [
+    {
+      "news_id": "5a5a3ce35c17703f7934",
+      "title": "我已准备好将收件箱交给人工智能处理",
+      "start_seconds": 14.16,
+      "duration_seconds": 33.24
+    },
+    {
+      "news_id": "cff45173d5416087ebe5",
+      "title": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律",
+      "start_seconds": 47.4,
+      "duration_seconds": 35.98
+    },
+    {
+      "news_id": "fee685afe811fd49ad1c",
+      "title": "美国人工智能监管：从原则到（缺乏）行动",
+      "start_seconds": 83.38,
+      "duration_seconds": 44.6
+    },
+    {
+      "news_id": "05f4c26a044189ae827d",
+      "title": "Show HN：The Climb，一项自主人工智能研究的基准测试",
+      "start_seconds": 127.98,
+      "duration_seconds": 36.1
+    },
+    {
+      "news_id": "03979beaa06b879d987d",
+      "title": "我们分析了 53002 条 AI 引用：88.8% 的付费撰稿人文章域名未获得任何引用",
+      "start_seconds": 164.08,
+      "duration_seconds": 44.08
+    },
+    {
+      "news_id": "81eb275ea91cd1ed402e",
+      "title": "Show HN：日本人工智能名录，日本人工智能市场的自动跟踪器和名录",
+      "start_seconds": 208.16,
+      "duration_seconds": 29.68
+    },
+    {
+      "news_id": "c886f0231e82a9916df2",
+      "title": "Sunday Tokens 是一个由剩余的AI构建的小型可玩网络实验集合",
+      "start_seconds": 237.84,
+      "duration_seconds": 33.82
+    },
+    {
+      "news_id": "ffc5a9629a3c7d3ae70a",
+      "title": "Quack 现在有了一个 AI 伴侣，名叫 Quackie",
+      "start_seconds": 271.66,
+      "duration_seconds": 34.06
+    },
+    {
+      "news_id": "72fa526c7d36970bf123",
+      "title": "人工智能让一切听起来都一样",
+      "start_seconds": 305.72,
+      "duration_seconds": 38.12
+    },
+    {
+      "news_id": "8be9a79cceeb5553d171",
+      "title": "Nvidia的Rubin是否会加速人工智能计算的部署？",
+      "start_seconds": 343.84,
+      "duration_seconds": 36.98
+    },
+    {
+      "news_id": "565189847b19bd4b589b",
+      "title": "英特尔的Lip-Bu Tan透露22亿美元的AI GPU承诺",
+      "start_seconds": 380.82,
+      "duration_seconds": 44.48
+    },
+    {
+      "news_id": "fe4545b8c5d28e559ae2",
+      "title": "AI 代理使人工客服人员的工作变得更加复杂",
+      "start_seconds": 425.3,
+      "duration_seconds": 47.32
+    },
+    {
+      "news_id": "eb78dec69a478d9439e1",
+      "title": "美国能在开放人工智能模型上击败中国吗？",
+      "start_seconds": 472.62,
+      "duration_seconds": 43.64
+    },
+    {
+      "news_id": "44a058f2816866296eab",
+      "title": "问HN：我可以使用人工智能自动爬取和翻译吗？",
+      "start_seconds": 516.26,
+      "duration_seconds": 34.0
+    },
+    {
+      "news_id": "89d3b363ffd5731d0bf8",
+      "title": "Show HN：将AAA级HTN和实用型AI引入一款20年前的《魔兽世界》模拟器",
+      "start_seconds": 550.26,
+      "duration_seconds": 39.48
+    },
+    {
+      "news_id": "13f29e9ef637c2321c23",
+      "title": "数学改变的那一天：人工智能危机[视频]",
+      "start_seconds": 589.74,
+      "duration_seconds": 36.94
+    },
+    {
+      "news_id": "d1af7ba948333ce62076",
+      "title": "7,644 个手工绘制的图标，适用于设计师、开发者和 AI 驱动的工作流程",
+      "start_seconds": 626.68,
+      "duration_seconds": 36.92
+    },
+    {
+      "news_id": "65bed853c6a1736d4117",
+      "title": "告诉HN：人工智能的诞生是人类历史上最重要的时刻之一",
+      "start_seconds": 663.6,
+      "duration_seconds": 28.52
+    }
+  ]
+}

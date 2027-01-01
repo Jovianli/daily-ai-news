@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:44:16.205802+08:00",
+  "title": "2026-11-29 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "2af49dfd9704840b118c",
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "importance": 0.7583,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "kind": "media",
+          "published_at": "2026-11-28T20:45:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7c875fdd7738d5e8023f",
+      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+      "summary": "在苹果今年夏天起诉OpenAI之后，OpenAI也以牙还牙，提起了反诉。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "importance": 0.7397,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "kind": "media",
+          "published_at": "2026-11-28T17:46:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3b601806e50ea4100b90",
+      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+      "summary": "Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "importance": 0.7161,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "kind": "media",
+          "published_at": "2026-11-28T14:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "bac1777f48c1ef94d615",
+      "title": "三星正在测试一项功能，该功能可以改变您已经拍摄的照片的角度",
+      "summary": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“Recompose”（重构）的功能，该功能可能允许您在拍摄照片后更改照片的角度。该代码是三星照片编辑器应用程序的一部分，并内置于",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T18:54:58+00:00",
+      "importance": 0.6218,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "kind": "media",
+          "published_at": "2026-11-28T18:54:58+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1238713f440f690e9acc",
+      "title": "人工智能机器人对英国餐厅预订造成严重破坏",
+      "summary": "文章网址：https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse 评论网址：https://news.ycombinator.com/item?id=50684252 点赞数：4 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-29T01:59:35+00:00",
+      "importance": 0.6011,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+          "kind": "social",
+          "published_at": "2026-11-29T01:59:35+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "267d2a30bf26e01060a0",
+      "title": "佛罗里达州男子因冒充人工智能主播实施加密货币诈骗而被判处47个月监禁",
+      "summary": "文章网址：https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer 评论网址：https://news.ycombinator.com/item?id=50683381 点赞数：3 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T23:42:25+00:00",
+      "importance": 0.5868,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
+          "kind": "social",
+          "published_at": "2026-11-28T23:42:25+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "319f463cce75ff29a267",
+      "title": "人工智能可能很快就会改变理论物理学家的意义",
+      "summary": "文章网址： https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/评论网址： https://news.ycombinator.com/item?id=50683223积分： 3 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T23:19:46+00:00",
+      "importance": 0.5844,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+          "kind": "social",
+          "published_at": "2026-11-28T23:19:46+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a79fbf7e48022d210c46",
+      "title": "MatchBit：适用于您的AI代理的匹配API",
+      "summary": "文章网址： https://www.matchbit.ai/评论网址： https://news.ycombinator.com/item?id=50683089积分： 1 #评论： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T23:00:43+00:00",
+      "importance": 0.5824,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.matchbit.ai",
+          "kind": "social",
+          "published_at": "2026-11-28T23:00:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8757149d36755100a44f",
+      "title": "Show HN：我们审计了32款开源应用程序；其中26款为它们不需要的LLM代币付费",
+      "summary": "大家好，我们是HN。我们开发了LM Warden，这是一个自托管的LLM网关，因此我们每天都在研究应用程序实际向模型API发送的内容。我们看到同样的错误一再出现；在拥有数千个项目的GitHub上随处可见。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-11-28T22:36:44+00:00",
+      "importance": 0.5799,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://lmwarden.com/leanprompt/audits",
+          "kind": "social",
+          "published_at": "2026-11-28T22:36:44+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "09e2599e0a76cc0cb169",
+      "title": "马斯克希望将人工智能送入太空。这是为了钱，而不是为了火星",
+      "summary": "文章网址：https://www.youtube.com/watch?v=yGuj9rIUfWI评论网址：https://news.ycombinator.com/item?id=50682501积分：3 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T21:54:08+00:00",
+      "importance": 0.5755,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
+          "kind": "social",
+          "published_at": "2026-11-28T21:54:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3cc9cfaa920b735245e8",
+      "title": "洛杉矶学校屏蔽谷歌的AI功能，考虑弃用其产品",
+      "summary": "文章网址：https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features 评论网址：https://news.ycombinator.com/item?id=50682205 点赞数：7 # 评论数：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T21:24:12+00:00",
+      "importance": 0.5724,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+          "kind": "social",
+          "published_at": "2026-11-28T21:24:12+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ac95856970d5301ba713",
+      "title": "Show HN：Preflight CLI – 用于评估AI编码代理技能的本地扫描器",
+      "summary": "https://deepwissen.com/articles/why-i-built-preflight/评论网址： https://news.ycombinator.com/item?id=50682134积分：2 #评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T21:17:54+00:00",
+      "importance": 0.5717,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://deepwissen.com/articles/why-i-built-preflight",
+          "kind": "social",
+          "published_at": "2026-11-28T21:17:54+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f9a713fb9a5a6d5671cb",
+      "title": "《纽约时报》的新任人工智能专栏作家由Anthropic的投资者出资聘请",
+      "summary": "文章网址：https://x.com/i/trending/2126384772712648849评论网址：https://news.ycombinator.com/item?id=50681817积分：7 # 评论数：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:42:10+00:00",
+      "importance": 0.568,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://x.com/i/trending/2126384772712648849",
+          "kind": "social",
+          "published_at": "2026-11-28T20:42:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e6cf79cdc22f361d1a2d",
+      "title": "人工智能是否刚刚破解了互联网加密？传闻中的“重磅炸弹”令科学家们大为震惊",
+      "summary": "文章网址：https://www.nature.com/articles/d41586-026-03875-6评论网址：https://news.ycombinator.com/item?id=50681753积分：3 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:34:50+00:00",
+      "importance": 0.5672,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.nature.com/articles/d41586-026-03875-6",
+          "kind": "social",
+          "published_at": "2026-11-28T20:34:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f652a03a8dc8b07cd4e4",
+      "title": "Show HN：我为Windows开发了一款开源AI面试助手",
+      "summary": "文章网址：https://floxolab.com/blog/build-free-ai-interview-assistant评论网址：https://news.ycombinator.com/item?id=50681630积分：1 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:21:17+00:00",
+      "importance": 0.5658,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
+          "kind": "social",
+          "published_at": "2026-11-28T20:21:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f25ded1bf7e13e714cdb",
+      "title": "Character.ai 破产拍卖 2100 万用户的私人聊天记录",
+      "summary": "文章网址：https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ 评论网址：https://news.ycombinator.com/item?id=50681538 点赞数：53 # 评论数：13",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:10:36+00:00",
+      "importance": 0.5647,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+          "kind": "social",
+          "published_at": "2026-11-28T20:10:36+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "bcb498dc2653bd6103d4",
+      "title": "Show HN：Minichessgames.com – 适合儿童学习基础知识的国际象棋游戏",
+      "summary": "我一直在断断续续地与我8岁的女儿一起搭建这个网站，以帮助她学习国际象棋的基础知识。大多数棋局使用较少的棋子（马对国王、兵对兵）。还有一组迷宫：",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T19:58:13+00:00",
+      "importance": 0.5634,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.minichessgames.com",
+          "kind": "social",
+          "published_at": "2026-11-28T19:58:13+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9a597d3dcf293c5d7a09",
+      "title": "LLM.asm：环-1内核外科医生",
+      "summary": "文章网址：https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon评论网址：https://news.ycombinator.com/item?id=50681181积分：3 # 评论数：1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-11-28T19:30:22+00:00",
+      "importance": 0.5605,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+          "kind": "social",
+          "published_at": "2026-11-28T19:30:22+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-11-29.wav?v=1795920264487500700",
+  "chapters": [
+    {
+      "news_id": "2af49dfd9704840b118c",
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "start_seconds": 14.16,
+      "duration_seconds": 20.86
+    },
+    {
+      "news_id": "7c875fdd7738d5e8023f",
+      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+      "start_seconds": 35.02,
+      "duration_seconds": 21.04
+    },
+    {
+      "news_id": "3b601806e50ea4100b90",
+      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+      "start_seconds": 56.06,
+      "duration_seconds": 23.14
+    },
+    {
+      "news_id": "bac1777f48c1ef94d615",
+      "title": "三星正在测试一项功能，该功能可以改变您已经拍摄的照片的角度",
+      "start_seconds": 79.2,
+      "duration_seconds": 37.48
+    },
+    {
+      "news_id": "1238713f440f690e9acc",
+      "title": "人工智能机器人对英国餐厅预订造成严重破坏",
+      "start_seconds": 116.68,
+      "duration_seconds": 45.5
+    },
+    {
+      "news_id": "267d2a30bf26e01060a0",
+      "title": "佛罗里达州男子因冒充人工智能主播实施加密货币诈骗而被判处47个月监禁",
+      "start_seconds": 162.18,
+      "duration_seconds": 52.06
+    },
+    {
+      "news_id": "319f463cce75ff29a267",
+      "title": "人工智能可能很快就会改变理论物理学家的意义",
+      "start_seconds": 214.24,
+      "duration_seconds": 45.84
+    },
+    {
+      "news_id": "a79fbf7e48022d210c46",
+      "title": "MatchBit：适用于您的AI代理的匹配API",
+      "start_seconds": 260.08,
+      "duration_seconds": 32.84
+    },
+    {
+      "news_id": "8757149d36755100a44f",
+      "title": "Show HN：我们审计了32款开源应用程序；其中26款为它们不需要的LLM代币付费",
+      "start_seconds": 292.92,
+      "duration_seconds": 42.26
+    },
+    {
+      "news_id": "09e2599e0a76cc0cb169",
+      "title": "马斯克希望将人工智能送入太空。这是为了钱，而不是为了火星",
+      "start_seconds": 335.18,
+      "duration_seconds": 38.88
+    },
+    {
+      "news_id": "3cc9cfaa920b735245e8",
+      "title": "洛杉矶学校屏蔽谷歌的AI功能，考虑弃用其产品",
+      "start_seconds": 374.06,
+      "duration_seconds": 47.8
+    },
+    {
+      "news_id": "ac95856970d5301ba713",
+      "title": "Show HN：Preflight CLI – 用于评估AI编码代理技能的本地扫描器",
+      "start_seconds": 421.86,
+      "duration_seconds": 37.58
+    },
+    {
+      "news_id": "f9a713fb9a5a6d5671cb",
+      "title": "《纽约时报》的新任人工智能专栏作家由Anthropic的投资者出资聘请",
+      "start_seconds": 459.44,
+      "duration_seconds": 39.14
+    },
+    {
+      "news_id": "e6cf79cdc22f361d1a2d",
+      "title": "人工智能是否刚刚破解了互联网加密？传闻中的“重磅炸弹”令科学家们大为震惊",
+      "start_seconds": 498.58,
+      "duration_seconds": 42.34
+    },
+    {
+      "news_id": "f652a03a8dc8b07cd4e4",
+      "title": "Show HN：我为Windows开发了一款开源AI面试助手",
+      "start_seconds": 540.92,
+      "duration_seconds": 38.1
+    },
+    {
+      "news_id": "f25ded1bf7e13e714cdb",
+      "title": "Character.ai 破产拍卖 2100 万用户的私人聊天记录",
+      "start_seconds": 579.02,
+      "duration_seconds": 44.84
+    },
+    {
+      "news_id": "bcb498dc2653bd6103d4",
+      "title": "Show HN：Minichessgames.com – 适合儿童学习基础知识的国际象棋游戏",
+      "start_seconds": 623.86,
+      "duration_seconds": 33.38
+    },
+    {
+      "news_id": "9a597d3dcf293c5d7a09",
+      "title": "LLM.asm：环-1内核外科医生",
+      "start_seconds": 657.24,
+      "duration_seconds": 40.72
+    }
+  ]
+}

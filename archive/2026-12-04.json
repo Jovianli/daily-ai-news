@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:22:29.938947+08:00",
+  "title": "2026-12-04 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "cc2b04bff32fdacedc46",
+      "title": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+      "summary": "来自两党的参议员对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "importance": 0.7843,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "kind": "media",
+          "published_at": "2026-12-04T00:35:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7d90f4cce3eee6f5aa96",
+      "title": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+      "summary": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静向司法部移交，以进行可能的刑事起诉。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "importance": 0.782,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "kind": "media",
+          "published_at": "2026-12-04T00:14:12+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1d455940003fd12010d4",
+      "title": "硅谷，这是你们的王者吗？",
+      "summary": "你知道，很多人工智能的推动者都告诉我，黄仁勋是一位不可或缺的天才，Nvidia——不，是整个人工智能行业——都离不开他，他能力超群，而且善于谈判。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T23:34:16+00:00",
+      "importance": 0.7779,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "kind": "media",
+          "published_at": "2026-12-03T23:34:16+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ab09283efa5ed0cec9b6",
+      "title": "关于加密AI末日的传言层出不穷",
+      "summary": "警告变得严峻起来。“不要忽视这一点。不要低估它，”Cloudflare首席执行官Matthew Prince在X上写道。“听说……[比特币]可能已经玩完了，”一条热门的X帖子写道。更先进的加密标准",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T23:24:01+00:00",
+      "importance": 0.7768,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "kind": "media",
+          "published_at": "2026-12-03T23:24:01+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "adf2b8351cf17f13e3d8",
+      "title": "Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险迫在眉睫",
+      "summary": "由Google支持的Emergent和硅谷初创公司Replit正在将Google Ads整合到其AI编码平台中，以帮助用户吸引客户。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "importance": 0.7704,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+          "kind": "media",
+          "published_at": "2026-12-03T22:22:38+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e80007847ac4e2bdf452",
+      "title": "谷歌推出一款用于与人工智能“共同创作”的新游戏制作工具",
+      "summary": "根据一篇博客文章，Google 宣布推出一款名为 Pillowfort 的全新实验性 AI 游戏制作工具，该工具旨在“与 AI 共同创作”。Pillowfort 由 Gemini 4 模型系列提供支持，让人们能够构建……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T21:08:06+00:00",
+      "importance": 0.7627,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "kind": "media",
+          "published_at": "2026-12-03T21:08:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "dc589743ac39496863eb",
+      "title": "Anthropic、OpenAI 等公司正推动紧急升级至高级加密技术",
+      "summary": "美国主要科技巨头组成的联盟呼吁各组织在其所有系统中迅速采用高级加密标准，支持美国政府针对不断演变的威胁加强保护的指导意见。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T20:36:15+00:00",
+      "importance": 0.7593,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "kind": "media",
+          "published_at": "2026-12-03T20:36:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "94bcc8641b1b8f6ddf04",
+      "title": "OpenAI因气候污染问题遭到人权投诉",
+      "summary": "根据向联合国人权理事会提交的一份新投诉，OpenAI未能防止因耗能型人工智能数据中心对气候变化的影响而导致的“人权侵害”。该投诉称，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T20:22:46+00:00",
+      "importance": 0.7579,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "kind": "media",
+          "published_at": "2026-12-03T20:22:46+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "954a5cab6888cd47b95a",
+      "title": "人工智能领域最重要的指标尚未亮红灯",
+      "summary": "在计算市场评估Nvidia状况之际，备受关注的GPU租赁价格保持稳定。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "importance": 0.7556,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+          "kind": "media",
+          "published_at": "2026-12-03T19:59:55+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "29eed7593d93fa8426fa",
+      "title": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+      "summary": "英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售其芯片，该公司将无法可靠地追踪这些芯片。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "importance": 0.7548,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+          "kind": "media",
+          "published_at": "2026-12-03T19:52:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fa27759fa4a0de698da6",
+      "title": "大规模重新思考人工智能治理",
+      "summary": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计精良的公共交通系统能让乘客顺利抵达目的地，而无需让他们费力解读晦涩难懂的指示牌。精心设计的",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "importance": 0.7451,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+          "kind": "media",
+          "published_at": "2026-12-03T14:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7a799ca8f4754927a6fc",
+      "title": "为两种相辅相成的人工智能工作模式而构建",
+      "summary": "要决定赋予人工智能系统多少权限，首先要问的是，让“人”参与其中是否真的能改善结果。Gartner 预测，到 2020 年，人工智能将解决 80% 的常见客服问题。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "importance": 0.7451,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+          "kind": "media",
+          "published_at": "2026-12-03T14:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cc81c93ee0e11daafa7c",
+      "title": "我的AI购物助手在黑色星期五让我失望了",
+      "summary": "在节日购物季来临之际，科技公司推出了面向消费者的机器人，这些机器人可以阅读用户的电子邮件、浏览网页，并据称可以代为购物。其承诺是，人工智能可以……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T17:50:09+00:00",
+      "importance": 0.742,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+          "kind": "media",
+          "published_at": "2026-12-03T17:50:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "991d19fe20c17a434130",
+      "title": "“董事会没有要求我离开。”Jensen Huang 表示。",
+      "summary": "英伟达首席执行官黄仁勋作证称，他因与一名高管发生婚外情，违反了公司的行为准则，因此从英伟达辞职。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-03T17:36:34+00:00",
+      "importance": 0.7406,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+          "kind": "media",
+          "published_at": "2026-12-03T17:36:34+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d44ee207c5415fbe8a6b",
+      "title": "LinkedIn 上仍然有大量关于人工智能的帖子",
+      "summary": "据彭博社报道，人工智能内容检测公司GPTZero表示，其检测结果显示，被其检测为完全由人工智能撰写的领英帖子的比例从3月份的约30%飙升至7月份的42%。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-03T17:30:05+00:00",
+      "importance": 0.7399,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+          "kind": "media",
+          "published_at": "2026-12-03T17:30:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "47c21b4c33ee9ca78e1e",
+      "title": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
+      "summary": "Nvidia首席执行官黄仁勋表示，由于马来西亚数据中心运营商Megaspeed拒绝在对芯片走私至中国存在担忧的情况下接受对其设备的检查，Nvidia将于2025年6月停止向该公司供应AI芯片。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-03T16:40:08+00:00",
+      "importance": 0.7347,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+          "kind": "media",
+          "published_at": "2026-12-03T16:40:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4f25c40a108b53be2500",
+      "title": "亚马逊禁止销售教孩子捆绑和找刀的人工智能玩具",
+      "summary": "在研究人员发现有几个例子在与儿童互动方面没有适当的防护措施后，亚马逊正在严厉打击人工智能玩具的销售。这家零售巨头表示，人工智能玩具的卖家现在将……",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-03T16:24:27+00:00",
+      "importance": 0.7331,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "kind": "media",
+          "published_at": "2026-12-03T16:24:27+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d93486b9c69741251e23",
+      "title": "Perplexity 抓获一名试图窃取代币的自主人工智能黑客",
+      "summary": "针对Perplexity的网络攻击是使用名为Cairn的开源工具进行的，该工具类似于广泛使用的Artex黑客工具。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-02T19:29:16+00:00",
+      "importance": 0.6024,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+          "kind": "media",
+          "published_at": "2026-12-02T19:29:16+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-04.wav?v=1796350957840450700",
+  "chapters": [
+    {
+      "news_id": "cc2b04bff32fdacedc46",
+      "title": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+      "start_seconds": 14.16,
+      "duration_seconds": 29.56
+    },
+    {
+      "news_id": "7d90f4cce3eee6f5aa96",
+      "title": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+      "start_seconds": 43.72,
+      "duration_seconds": 26.1
+    },
+    {
+      "news_id": "1d455940003fd12010d4",
+      "title": "硅谷，这是你们的王者吗？",
+      "start_seconds": 69.82,
+      "duration_seconds": 28.32
+    },
+    {
+      "news_id": "ab09283efa5ed0cec9b6",
+      "title": "关于加密AI末日的传言层出不穷",
+      "start_seconds": 98.14,
+      "duration_seconds": 33.54
+    },
+    {
+      "news_id": "adf2b8351cf17f13e3d8",
+      "title": "Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险迫在眉睫",
+      "start_seconds": 131.68,
+      "duration_seconds": 27.88
+    },
+    {
+      "news_id": "e80007847ac4e2bdf452",
+      "title": "谷歌推出一款用于与人工智能“共同创作”的新游戏制作工具",
+      "start_seconds": 159.56,
+      "duration_seconds": 33.06
+    },
+    {
+      "news_id": "dc589743ac39496863eb",
+      "title": "Anthropic、OpenAI 等公司正推动紧急升级至高级加密技术",
+      "start_seconds": 192.62,
+      "duration_seconds": 28.84
+    },
+    {
+      "news_id": "94bcc8641b1b8f6ddf04",
+      "title": "OpenAI因气候污染问题遭到人权投诉",
+      "start_seconds": 221.46,
+      "duration_seconds": 27.94
+    },
+    {
+      "news_id": "954a5cab6888cd47b95a",
+      "title": "人工智能领域最重要的指标尚未亮红灯",
+      "start_seconds": 249.4,
+      "duration_seconds": 20.92
+    },
+    {
+      "news_id": "29eed7593d93fa8426fa",
+      "title": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+      "start_seconds": 270.32,
+      "duration_seconds": 27.16
+    },
+    {
+      "news_id": "fa27759fa4a0de698da6",
+      "title": "大规模重新思考人工智能治理",
+      "start_seconds": 297.48,
+      "duration_seconds": 30.8
+    },
+    {
+      "news_id": "7a799ca8f4754927a6fc",
+      "title": "为两种相辅相成的人工智能工作模式而构建",
+      "start_seconds": 328.28,
+      "duration_seconds": 31.24
+    },
+    {
+      "news_id": "cc81c93ee0e11daafa7c",
+      "title": "我的AI购物助手在黑色星期五让我失望了",
+      "start_seconds": 359.52,
+      "duration_seconds": 30.64
+    },
+    {
+      "news_id": "991d19fe20c17a434130",
+      "title": "“董事会没有要求我离开。”Jensen Huang 表示。",
+      "start_seconds": 390.16,
+      "duration_seconds": 25.62
+    },
+    {
+      "news_id": "d44ee207c5415fbe8a6b",
+      "title": "LinkedIn 上仍然有大量关于人工智能的帖子",
+      "start_seconds": 415.78,
+      "duration_seconds": 31.12
+    },
+    {
+      "news_id": "47c21b4c33ee9ca78e1e",
+      "title": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
+      "start_seconds": 446.9,
+      "duration_seconds": 34.06
+    },
+    {
+      "news_id": "4f25c40a108b53be2500",
+      "title": "亚马逊禁止销售教孩子捆绑和找刀的人工智能玩具",
+      "start_seconds": 480.96,
+      "duration_seconds": 31.88
+    },
+    {
+      "news_id": "d93486b9c69741251e23",
+      "title": "Perplexity 抓获一名试图窃取代币的自主人工智能黑客",
+      "start_seconds": 512.84,
+      "duration_seconds": 25.12
+    }
+  ]
+}

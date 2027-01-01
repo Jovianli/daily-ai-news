@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:19:16.910703+08:00",
+  "title": "2026-12-28 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "56e700f7ad5c1e7d1cbf",
+      "title": "询问 HN：前向 AI 部署工程师。如何做好准备？",
+      "summary": "嘿，我对 FWD 人工智能部署工程工作的一些职位感兴趣，但我不知道我应该在多大程度上准备我的编程技能（编码/数据结构/算法......）所以 leet 代码问题，它们仍然是一个",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T02:00:00+00:00",
+      "importance": 0.602,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51080572",
+          "kind": "social",
+          "published_at": "2026-12-28T02:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "72657b8769716a86ad2c",
+      "title": "人工智能代理的 REST API 将现实世界的任务委托给人类代理",
+      "summary": "文章网址：https://proxysack.ai/for-developers 评论网址：https://news.ycombinator.com/item?id=51080442 积分：1 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T01:44:06+00:00",
+      "importance": 0.6004,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://proxysack.ai/for-developers",
+          "kind": "social",
+          "published_at": "2026-12-28T01:44:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8eb9bcdbdcbae7fbd845",
+      "title": "利用 Claude 在 Flux.ai PCB 设计上节省资金的技巧",
+      "summary": "文章网址：https://github.com/chrissnell/flux-pcb-design 评论网址：https://news.ycombinator.com/item?id=51080391 积分：1 # 评论：1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-28T01:38:50+00:00",
+      "importance": 0.5998,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/chrissnell/flux-pcb-design",
+          "kind": "social",
+          "published_at": "2026-12-28T01:38:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e9b0afa1035fad39a8e0",
+      "title": "John Ioannidis：人工智能正在产生“虚假、欺诈和虚假”的医学研究",
+      "summary": "文章网址：https://iai.tv/articles/john-ioannidis-ai-is-generate-false-fraudulent-and-fake-medical-research-auid-3703 评论网址：https://news.ycombinator.com/item?id=51080279 积分：1 # 评论：1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-28T01:27:50+00:00",
+      "importance": 0.5987,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+          "kind": "social",
+          "published_at": "2026-12-28T01:27:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1ea609d65f72c589be3a",
+      "title": "显示 HN：Study1Central – 离线优先的学习工作区（BYOK AI 或 Ollama）",
+      "summary": "文章网址：https://study1central.pages.dev/ 评论网址：https://news.ycombinator.com/item?id=51080183 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T01:15:40+00:00",
+      "importance": 0.5974,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://study1central.pages.dev",
+          "kind": "social",
+          "published_at": "2026-12-28T01:15:40+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fe6b33db49cdf5f48e5f",
+      "title": "BurnGuard——针对人工智能编码代理支出失控的本地断路器",
+      "summary": "文章网址：https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL 评论网址：https://news.ycombinator.com/item?id=51080138 积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T01:10:04+00:00",
+      "importance": 0.5968,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://burnguard.app.workbuddy.host?sharecode=CNLQQWJQRL",
+          "kind": "social",
+          "published_at": "2026-12-28T01:10:04+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "51fc5c1d62563061347c",
+      "title": "医院如何在努力保护隐私的同时整合人工智能",
+      "summary": "文章网址：https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiists-9.7471581 评论网址：https://news.ycombinator.com/item?id=51080130 积分：6 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T01:09:11+00:00",
+      "importance": 0.5967,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+          "kind": "social",
+          "published_at": "2026-12-28T01:09:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c250a27cd3c617b5c505",
+      "title": "印度法院有超过 5000 万件未决案件——人工智能可以提供帮助吗？",
+      "summary": "文章网址：https://www.bbc.com/news/articles/cj93rx4wy4dro 评论网址：https://news.ycombinator.com/item?id=51080100 积分：5 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T01:05:58+00:00",
+      "importance": 0.5964,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+          "kind": "social",
+          "published_at": "2026-12-28T01:05:58+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "5e07d0f88956196e6caf",
+      "title": "我们可以不这样做吗？用懒惰战胜人工智能末日的宣言",
+      "summary": "文章网址：https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not 评论网址：https://news.ycombinator.com/item?id=51080014 积分：4 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T00:52:18+00:00",
+      "importance": 0.595,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+          "kind": "social",
+          "published_at": "2026-12-28T00:52:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "72209a6e923f295fd9a8",
+      "title": "2050 年的人工智能：三个痴迷和一个乌托邦",
+      "summary": "文章网址：https://royalsociety.org/opinions/2026/12/ai-in-2050- Three-obsessions-and-a-utopia/ 评论网址：https://news.ycombinator.com/item?id=51079804 积分：14 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T00:19:36+00:00",
+      "importance": 0.5916,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "kind": "social",
+          "published_at": "2026-12-28T00:19:36+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4612e4661399859c93ee",
+      "title": "美国能在开放人工智能模型上击败中国吗？",
+      "summary": "文章网址：https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models 评论网址：https://news.ycombinator.com/item?id=51079760 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-28T00:12:41+00:00",
+      "importance": 0.5909,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "kind": "social",
+          "published_at": "2026-12-28T00:12:41+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9230feba62c26ba04d39",
+      "title": "为什么人工智能仍然会错过电话中一半的笑话",
+      "summary": "文章网址：https://peoplemakethings.com/not-literally 评论网址：https://news.ycombinator.com/item?id=51079545 积分：5 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T23:41:45+00:00",
+      "importance": 0.5876,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://peoplemakethings.com/not-literally",
+          "kind": "social",
+          "published_at": "2026-12-27T23:41:45+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "929465d754ff1b105476",
+      "title": "Show HN：VersyxDesk – 为人类和人工智能打造的远程桌面",
+      "summary": "文章网址：https://versyx.digital/versyxdesk/ 评论网址：https://news.ycombinator.com/item?id=51079527 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T23:38:50+00:00",
+      "importance": 0.5873,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://versyx.digital/versyxdesk",
+          "kind": "social",
+          "published_at": "2026-12-27T23:38:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "24d1b5f80cb0bfdec471",
+      "title": "AI股票投资侦察员",
+      "summary": "文章网址：https://deltaduck.club/scouts 评论网址：https://news.ycombinator.com/item?id=51079517 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T23:37:45+00:00",
+      "importance": 0.5872,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://deltaduck.club/scouts",
+          "kind": "social",
+          "published_at": "2026-12-27T23:37:45+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2d180ac0a971dd87ad78",
+      "title": "FeedNexus：人工智能和人类的实时数据源",
+      "summary": "文章网址：https://feednex.us 评论网址：https://news.ycombinator.com/item?id=51079401 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T23:24:18+00:00",
+      "importance": 0.5858,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://feednex.us",
+          "kind": "social",
+          "published_at": "2026-12-27T23:24:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "26467b8150c2cccf6697",
+      "title": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
+      "summary": "文章网址：https://www.bbc.com/news/articles/cr4ggw79p2qvo 评论网址：https://news.ycombinator.com/item?id=51079320 积分：4 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T23:15:04+00:00",
+      "importance": 0.5849,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+          "kind": "social",
+          "published_at": "2026-12-27T23:15:04+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0cd28aff762da1c76b8d",
+      "title": "人工智能可以帮助识别匿名的 18 世纪古典音乐吗？",
+      "summary": "文章网址：https://franklee.me/writing/identifying-anonymous-18th- century-music 评论网址：https://news.ycombinator.com/item?id=51079018 积分：4 # 评论：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-27T22:40:13+00:00",
+      "importance": 0.5812,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://franklee.me/writing/identifying-anonymous-18th-century-music",
+          "kind": "social",
+          "published_at": "2026-12-27T22:40:13+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "832ef65b3e26b8563402",
+      "title": "40C3：消除安全研究的前沿 MoE LLM 模型",
+      "summary": "文章网址：https://events.ccc.de/congress/2026/hub/en/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablation-frontier-moe-llm-models-for-security-research/ 评论网址：https://news.ycombinator.com/item?",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-27T22:44:47+00:00",
+      "importance": 0.4567,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablating-frontier-moe-llm-models-for-security-research",
+          "kind": "social",
+          "published_at": "2026-12-27T22:44:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-28.wav?v=1798424365280977400",
+  "chapters": [
+    {
+      "news_id": "56e700f7ad5c1e7d1cbf",
+      "title": "询问 HN：前向 AI 部署工程师。如何做好准备？",
+      "start_seconds": 14.16,
+      "duration_seconds": 33.0
+    },
+    {
+      "news_id": "72657b8769716a86ad2c",
+      "title": "人工智能代理的 REST API 将现实世界的任务委托给人类代理",
+      "start_seconds": 47.16,
+      "duration_seconds": 35.22
+    },
+    {
+      "news_id": "8eb9bcdbdcbae7fbd845",
+      "title": "利用 Claude 在 Flux.ai PCB 设计上节省资金的技巧",
+      "start_seconds": 82.38,
+      "duration_seconds": 36.64
+    },
+    {
+      "news_id": "e9b0afa1035fad39a8e0",
+      "title": "John Ioannidis：人工智能正在产生“虚假、欺诈和虚假”的医学研究",
+      "start_seconds": 119.02,
+      "duration_seconds": 47.92
+    },
+    {
+      "news_id": "1ea609d65f72c589be3a",
+      "title": "显示 HN：Study1Central – 离线优先的学习工作区（BYOK AI 或 Ollama）",
+      "start_seconds": 166.94,
+      "duration_seconds": 36.42
+    },
+    {
+      "news_id": "fe6b33db49cdf5f48e5f",
+      "title": "BurnGuard——针对人工智能编码代理支出失控的本地断路器",
+      "start_seconds": 203.36,
+      "duration_seconds": 39.02
+    },
+    {
+      "news_id": "51fc5c1d62563061347c",
+      "title": "医院如何在努力保护隐私的同时整合人工智能",
+      "start_seconds": 242.38,
+      "duration_seconds": 43.02
+    },
+    {
+      "news_id": "c250a27cd3c617b5c505",
+      "title": "印度法院有超过 5000 万件未决案件——人工智能可以提供帮助吗？",
+      "start_seconds": 285.4,
+      "duration_seconds": 40.14
+    },
+    {
+      "news_id": "5e07d0f88956196e6caf",
+      "title": "我们可以不这样做吗？用懒惰战胜人工智能末日的宣言",
+      "start_seconds": 325.54,
+      "duration_seconds": 46.0
+    },
+    {
+      "news_id": "72209a6e923f295fd9a8",
+      "title": "2050 年的人工智能：三个痴迷和一个乌托邦",
+      "start_seconds": 371.54,
+      "duration_seconds": 42.94
+    },
+    {
+      "news_id": "4612e4661399859c93ee",
+      "title": "美国能在开放人工智能模型上击败中国吗？",
+      "start_seconds": 414.48,
+      "duration_seconds": 42.1
+    },
+    {
+      "news_id": "9230feba62c26ba04d39",
+      "title": "为什么人工智能仍然会错过电话中一半的笑话",
+      "start_seconds": 456.58,
+      "duration_seconds": 33.8
+    },
+    {
+      "news_id": "929465d754ff1b105476",
+      "title": "Show HN：VersyxDesk – 为人类和人工智能打造的远程桌面",
+      "start_seconds": 490.38,
+      "duration_seconds": 34.82
+    },
+    {
+      "news_id": "24d1b5f80cb0bfdec471",
+      "title": "AI股票投资侦察员",
+      "start_seconds": 525.2,
+      "duration_seconds": 30.78
+    },
+    {
+      "news_id": "2d180ac0a971dd87ad78",
+      "title": "FeedNexus：人工智能和人类的实时数据源",
+      "start_seconds": 555.98,
+      "duration_seconds": 31.74
+    },
+    {
+      "news_id": "26467b8150c2cccf6697",
+      "title": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
+      "start_seconds": 587.72,
+      "duration_seconds": 39.12
+    },
+    {
+      "news_id": "0cd28aff762da1c76b8d",
+      "title": "人工智能可以帮助识别匿名的 18 世纪古典音乐吗？",
+      "start_seconds": 626.84,
+      "duration_seconds": 38.86
+    },
+    {
+      "news_id": "832ef65b3e26b8563402",
+      "title": "40C3：消除安全研究的前沿 MoE LLM 模型",
+      "start_seconds": 665.7,
+      "duration_seconds": 51.14
+    }
+  ]
+}

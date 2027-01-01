@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:28:15.180825+08:00",
+  "title": "2026-12-15 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "974ad9b2839a5e5f6e74",
+      "title": "OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜",
+      "summary": "在节日工坊中探索 OpenAI 和 NORAD 的三项节日活动。为小精灵打扮，设计您自己的玩具，或者为经典节日故事增添您自己的创意。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "importance": 0.8243,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "kind": "official",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "07658956d3a447949aaa",
+      "title": "保险是解决之道吗？",
+      "summary": "Dean Ball探讨了保险公司如何利用独立评估来为研究实验室内部失去对前沿人工智能代理的控制的风险定价。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "importance": 0.8118,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "kind": "official",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "062ab09e0119b326dbd6",
+      "title": "在超智能时代保留人类的理解力",
+      "summary": "OpenAI概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为何其不会追求完全的递归自我改进。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "importance": 0.7743,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "kind": "official",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能的建设“资金充足”，直至2030年。",
+      "summary": "尽管如此，甲骨文的剩余履约义务仍表明了资本支出与收入之间的差距。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "importance": 0.7732,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "kind": "media",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fa0d3ef09ce9df110f0c",
+      "title": "人工智能克隆经济",
+      "summary": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。10月份，我与半退休的Brian Michel进行了一次愉快但令人不安的通话。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "importance": 0.7587,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+          "kind": "media",
+          "published_at": "2026-12-14T18:07:49+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a9c456a3b56e835a632b",
+      "title": "AI 粉丝电影不具备其低成本前作的人文魅力",
+      "summary": "今年大多数像《奥德修斯：陨落》这样的大型AI“电影”都只是对影院大片的拙劣模仿。这些作品都很粗糙，但您可以看到创作者是如何试图模仿专业电影的观感。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T20:44:15+00:00",
+      "importance": 0.748,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "kind": "media",
+          "published_at": "2026-12-14T20:44:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3d2aa9220e1a9c062738",
+      "title": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
+      "summary": "Perplexity 向企业人工智能的转型正在取得成效。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "importance": 0.7477,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+          "kind": "media",
+          "published_at": "2026-12-14T20:41:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2ee69351b67c683479d9",
+      "title": "OpenAI的Skydive提供高速语音控制的计算机使用体验",
+      "summary": "Skydive 让您能够直接与 OpenAI 的模型对话，从而控制您的计算机。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "importance": 0.7411,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "kind": "media",
+          "published_at": "2026-12-14T19:38:11+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "29af788cd2ea3f59e35a",
+      "title": "OpenAI声称，ChatGPT使用您的电脑的速度将比您使用Skydive的速度更快",
+      "summary": "OpenAI 正在对 ChatGPT 的 macOS 桌面应用程序进行重大升级，并表示现在该应用程序可以控制您的电脑，以“比人类所需时间短得多”的速度完成任务。它将这种更快的界面称为Skydiv。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:34:24+00:00",
+      "importance": 0.7407,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "kind": "media",
+          "published_at": "2026-12-14T19:34:24+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9828bdc533d4108b0a46",
+      "title": "苹果表示，Siri 摘要和实时回放功能不会随其最新软件更新一同发布",
+      "summary": "苹果表示，它正在继续完善其音频智能功能，同时在其应用程序和设备中推出新的Siri人工智能工具。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T19:32:28+00:00",
+      "importance": 0.7405,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+          "kind": "media",
+          "published_at": "2026-12-14T19:32:28+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b51abb30b89b27d7dfcf",
+      "title": "苹果iOS 27.3更新扩展了Siri AI功能",
+      "summary": "苹果刚刚发布了iOS 27.3，为Siri AI引入了更多功能，并对iPhone上的Safari、健康和Apple TV应用进行了额外更新。这是自苹果推出……以来的又一次重大软件更新。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T18:32:19+00:00",
+      "importance": 0.7342,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "kind": "media",
+          "published_at": "2026-12-14T18:32:19+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a8f9f6b7470cac8adbd5",
+      "title": "苹果首席运营官约翰·特努斯表示，他“每天都会多次”使用人工智能，而不仅仅是Siri。",
+      "summary": "如果你问约翰·特努斯（John Ternus），苹果在人工智能方面并不“被动”——它只是不想“为了技术而推出技术”。苹果公司在推出人工智能功能方面的缓慢步伐是其新任首席执行官面临的最大问题之一。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T17:37:01+00:00",
+      "importance": 0.7284,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+          "kind": "media",
+          "published_at": "2026-12-14T17:37:01+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a169ae359371af10b98f",
+      "title": "Gemini AI 正在进行一次类似 Muse 的自主性改造",
+      "summary": "Google 正在对 Gemini 进行重大升级，使其在外观和功能上更像 Meta 的 Muse 等热门 AI 代理。谷歌在这里有点在追赶。虽然可以说，Google凭借令人印象深刻的……在AI代理方面胜过了Meta，",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T16:49:08+00:00",
+      "importance": 0.7235,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "kind": "media",
+          "published_at": "2026-12-14T16:49:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "34e3f7bbc21577ad158e",
+      "title": "出版商称，Meta计划开展图书扫描业务，以便利用数百万册图书来训练人工智能",
+      "summary": "据一位代表称，Meta在训练其人工智能模型时，通过购买数百万册实体书籍并使用工业扫描仪进行扫描（在此过程中可能会将书籍损毁），旨在避免书籍盗版问题。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-14T15:40:17+00:00",
+      "importance": 0.7163,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "kind": "media",
+          "published_at": "2026-12-14T15:40:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "145f5dd3b2f3ae577dae",
+      "title": "OpenAI的新用水量和用电量数据没有反映出整体情况",
+      "summary": "OpenAI正在以芝麻粒和观看电视的秒数来衡量其环境影响，而不是以数据中心对社区的实际影响来衡量。在tokenizer.net本周发布的一份新技术报告和博客文章中，OpenAI披露了",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T15:16:47+00:00",
+      "importance": 0.7138,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "kind": "media",
+          "published_at": "2026-12-14T15:16:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4d2081e7300d2add1478",
+      "title": "Stack Overflow 的老板坚称它并没有走向消亡",
+      "summary": "今天，我将与 Stack Overflow 首席执行官 Prashanth Chandrasekar 进行对话。这是 Prasanth 第三次参加我们的节目，可以说，我们关于 Stack Overflow 是什么以及面向哪些群体的讨论发生了翻天覆地的变化。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T15:05:50+00:00",
+      "importance": 0.7127,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+          "kind": "media",
+          "published_at": "2026-12-14T15:05:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "295fb28d665ddc086ced",
+      "title": "医生每小时可赚取500美元，用于创建自己的AI克隆体",
+      "summary": "制药公司每年向医生支付数十亿美元用于市场调研，试图了解他们为何以当前的方式开具处方，但一批初创公司正押注于一种更便宜、更快捷的方法：",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "importance": 0.7078,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+          "kind": "media",
+          "published_at": "2026-12-14T10:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "709e318d336d5960c8de",
+      "title": "伦敦抗议者呼吁对人工智能隐私进行公共监管",
+      "summary": "文章网址：https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands评论网址：https://news.ycombinator.com/item?id=50900339积分：2 # 评论数：1",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-15T02:55:26+00:00",
+      "importance": 0.5966,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
+          "kind": "social",
+          "published_at": "2026-12-15T02:55:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-15.wav?v=1797308902941669200",
+  "chapters": [
+    {
+      "news_id": "974ad9b2839a5e5f6e74",
+      "title": "OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜",
+      "start_seconds": 14.16,
+      "duration_seconds": 30.6
+    },
+    {
+      "news_id": "07658956d3a447949aaa",
+      "title": "保险是解决之道吗？",
+      "start_seconds": 44.76,
+      "duration_seconds": 22.24
+    },
+    {
+      "news_id": "062ab09e0119b326dbd6",
+      "title": "在超智能时代保留人类的理解力",
+      "start_seconds": 67.0,
+      "duration_seconds": 23.98
+    },
+    {
+      "news_id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能的建设“资金充足”，直至2030年。",
+      "start_seconds": 90.98,
+      "duration_seconds": 25.64
+    },
+    {
+      "news_id": "fa0d3ef09ce9df110f0c",
+      "title": "人工智能克隆经济",
+      "start_seconds": 116.62,
+      "duration_seconds": 31.42
+    },
+    {
+      "news_id": "a9c456a3b56e835a632b",
+      "title": "AI 粉丝电影不具备其低成本前作的人文魅力",
+      "start_seconds": 148.04,
+      "duration_seconds": 30.06
+    },
+    {
+      "news_id": "3d2aa9220e1a9c062738",
+      "title": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
+      "start_seconds": 178.1,
+      "duration_seconds": 19.68
+    },
+    {
+      "news_id": "2ee69351b67c683479d9",
+      "title": "OpenAI的Skydive提供高速语音控制的计算机使用体验",
+      "start_seconds": 197.78,
+      "duration_seconds": 21.48
+    },
+    {
+      "news_id": "29af788cd2ea3f59e35a",
+      "title": "OpenAI声称，ChatGPT使用您的电脑的速度将比您使用Skydive的速度更快",
+      "start_seconds": 219.26,
+      "duration_seconds": 35.74
+    },
+    {
+      "news_id": "9828bdc533d4108b0a46",
+      "title": "苹果表示，Siri 摘要和实时回放功能不会随其最新软件更新一同发布",
+      "start_seconds": 255.0,
+      "duration_seconds": 27.5
+    },
+    {
+      "news_id": "b51abb30b89b27d7dfcf",
+      "title": "苹果iOS 27.3更新扩展了Siri AI功能",
+      "start_seconds": 282.5,
+      "duration_seconds": 32.92
+    },
+    {
+      "news_id": "a8f9f6b7470cac8adbd5",
+      "title": "苹果首席运营官约翰·特努斯表示，他“每天都会多次”使用人工智能，而不仅仅是Siri。",
+      "start_seconds": 315.42,
+      "duration_seconds": 37.52
+    },
+    {
+      "news_id": "a169ae359371af10b98f",
+      "title": "Gemini AI 正在进行一次类似 Muse 的自主性改造",
+      "start_seconds": 352.94,
+      "duration_seconds": 33.64
+    },
+    {
+      "news_id": "34e3f7bbc21577ad158e",
+      "title": "出版商称，Meta计划开展图书扫描业务，以便利用数百万册图书来训练人工智能",
+      "start_seconds": 386.58,
+      "duration_seconds": 34.5
+    },
+    {
+      "news_id": "145f5dd3b2f3ae577dae",
+      "title": "OpenAI的新用水量和用电量数据没有反映出整体情况",
+      "start_seconds": 421.08,
+      "duration_seconds": 33.56
+    },
+    {
+      "news_id": "4d2081e7300d2add1478",
+      "title": "Stack Overflow 的老板坚称它并没有走向消亡",
+      "start_seconds": 454.64,
+      "duration_seconds": 32.76
+    },
+    {
+      "news_id": "295fb28d665ddc086ced",
+      "title": "医生每小时可赚取500美元，用于创建自己的AI克隆体",
+      "start_seconds": 487.4,
+      "duration_seconds": 31.04
+    },
+    {
+      "news_id": "709e318d336d5960c8de",
+      "title": "伦敦抗议者呼吁对人工智能隐私进行公共监管",
+      "start_seconds": 518.44,
+      "duration_seconds": 47.14
+    }
+  ]
+}

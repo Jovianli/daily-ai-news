@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T14:31:32.272361+08:00",
+  "title": "2026-11-30 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "512e6210ed674ab4cd62",
+      "title": "黄仁勋计划本周在国会作证",
+      "summary": "英伟达的“离任又复任”的首席执行官定于本周在国会参众两院作证。英伟达首席法务官蒂姆·特特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-29T21:43:48+00:00",
+      "importance": 0.7409,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "kind": "media",
+          "published_at": "2026-11-29T21:43:48+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8e4bba6cb4448b8e0e4d",
+      "title": "无论您如何使用人工智能，都不要用它来偷偷录下您的约会对象",
+      "summary": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "importance": 0.7394,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+          "kind": "media",
+          "published_at": "2026-11-29T21:29:31+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a3fee5fc8afbd7315b29",
+      "title": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+      "summary": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-11-29T21:54:57+00:00",
+      "importance": 0.617,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+          "kind": "media",
+          "published_at": "2026-11-29T21:54:57+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "15f66b741ece51d88fa8",
+      "title": "Show HN：MinGent——一款适用于Windows的供应链抗干扰AI代理",
+      "summary": "我的电脑上只装了很少的应用程序，其中两个（Notepad++和HWMonitor）被黑客入侵了，所以我卸载了大部分剩下的应用程序。我仍然想要一个AI代理，但我找到的那些代理会引入很多npm或pip包。所以我使用了人工智能",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T05:55:21+00:00",
+      "importance": 0.6021,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://mingent.org",
+          "kind": "social",
+          "published_at": "2026-11-30T05:55:21+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "fb6a165c1878a3fa488b",
+      "title": "Acorn – 在您的Mac上运行AI任务以赚取收入",
+      "summary": "文章网址： https://acorncompute.com/ 评论网址： https://news.ycombinator.com/item?id=50696159 得分：2 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T05:48:00+00:00",
+      "importance": 0.6013,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://acorncompute.com",
+          "kind": "social",
+          "published_at": "2026-11-30T05:48:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "93e29622de354b925320",
+      "title": "赢得 Comma AI 的 PCB 高尔夫球大赛",
+      "summary": "文章网址：https://anasmalas.com/7999/评论网址：https://news.ycombinator.com/item?id=50696150积分：1 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T05:46:38+00:00",
+      "importance": 0.6012,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://anasmalas.com/7999",
+          "kind": "social",
+          "published_at": "2026-11-30T05:46:38+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "5c83aa70df6d6480a735",
+      "title": "我为 AI 代理构建了一个开源防火墙，因为提示语并不安全",
+      "summary": "文章网址：https://quaspar.com/technologies/charavyuha评论网址：https://news.ycombinator.com/item?id=50695919积分：3 # 评论数：0",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-11-30T05:03:18+00:00",
+      "importance": 0.5967,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://quaspar.com/technologies/charavyuha",
+          "kind": "social",
+          "published_at": "2026-11-30T05:03:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d8144d9b8142fbb1d495",
+      "title": "TypeFlow – 您的 AI 智能键盘和写作助手",
+      "summary": "文章网址：https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763评论网址：https://news.ycombinator.com/item?id=50695902积分：3 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T04:59:43+00:00",
+      "importance": 0.5963,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763",
+          "kind": "social",
+          "published_at": "2026-11-30T04:59:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3109c0b8ae5e5df6c5f1",
+      "title": "问HN：人工智能的未来会是什么样子？",
+      "summary": "tl;dr 人工智能是否会摧毁就业市场、摧毁人类，或摧毁经济（泡沫破裂）。面对所有这些“末日炒作”以及LLM似乎不断构成的威胁，我想知道你们怎么看？我认为",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-11-30T04:08:09+00:00",
+      "importance": 0.5909,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=50695640",
+          "kind": "social",
+          "published_at": "2026-11-30T04:08:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d263ba9e3d50c4463668",
+      "title": "问HN：人工智能会让您体重增加吗？",
+      "summary": "自年初以来，我胖了大约35磅。无论如何，我的体重一直在波动，所以不能肯定地说这是人工智能造成的，但是。1：自从它能够比我做得更好的写代码和做数学题以来，我觉得……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T03:59:57+00:00",
+      "importance": 0.5901,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=50695592",
+          "kind": "social",
+          "published_at": "2026-11-30T03:59:57+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9b46da3b72633cb30ad0",
+      "title": "Hacker News问答：我对人工智能拿不定主意。我该怎么办？",
+      "summary": "我大多不喜欢且批评在艺术和创意领域使用生成式AI，但编程并不总是像网页前端和游戏开发那样。它可以是数学性的，也可以是解决问题的。所以最近Gen",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T03:47:59+00:00",
+      "importance": 0.5888,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=50695529",
+          "kind": "social",
+          "published_at": "2026-11-30T03:47:59+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9371839360023cac62da",
+      "title": "人工智能与思考的负担",
+      "summary": "文章网址：https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking评论网址：https://news.ycombinator.com/item?id=50695431积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T03:31:09+00:00",
+      "importance": 0.5871,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
+          "kind": "social",
+          "published_at": "2026-11-30T03:31:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2ff4292113ac14aac52e",
+      "title": "Show HN：Sibuna – 一款易于集群的FOSS负载均衡器，用于防范AI机器人",
+      "summary": "大家好，我一直在工作中用haproxy，但后来发现，要实施Web应用防火墙，还要防范AI机器人攻击，用插件来实现有点难。因此，我最初将Sibuna作为一个实验项目来构建。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-11-30T03:26:08+00:00",
+      "importance": 0.5865,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/insanai/sibuna",
+          "kind": "social",
+          "published_at": "2026-11-30T03:26:08+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2af49dfd9704840b118c",
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "importance": 0.5848,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "kind": "media",
+          "published_at": "2026-11-28T20:45:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8b5100af3e7a4f1d8a66",
+      "title": "Show HN：InkFolio – 适用于iPad和iPhone的搭载人工智能的手写笔记应用程序",
+      "summary": "文章网址：https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573评论网址：https://news.ycombinator.com/item?id=50695103积分：2评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T02:38:45+00:00",
+      "importance": 0.5816,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
+          "kind": "social",
+          "published_at": "2026-11-30T02:38:45+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1b9a92849e61192caa7d",
+      "title": "关于从零开始使用 1000 亿个 token 训练 10 亿参数 LLM 的思考",
+      "summary": "文章网址：https://www.marginalintelligence.com/posts/malama-model评论网址：https://news.ycombinator.com/item?id=50694793积分：3 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-11-30T02:01:39+00:00",
+      "importance": 0.5777,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.marginalintelligence.com/posts/malama-model",
+          "kind": "social",
+          "published_at": "2026-11-30T02:01:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7c875fdd7738d5e8023f",
+      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+      "summary": "在苹果今年夏天起诉OpenAI之后，OpenAI也以牙还牙，提起了反诉。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "importance": 0.5662,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "kind": "media",
+          "published_at": "2026-11-28T17:46:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "577981f92791337062a3",
+      "title": "Symbolics XL-1200 Lisp 机的模拟器",
+      "summary": "文章网址： https://unya.github.io/xl1200-emu/评论网址： https://news.ycombinator.com/item?id=50695689积分： 8 # 评论数： 1",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-11-30T04:17:15+00:00",
+      "importance": 0.4669,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://unya.github.io/xl1200-emu",
+          "kind": "social",
+          "published_at": "2026-11-30T04:17:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-11-30.wav?v=1796020300622188300",
+  "chapters": [
+    {
+      "news_id": "512e6210ed674ab4cd62",
+      "title": "黄仁勋计划本周在国会作证",
+      "start_seconds": 14.16,
+      "duration_seconds": 28.7
+    },
+    {
+      "news_id": "8e4bba6cb4448b8e0e4d",
+      "title": "无论您如何使用人工智能，都不要用它来偷偷录下您的约会对象",
+      "start_seconds": 42.86,
+      "duration_seconds": 24.02
+    },
+    {
+      "news_id": "a3fee5fc8afbd7315b29",
+      "title": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+      "start_seconds": 66.88,
+      "duration_seconds": 24.18
+    },
+    {
+      "news_id": "15f66b741ece51d88fa8",
+      "title": "Show HN：MinGent——一款适用于Windows的供应链抗干扰AI代理",
+      "start_seconds": 91.06,
+      "duration_seconds": 40.7
+    },
+    {
+      "news_id": "fb6a165c1878a3fa488b",
+      "title": "Acorn – 在您的Mac上运行AI任务以赚取收入",
+      "start_seconds": 131.76,
+      "duration_seconds": 32.1
+    },
+    {
+      "news_id": "93e29622de354b925320",
+      "title": "赢得 Comma AI 的 PCB 高尔夫球大赛",
+      "start_seconds": 163.86,
+      "duration_seconds": 32.74
+    },
+    {
+      "news_id": "5c83aa70df6d6480a735",
+      "title": "我为 AI 代理构建了一个开源防火墙，因为提示语并不安全",
+      "start_seconds": 196.6,
+      "duration_seconds": 35.84
+    },
+    {
+      "news_id": "d8144d9b8142fbb1d495",
+      "title": "TypeFlow – 您的 AI 智能键盘和写作助手",
+      "start_seconds": 232.44,
+      "duration_seconds": 39.22
+    },
+    {
+      "news_id": "3109c0b8ae5e5df6c5f1",
+      "title": "问HN：人工智能的未来会是什么样子？",
+      "start_seconds": 271.66,
+      "duration_seconds": 32.44
+    },
+    {
+      "news_id": "d263ba9e3d50c4463668",
+      "title": "问HN：人工智能会让您体重增加吗？",
+      "start_seconds": 304.1,
+      "duration_seconds": 33.34
+    },
+    {
+      "news_id": "9b46da3b72633cb30ad0",
+      "title": "Hacker News问答：我对人工智能拿不定主意。我该怎么办？",
+      "start_seconds": 337.44,
+      "duration_seconds": 33.08
+    },
+    {
+      "news_id": "9371839360023cac62da",
+      "title": "人工智能与思考的负担",
+      "start_seconds": 370.52,
+      "duration_seconds": 35.74
+    },
+    {
+      "news_id": "2ff4292113ac14aac52e",
+      "title": "Show HN：Sibuna – 一款易于集群的FOSS负载均衡器，用于防范AI机器人",
+      "start_seconds": 406.26,
+      "duration_seconds": 36.78
+    },
+    {
+      "news_id": "2af49dfd9704840b118c",
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "start_seconds": 443.04,
+      "duration_seconds": 20.86
+    },
+    {
+      "news_id": "8b5100af3e7a4f1d8a66",
+      "title": "Show HN：InkFolio – 适用于iPad和iPhone的搭载人工智能的手写笔记应用程序",
+      "start_seconds": 463.9,
+      "duration_seconds": 42.62
+    },
+    {
+      "news_id": "1b9a92849e61192caa7d",
+      "title": "关于从零开始使用 1000 亿个 token 训练 10 亿参数 LLM 的思考",
+      "start_seconds": 506.52,
+      "duration_seconds": 38.06
+    },
+    {
+      "news_id": "7c875fdd7738d5e8023f",
+      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+      "start_seconds": 544.58,
+      "duration_seconds": 21.04
+    },
+    {
+      "news_id": "577981f92791337062a3",
+      "title": "Symbolics XL-1200 Lisp 机的模拟器",
+      "start_seconds": 565.62,
+      "duration_seconds": 35.38
+    }
+  ]
+}

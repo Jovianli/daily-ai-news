@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:52:37.238362+08:00",
+  "title": "2026-12-16 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "30311b347e62b076f39f",
+      "title": "Allstate最终承认大规模技术中断是由人工智能驱动的网络攻击造成的",
+      "summary": "这家保险巨头表示，仍在调查该事件的范围和影响，但坚持认为预计不会造成重大财务影响。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "importance": 0.7768,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "kind": "media",
+          "published_at": "2026-12-15T23:48:41+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "df36a00369765391b390",
+      "title": "OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元资金",
+      "summary": "Goodfire成立于2024年，是OpenAI最近聘用的少数几家公司之一，旨在帮助OpenAI更好地了解（和控制）其所创建的强大模型。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-15T23:35:00+00:00",
+      "importance": 0.7754,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "kind": "media",
+          "published_at": "2026-12-15T23:35:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cb54ba7291cbad397c24",
+      "title": "Gemini 的电脑版现已在 Mac 上免费使用",
+      "summary": "Google 表示，现在 macOS 版 Gemini 应用中已免费提供“电脑使用”功能，您可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，提供实时预览，您可以观看……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T23:20:39+00:00",
+      "importance": 0.7739,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "kind": "media",
+          "published_at": "2026-12-15T23:20:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ab546075fe29a37cfcc9",
+      "title": "《纽约时报》与谷歌达成人工智能许可协议",
+      "summary": "《纽约时报》周二宣布，该报已与谷歌达成人工智能内容许可协议。根据这项多年期协议，谷歌可以使用《纽约时报》的文章来训练其人工智能模型，并可以纳入文章摘要。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T22:54:44+00:00",
+      "importance": 0.7712,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "kind": "media",
+          "published_at": "2026-12-15T22:54:44+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "6946ee3607c0dbe6e8ab",
+      "title": "英伟达是最新一家用其首个开放权重决策模型挑战 Jev 的公司",
+      "summary": "虽然世界上有很多人仍在思考英伟达首席执行官的失宠，但其员工仍在努力工作，发运产品，包括其首个决策模型。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T21:34:10+00:00",
+      "importance": 0.7628,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "kind": "media",
+          "published_at": "2026-12-15T21:34:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8e77cb9a926838a582b5",
+      "title": "一种新型网络攻击正瞄准编码代理",
+      "summary": "该病毒通过更改目标的配置文件来发挥作用，这些配置文件会在每次AI代理开始会话时被读取。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T20:49:47+00:00",
+      "importance": 0.7582,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+          "kind": "media",
+          "published_at": "2026-12-15T20:49:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "220902bd6d898580c0ac",
+      "title": "人工智能正变得越来越聪明，也越来越善于隐藏自己的意图",
+      "summary": "人工智能的最新进展不仅使智能体变得更加聪明，也使它们更善于掩盖自己的行为。这是人工智能安全研究机构METR的一份新报告得出的结论，该报告发现，自2024年8月起，",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-15T20:43:30+00:00",
+      "importance": 0.7575,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "kind": "media",
+          "published_at": "2026-12-15T20:43:30+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d2b49a59f03850660be7",
+      "title": "更可爱的机器人是否会让实体人工智能更快地走进千家万户？",
+      "summary": "Tuesday Labs押注的是，一款可爱且有亲和力的机器人将比看起来像终结者的机器人更快地进入家庭。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T20:28:45+00:00",
+      "importance": 0.756,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+          "kind": "media",
+          "published_at": "2026-12-15T20:28:45+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7c5a6b862d6d7901e458",
+      "title": "Muse AI现已推出Windows版应用",
+      "summary": "Meta现正为其备受瞩目的AI代理Muse推出Windows版应用，您可以从Microsoft Store下载该应用。Meta 最初在10月份承诺，Windows版Muse应用即将推出，而官方",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T20:23:29+00:00",
+      "importance": 0.7554,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "kind": "media",
+          "published_at": "2026-12-15T20:23:29+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a107087618c69c6e20c1",
+      "title": "人工智能代理正面临着无效工作的问题",
+      "summary": "人工智能代理集群已经取得了令人难以置信的成就，但很难判断它们实际完成了多少工作。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T19:48:51+00:00",
+      "importance": 0.7518,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+          "kind": "media",
+          "published_at": "2026-12-15T19:48:51+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "17ed63382734bfc3ef5c",
+      "title": "Google的Lyria 4在生成歌曲之前会先确定歌曲的结构",
+      "summary": "Lyria 4是谷歌最新版本的音乐创作人工智能，在生成歌曲之前，它会先生成一个大纲，包括“从前奏和铺垫到主歌、副歌、衔接段和尾奏的各个部分，以及BPM、配器”",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T18:17:00+00:00",
+      "importance": 0.7423,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "kind": "media",
+          "published_at": "2026-12-15T18:17:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "37cf59f57b777d6b5d90",
+      "title": "维基媒体表示，其硬件成本“翻了三倍”，而人工智能机器人的流量也于事无补",
+      "summary": "维基媒体基金会（Wikimedia Foundation）是一家非营利组织，负责托管维基百科。该基金会在一篇博客文章中表示，由于内存和其他组件持续短缺导致价格上涨，其硬件成本在过去一年里增加了两倍。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T16:46:04+00:00",
+      "importance": 0.7328,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "kind": "media",
+          "published_at": "2026-12-15T16:46:04+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ff95f8a8cc405d74a01e",
+      "title": "Public的新交易平台以人工智能为核心",
+      "summary": "数字经纪公司Public正在为其一个内置人工智能功能的新交易平台推出候补名单。该平台名为Public Pro，允许交易者与人工智能助手对话，以调取股票并显示……",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T16:03:16+00:00",
+      "importance": 0.7283,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "kind": "media",
+          "published_at": "2026-12-15T16:03:16+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3ab3767b19a24c0f5e04",
+      "title": "据报道，英伟达暂停向中国出货人工智能芯片",
+      "summary": "尽管根据美国现行出口管制法，Nvidia在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出货。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-15T15:11:14+00:00",
+      "importance": 0.7229,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "kind": "media",
+          "published_at": "2026-12-15T15:11:14+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "22162d103fd5b520d582",
+      "title": "微软前高管乔·贝尔菲奥雷（Joe Belfiore）带着一款全新的人工智能应用回归",
+      "summary": "一款全新的 AI 聊天应用已然登场——但它并不打算完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，Galileo是一款由微软前高管Joe Belfiore及其儿子Al开发的实验性应用。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-15T14:48:54+00:00",
+      "importance": 0.7206,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "kind": "media",
+          "published_at": "2026-12-15T14:48:54+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e06c34739e0138a8bb44",
+      "title": "Freebuff筹集1500万美元，押注广告收入可支付免费AI工具的费用",
+      "summary": "这家由Y Combinator支持的初创公司表示，它拥有100万用户，年化营收为750万美元。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "importance": 0.7155,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+          "kind": "media",
+          "published_at": "2026-12-15T14:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能建设“资金充足”，直至2030年。",
+      "summary": "尽管如此，甲骨文的剩余履约义务仍表明了资本支出与收入之间的差距。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "importance": 0.6329,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "kind": "media",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "93e422bbedbb84d557fd",
+      "title": "科学中的人工智能：早期见解",
+      "summary": "文章网址：https://arxiv.org/abs/2609.28504评论网址：https://news.ycombinator.com/item?id=50913825积分：3 # 评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-16T02:03:49+00:00",
+      "importance": 0.6009,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://arxiv.org/abs/2609.28504",
+          "kind": "social",
+          "published_at": "2026-12-16T02:03:49+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-16.wav?v=1797389564785200500",
+  "chapters": [
+    {
+      "news_id": "30311b347e62b076f39f",
+      "title": "Allstate最终承认大规模技术中断是由人工智能驱动的网络攻击造成的",
+      "start_seconds": 14.16,
+      "duration_seconds": 25.86
+    },
+    {
+      "news_id": "df36a00369765391b390",
+      "title": "OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元资金",
+      "start_seconds": 40.02,
+      "duration_seconds": 30.06
+    },
+    {
+      "news_id": "cb54ba7291cbad397c24",
+      "title": "Gemini 的电脑版现已在 Mac 上免费使用",
+      "start_seconds": 70.08,
+      "duration_seconds": 31.08
+    },
+    {
+      "news_id": "ab546075fe29a37cfcc9",
+      "title": "《纽约时报》与谷歌达成人工智能许可协议",
+      "start_seconds": 101.16,
+      "duration_seconds": 30.28
+    },
+    {
+      "news_id": "6946ee3607c0dbe6e8ab",
+      "title": "英伟达是最新一家用其首个开放权重决策模型挑战 Jev 的公司",
+      "start_seconds": 131.44,
+      "duration_seconds": 28.0
+    },
+    {
+      "news_id": "8e77cb9a926838a582b5",
+      "title": "一种新型网络攻击正瞄准编码代理",
+      "start_seconds": 159.44,
+      "duration_seconds": 22.68
+    },
+    {
+      "news_id": "220902bd6d898580c0ac",
+      "title": "人工智能正变得越来越聪明，也越来越善于隐藏自己的意图",
+      "start_seconds": 182.12,
+      "duration_seconds": 33.78
+    },
+    {
+      "news_id": "d2b49a59f03850660be7",
+      "title": "更可爱的机器人是否会让实体人工智能更快地走进千家万户？",
+      "start_seconds": 215.9,
+      "duration_seconds": 25.08
+    },
+    {
+      "news_id": "7c5a6b862d6d7901e458",
+      "title": "Muse AI现已推出Windows版应用",
+      "start_seconds": 240.98,
+      "duration_seconds": 28.82
+    },
+    {
+      "news_id": "a107087618c69c6e20c1",
+      "title": "人工智能代理正面临着无效工作的问题",
+      "start_seconds": 269.8,
+      "duration_seconds": 21.94
+    },
+    {
+      "news_id": "17ed63382734bfc3ef5c",
+      "title": "Google的Lyria 4在生成歌曲之前会先确定歌曲的结构",
+      "start_seconds": 291.74,
+      "duration_seconds": 32.62
+    },
+    {
+      "news_id": "37cf59f57b777d6b5d90",
+      "title": "维基媒体表示，其硬件成本“翻了三倍”，而人工智能机器人的流量也于事无补",
+      "start_seconds": 324.36,
+      "duration_seconds": 38.18
+    },
+    {
+      "news_id": "ff95f8a8cc405d74a01e",
+      "title": "Public的新交易平台以人工智能为核心",
+      "start_seconds": 362.54,
+      "duration_seconds": 30.02
+    },
+    {
+      "news_id": "3ab3767b19a24c0f5e04",
+      "title": "据报道，英伟达暂停向中国出货人工智能芯片",
+      "start_seconds": 392.56,
+      "duration_seconds": 26.64
+    },
+    {
+      "news_id": "22162d103fd5b520d582",
+      "title": "微软前高管乔·贝尔菲奥雷（Joe Belfiore）带着一款全新的人工智能应用回归",
+      "start_seconds": 419.2,
+      "duration_seconds": 36.3
+    },
+    {
+      "news_id": "e06c34739e0138a8bb44",
+      "title": "Freebuff筹集1500万美元，押注广告收入可支付免费AI工具的费用",
+      "start_seconds": 455.5,
+      "duration_seconds": 25.54
+    },
+    {
+      "news_id": "76639dc6ff45076177cc",
+      "title": "甲骨文对看空人工智能的人嗤之以鼻，表示其人工智能建设“资金充足”，直至2030年。",
+      "start_seconds": 481.04,
+      "duration_seconds": 25.42
+    },
+    {
+      "news_id": "93e422bbedbb84d557fd",
+      "title": "科学中的人工智能：早期见解",
+      "start_seconds": 506.46,
+      "duration_seconds": 34.42
+    }
+  ]
+}

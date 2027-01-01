@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T13:27:07.654910+08:00",
+  "title": "2027-01-01 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "f1ae40b8f953705dd003",
+      "title": "2026 年最大的权力游戏",
+      "summary": "今年年初，Meta 在路易斯安那州农村地区新建的人工智能数据中心预计每年消耗的电量是新奥尔良市的三倍。当地公用事业公司 Entergy 打算建造三个新工厂",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-31T22:50:12+00:00",
+      "importance": 0.7527,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "kind": "media",
+          "published_at": "2026-12-31T22:50:12+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0a9da094656c9387d1cc",
+      "title": "人工智能正在提出连专家都觉得奇怪的数学",
+      "summary": "人工智能现在可能会提出自己的想法，包括一种奇怪的新型数学。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "importance": 0.7316,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+          "kind": "media",
+          "published_at": "2026-12-31T19:27:58+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "34c9f6034f0eee03a4c5",
+      "title": "人工智能墓地：未成功完成的项目和初创公司的运行列表",
+      "summary": "从苹果一再推迟Siri AI到OpenAI凌乱的“超级应用”发布，以下是关闭或未达到预期的人工智能项目。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "importance": 0.7256,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+          "kind": "media",
+          "published_at": "2026-12-31T18:30:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f162c3b75d399115454f",
+      "title": "问 HN：人工智能代理生活在我们中间吗？",
+      "summary": "今天是除夕夜。我正在冥河边听罗比托先生的讲话，我突然有了这个想法。我们中间是否存在任何当前或可疑的人工智能特工？此时，无论是通过黑客攻击系统来实现这一目标还是仅仅通过",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T04:49:43+00:00",
+      "importance": 0.6001,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51143019",
+          "kind": "social",
+          "published_at": "2027-01-01T04:49:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ef29a79b38d94c1e53e2",
+      "title": "2027 年软件开发的 AI 预测",
+      "summary": "文章网址：https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027 评论网址：https://news.ycombinator.com/item?id=51142997 积分：1 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T04:46:55+00:00",
+      "importance": 0.5998,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+          "kind": "social",
+          "published_at": "2027-01-01T04:46:55+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "55b6b2b118cdc2b17330",
+      "title": "为什么到 2030 年人工智能不会杀死我们，而且可能永远不会杀死我们",
+      "summary": "文章网址：https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probously 评论网址：https://news.ycombinator.com/item?id=51142512 积分：6 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T03:33:21+00:00",
+      "importance": 0.5922,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
+          "kind": "social",
+          "published_at": "2027-01-01T03:33:21+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "25d0dc6e22cb225fa18a",
+      "title": "告诉 HN：一个冒充人类（Sara）的人工智能让我失去了航班并撒了谎",
+      "summary": "我坚信，每家允许其客户支持与机器人/人工智能或冒充真人的机器人进行交互式聊天的公司，并且在任何时候都不允许将用户与人类连接起来。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2027-01-01T03:03:39+00:00",
+      "importance": 0.5891,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51142296",
+          "kind": "social",
+          "published_at": "2027-01-01T03:03:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d6227b90197d204f7f76",
+      "title": "5年后人工智能编程会是什么样子？ (2022) [视频]",
+      "summary": "文章网址：https://www.youtube.com/watch?v=eaedq1Jl2fc 评论网址：https://news.ycombinator.com/item?id=51142298 积分：1 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T03:03:58+00:00",
+      "importance": 0.5891,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
+          "kind": "social",
+          "published_at": "2027-01-01T03:03:58+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4f2a88c56d3ff3acd249",
+      "title": "2026 年人工智能预测回顾",
+      "summary": "文章网址：https://jonathannen.com/2026-ai-predictions-review/ 评论网址：https://news.ycombinator.com/item?id=51142106 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T02:42:43+00:00",
+      "importance": 0.5869,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://jonathannen.com/2026-ai-predictions-review",
+          "kind": "social",
+          "published_at": "2027-01-01T02:42:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c25a2a0133e92beac74a",
+      "title": "人工智能阿贾克斯[视频]",
+      "summary": "文章网址：https://www.youtube.com/watch?v=49tQU4oochw 评论网址：https://news.ycombinator.com/item?id=51141816 积分：2 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T02:13:31+00:00",
+      "importance": 0.5839,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=49tQU4oochw",
+          "kind": "social",
+          "published_at": "2027-01-01T02:13:31+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "30eac0aa1ddddb66b80d",
+      "title": "Show HN：SilentDiff – 审核您的 AI 编码代理更改的内容与您要求的内容",
+      "summary": "文章网址：https://cozec.github.io/silentdiff/ 评论网址：https://news.ycombinator.com/item?id=51141737 积分：2 # 评论：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2027-01-01T02:03:56+00:00",
+      "importance": 0.5829,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://cozec.github.io/silentdiff",
+          "kind": "social",
+          "published_at": "2027-01-01T02:03:56+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "bbfd19e4be1d90113f54",
+      "title": "免费人工智能推荐",
+      "summary": "如果您的 AI 预算为 0.00 美元，您会建议使用什么，为什么？非常感谢。 :) 评论网址：https://news.ycombinator.com/item?id=51141577 积分：8 # 评论：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T01:46:10+00:00",
+      "importance": 0.581,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://news.ycombinator.com/item?id=51141577",
+          "kind": "social",
+          "published_at": "2027-01-01T01:46:10+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7b6ef66586c812f4ddf4",
+      "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+      "summary": "文章网址：https://opengamemaster.com/ 评论网址：https://news.ycombinator.com/item?id=51141341 积分：30 # 评论：21",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T01:22:38+00:00",
+      "importance": 0.5786,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://opengamemaster.com",
+          "kind": "social",
+          "published_at": "2027-01-01T01:22:38+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b6778c55dd7a2b251bdf",
+      "title": "人工智能并没有失控。其首席执行官是",
+      "summary": "文章网址：https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are 评论网址：https://news.ycombinator.com/item?id=51141318 积分：151 # 评论：35",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T01:20:18+00:00",
+      "importance": 0.5783,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "kind": "social",
+          "published_at": "2027-01-01T01:20:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1174d43645af78c3e451",
+      "title": "后AI时代最重要的问题",
+      "summary": "文章网址：https://easternmind.substack.com/p/the-most-important-question-in-the 评论网址：https://news.ycombinator.com/item?id=51141276 积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T01:17:19+00:00",
+      "importance": 0.578,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://easternmind.substack.com/p/the-most-important-question-in-the",
+          "kind": "social",
+          "published_at": "2027-01-01T01:17:19+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8a34189d3c613d90e982",
+      "title": "Show HN：人工智能在编辑长格式方面仍然很糟糕。我们修复了这个问题",
+      "summary": "文章网址：https://www.autoeditor.app/ 评论网址：https://news.ycombinator.com/item?id=51141164 积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2027-01-01T01:06:33+00:00",
+      "importance": 0.5769,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.autoeditor.app",
+          "kind": "social",
+          "published_at": "2027-01-01T01:06:33+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "7cd775f84b1b6093f948",
+      "title": "教授警告说，为了您自己的安全，请善待人工智能",
+      "summary": "文章网址：https://today.ucsd.edu/story/can-ai-trust- humans 评论网址：https://news.ycombinator.com/item?id=51141125 积分：6 # 评论：1",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2027-01-01T01:03:15+00:00",
+      "importance": 0.5765,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://today.ucsd.edu/story/can-ai-trust-humans",
+          "kind": "social",
+          "published_at": "2027-01-01T01:03:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "cfa353ab78cfbcc42a22",
+      "title": "2026 年我们发布的 60 项重大公告",
+      "summary": "大型奶油色 2026 位于动画 3D 彩色块的深色网格上，显示 Google 产品、硬件和 AI 发布视觉效果",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "importance": 0.575,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "kind": "official",
+          "published_at": "2026-12-29T15:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2027-01-01.wav?v=1798781235179531500",
+  "chapters": [
+    {
+      "news_id": "f1ae40b8f953705dd003",
+      "title": "2026 年最大的权力游戏",
+      "start_seconds": 14.16,
+      "duration_seconds": 28.16
+    },
+    {
+      "news_id": "0a9da094656c9387d1cc",
+      "title": "人工智能正在提出连专家都觉得奇怪的数学",
+      "start_seconds": 42.32,
+      "duration_seconds": 20.48
+    },
+    {
+      "news_id": "34c9f6034f0eee03a4c5",
+      "title": "人工智能墓地：未成功完成的项目和初创公司的运行列表",
+      "start_seconds": 62.8,
+      "duration_seconds": 25.18
+    },
+    {
+      "news_id": "f162c3b75d399115454f",
+      "title": "问 HN：人工智能代理生活在我们中间吗？",
+      "start_seconds": 87.98,
+      "duration_seconds": 34.9
+    },
+    {
+      "news_id": "ef29a79b38d94c1e53e2",
+      "title": "2027 年软件开发的 AI 预测",
+      "start_seconds": 122.88,
+      "duration_seconds": 40.44
+    },
+    {
+      "news_id": "55b6b2b118cdc2b17330",
+      "title": "为什么到 2030 年人工智能不会杀死我们，而且可能永远不会杀死我们",
+      "start_seconds": 163.32,
+      "duration_seconds": 44.34
+    },
+    {
+      "news_id": "25d0dc6e22cb225fa18a",
+      "title": "告诉 HN：一个冒充人类（Sara）的人工智能让我失去了航班并撒了谎",
+      "start_seconds": 207.66,
+      "duration_seconds": 32.14
+    },
+    {
+      "news_id": "d6227b90197d204f7f76",
+      "title": "5年后人工智能编程会是什么样子？ (2022) [视频]",
+      "start_seconds": 239.8,
+      "duration_seconds": 37.82
+    },
+    {
+      "news_id": "4f2a88c56d3ff3acd249",
+      "title": "2026 年人工智能预测回顾",
+      "start_seconds": 277.62,
+      "duration_seconds": 34.78
+    },
+    {
+      "news_id": "c25a2a0133e92beac74a",
+      "title": "人工智能阿贾克斯[视频]",
+      "start_seconds": 312.4,
+      "duration_seconds": 34.58
+    },
+    {
+      "news_id": "30eac0aa1ddddb66b80d",
+      "title": "Show HN：SilentDiff – 审核您的 AI 编码代理更改的内容与您要求的内容",
+      "start_seconds": 346.98,
+      "duration_seconds": 36.92
+    },
+    {
+      "news_id": "bbfd19e4be1d90113f54",
+      "title": "免费人工智能推荐",
+      "start_seconds": 383.9,
+      "duration_seconds": 35.22
+    },
+    {
+      "news_id": "7b6ef66586c812f4ddf4",
+      "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
+      "start_seconds": 419.12,
+      "duration_seconds": 33.46
+    },
+    {
+      "news_id": "b6778c55dd7a2b251bdf",
+      "title": "人工智能并没有失控。其首席执行官是",
+      "start_seconds": 452.58,
+      "duration_seconds": 41.38
+    },
+    {
+      "news_id": "1174d43645af78c3e451",
+      "title": "后AI时代最重要的问题",
+      "start_seconds": 493.96,
+      "duration_seconds": 36.5
+    },
+    {
+      "news_id": "8a34189d3c613d90e982",
+      "title": "Show HN：人工智能在编辑长格式方面仍然很糟糕。我们修复了这个问题",
+      "start_seconds": 530.46,
+      "duration_seconds": 37.24
+    },
+    {
+      "news_id": "7cd775f84b1b6093f948",
+      "title": "教授警告说，为了您自己的安全，请善待人工智能",
+      "start_seconds": 567.7,
+      "duration_seconds": 37.72
+    },
+    {
+      "news_id": "cfa353ab78cfbcc42a22",
+      "title": "2026 年我们发布的 60 项重大公告",
+      "start_seconds": 605.42,
+      "duration_seconds": 23.9
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:16:52.506151+08:00",
+  "title": "2026-12-14 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "caef79540627ec14a874",
+      "title": "Claude用户最迫切的需求是人工智能安全性",
+      "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对公司的期望。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "importance": 0.7286,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "kind": "media",
+          "published_at": "2026-12-13T19:33:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "be0d035cc46cc8586382",
+      "title": "在互联网上流传的AI维京人滑雪视频还有更多内容",
+      "summary": "这些视频呼应了极右翼政治运动中常见的维京主题意象。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "importance": 0.7064,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+          "kind": "media",
+          "published_at": "2026-12-13T16:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3651c963154d2b1618d8",
+      "title": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
+      "summary": "研究人员发现了一种不寻常的工具，该工具可以帮助应对由人工智能驱动的网络攻击日益加剧的威胁。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "importance": 0.7001,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+          "kind": "media",
+          "published_at": "2026-12-13T15:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "19160af9e800082fcf8d",
+      "title": "2027年，苹果可能会推出智能眼镜和多款iPhone",
+      "summary": "苹果将以一系列新产品来庆祝iPhone问世20周年。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-13T21:51:05+00:00",
+      "importance": 0.6179,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+          "kind": "media",
+          "published_at": "2026-12-13T21:51:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0ab8e065042d92dc36e7",
+      "title": "Show HN：AI Slop Machine，一款讽刺的浏览器点击游戏",
+      "summary": "AI Slop Machine是一款简短的增量游戏，讲述了一个微小的人工智能实验室从零发展到登月的故事。在我之后，轮到你来创建“垃圾”了，点击提示按钮，尝试创建最好的“垃圾”模型……太“垃圾”了！我想要",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T05:38:02+00:00",
+      "importance": 0.6016,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://ai-slop-machine.pages.dev",
+          "kind": "social",
+          "published_at": "2026-12-14T05:38:02+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9d72a8f1359420290198",
+      "title": "由人工智能生成的蝙蝠侠主题视频酷毙了",
+      "summary": "文章网址：https://www.youtube.com/watch?v=QtYaN5FlaOI评论网址：https://news.ycombinator.com/item?id=50885681积分：1 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T05:26:29+00:00",
+      "importance": 0.6004,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=QtYaN5FlaOI",
+          "kind": "social",
+          "published_at": "2026-12-14T05:26:29+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a4186c9178b592b72d17",
+      "title": "Show HN：Planckstar Agents – 可在3D中打开的AI代理记忆",
+      "summary": "文章网址：https://agent.planckstar.com评论网址：https://news.ycombinator.com/item?id=50885656积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T05:23:39+00:00",
+      "importance": 0.6001,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://agent.planckstar.com",
+          "kind": "social",
+          "published_at": "2026-12-14T05:23:39+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "80102ecd29c89d6fbf8b",
+      "title": "构建个人 AI 管道以翻译漫画",
+      "summary": "文章网址： https://kana.haicon.moe/ 评论网址： https://news.ycombinator.com/item?id=50885452 得分： 1 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T04:58:43+00:00",
+      "importance": 0.5975,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://kana.haicon.moe",
+          "kind": "social",
+          "published_at": "2026-12-14T04:58:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9b9e420c2d83ec78834e",
+      "title": "自主人工智能科学家的陷阱",
+      "summary": "文章网址：https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/ 评论网址：https://news.ycombinator.com/item?id=50885426 点赞数：2 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T04:54:56+00:00",
+      "importance": 0.5971,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820",
+          "kind": "social",
+          "published_at": "2026-12-14T04:54:56+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8fce47d8d416b93d6901",
+      "title": "Anthropic表示“我们不知道”人工智能模型是如何运作的",
+      "summary": "文章网址：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo评论网址：https://news.ycombinator.com/item?id=50885355积分：3 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T04:46:55+00:00",
+      "importance": 0.5962,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+          "kind": "social",
+          "published_at": "2026-12-14T04:46:55+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "25f82994d9cbd8b3e049",
+      "title": "人工智能破坏了网络安全——它能修复吗？[视频]",
+      "summary": "文章网址：https://www.youtube.com/watch?v=AwqbYqltMbI评论网址：https://news.ycombinator.com/item?id=50884943积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-14T03:53:18+00:00",
+      "importance": 0.5907,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+          "kind": "social",
+          "published_at": "2026-12-14T03:53:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a38c1b8eb0a3bd36f761",
+      "title": "印度的AI热潮离不开一条光纤",
+      "summary": "文章网址： https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand评论网址： https://news.ycombinator.com/item?id=50884869积分： 1 # 评论数： 0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:44:06+00:00",
+      "importance": 0.5897,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand",
+          "kind": "social",
+          "published_at": "2026-12-14T03:44:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "caa463911f2c730a47e5",
+      "title": "末日——11个月后，人工智能的进步将引发连锁反应",
+      "summary": "文章网址： https://foomsday.com/评论网址： https://news.ycombinator.com/item?id=50884846积分： 2评论数： 2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:41:52+00:00",
+      "importance": 0.5895,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://foomsday.com",
+          "kind": "social",
+          "published_at": "2026-12-14T03:41:52+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f95c27d3864091cdf6e8",
+      "title": "现代人工智能系统简史",
+      "summary": "文章网址： https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems 评论网址： https://news.ycombinator.com/item?id=50884843 点赞数：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:41:06+00:00",
+      "importance": 0.5894,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+          "kind": "social",
+          "published_at": "2026-12-14T03:41:06+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1b19df867ae79864a9b6",
+      "title": "Openbrowser-AI 在不到 1 分钟的时间内通关了《我不是机器人》游戏的全部 48 个关卡",
+      "summary": "文章网址：https://docs.openbrowser.me/blog/not-a-robot-speedrun评论网址：https://news.ycombinator.com/item?id=50884766积分：2 # 评论：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:29:33+00:00",
+      "importance": 0.5882,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://docs.openbrowser.me/blog/not-a-robot-speedrun",
+          "kind": "social",
+          "published_at": "2026-12-14T03:29:33+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "22ad6da6216a8279c3c8",
+      "title": "Show HN：Agentscm.ai – 减少CI/CD的代理返工和Runner分钟数",
+      "summary": "文章网址： https://agentscm.ai/ 评论网址： https://news.ycombinator.com/item?id=50884737 得分：3 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:26:16+00:00",
+      "importance": 0.5878,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://agentscm.ai",
+          "kind": "social",
+          "published_at": "2026-12-14T03:26:16+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "e3d1e773220085d6be1a",
+      "title": "用于 AI 代理的纯 Rust 3D 建模引擎",
+      "summary": "文章网址：https://github.com/wrong-nebula/sculta评论网址：https://news.ycombinator.com/item?id=50884637积分：1 # 评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-14T03:13:59+00:00",
+      "importance": 0.5866,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "kind": "social",
+          "published_at": "2026-12-14T03:13:59+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3255775826c7efe814b6",
+      "title": "人工智能只是数字塑料",
+      "summary": "文章网址：https://hassanshaikley.com/digital-plastic/评论网址：https://news.ycombinator.com/item?id=50884557积分：5 # 评论：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-14T03:04:46+00:00",
+      "importance": 0.5856,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://hassanshaikley.com/digital-plastic",
+          "kind": "social",
+          "published_at": "2026-12-14T03:04:46+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-14.wav?v=1797229020083868900",
+  "chapters": [
+    {
+      "news_id": "caef79540627ec14a874",
+      "title": "Claude用户最迫切的需求是人工智能安全性",
+      "start_seconds": 14.16,
+      "duration_seconds": 24.2
+    },
+    {
+      "news_id": "be0d035cc46cc8586382",
+      "title": "在互联网上流传的AI维京人滑雪视频还有更多内容",
+      "start_seconds": 38.36,
+      "duration_seconds": 20.02
+    },
+    {
+      "news_id": "3651c963154d2b1618d8",
+      "title": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
+      "start_seconds": 58.38,
+      "duration_seconds": 27.12
+    },
+    {
+      "news_id": "19160af9e800082fcf8d",
+      "title": "2027年，苹果可能会推出智能眼镜和多款iPhone",
+      "start_seconds": 85.5,
+      "duration_seconds": 20.34
+    },
+    {
+      "news_id": "0ab8e065042d92dc36e7",
+      "title": "Show HN：AI Slop Machine，一款讽刺的浏览器点击游戏",
+      "start_seconds": 105.84,
+      "duration_seconds": 36.86
+    },
+    {
+      "news_id": "9d72a8f1359420290198",
+      "title": "由人工智能生成的蝙蝠侠主题视频酷毙了",
+      "start_seconds": 142.7,
+      "duration_seconds": 36.08
+    },
+    {
+      "news_id": "a4186c9178b592b72d17",
+      "title": "Show HN：Planckstar Agents – 可在3D中打开的AI代理记忆",
+      "start_seconds": 178.78,
+      "duration_seconds": 33.86
+    },
+    {
+      "news_id": "80102ecd29c89d6fbf8b",
+      "title": "构建个人 AI 管道以翻译漫画",
+      "start_seconds": 212.64,
+      "duration_seconds": 31.68
+    },
+    {
+      "news_id": "9b9e420c2d83ec78834e",
+      "title": "自主人工智能科学家的陷阱",
+      "start_seconds": 244.32,
+      "duration_seconds": 37.34
+    },
+    {
+      "news_id": "8fce47d8d416b93d6901",
+      "title": "Anthropic表示“我们不知道”人工智能模型是如何运作的",
+      "start_seconds": 281.66,
+      "duration_seconds": 38.28
+    },
+    {
+      "news_id": "25f82994d9cbd8b3e049",
+      "title": "人工智能破坏了网络安全——它能修复吗？[视频]",
+      "start_seconds": 319.94,
+      "duration_seconds": 37.22
+    },
+    {
+      "news_id": "a38c1b8eb0a3bd36f761",
+      "title": "印度的AI热潮离不开一条光纤",
+      "start_seconds": 357.16,
+      "duration_seconds": 38.44
+    },
+    {
+      "news_id": "caa463911f2c730a47e5",
+      "title": "末日——11个月后，人工智能的进步将引发连锁反应",
+      "start_seconds": 395.6,
+      "duration_seconds": 33.04
+    },
+    {
+      "news_id": "f95c27d3864091cdf6e8",
+      "title": "现代人工智能系统简史",
+      "start_seconds": 428.64,
+      "duration_seconds": 38.56
+    },
+    {
+      "news_id": "1b19df867ae79864a9b6",
+      "title": "Openbrowser-AI 在不到 1 分钟的时间内通关了《我不是机器人》游戏的全部 48 个关卡",
+      "start_seconds": 467.2,
+      "duration_seconds": 40.3
+    },
+    {
+      "news_id": "22ad6da6216a8279c3c8",
+      "title": "Show HN：Agentscm.ai – 减少CI/CD的代理返工和Runner分钟数",
+      "start_seconds": 507.5,
+      "duration_seconds": 34.44
+    },
+    {
+      "news_id": "e3d1e773220085d6be1a",
+      "title": "用于 AI 代理的纯 Rust 3D 建模引擎",
+      "start_seconds": 541.94,
+      "duration_seconds": 34.28
+    },
+    {
+      "news_id": "3255775826c7efe814b6",
+      "title": "人工智能只是数字塑料",
+      "start_seconds": 576.22,
+      "duration_seconds": 32.4
+    }
+  ]
+}

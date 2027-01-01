@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:44:46.653524+08:00",
+  "title": "2026-12-10 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "e472e806ce2378d49626",
+      "title": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
+      "summary": "极简版编辑横幅，显示 Gemini Spark 和 Google AI Ultra，以及“在参与的编码代理中直接使用 Gemini 4”一行，还有 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 的芯片。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "importance": 0.8003,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+          "kind": "official",
+          "published_at": "2026-12-09T22:30:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
+      "summary": "了解OpenAI和Moonshot如何通过聊天中的警告和临时暂停账户来加强ChatGPT的防护措施，以帮助防止与暴力相关的伤害。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "importance": 0.7722,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "kind": "official",
+          "published_at": "2026-12-09T18:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ab54aee8fed58cfbedbc",
+      "title": "我们正在与政策制定者共同设计一款人工智能研究助理。",
+      "summary": "Google正在参与设计Policy Compass，这是一个人工智能助手，旨在帮助南非的政策制定者测试政策草案。了解详情。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "importance": 0.7659,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "kind": "official",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "title": "马自达和 OpenAI 如何借助 Astra 重新思考汽车设计",
+      "summary": "马自达和OpenAI正在探索用于汽车设计的AI代理，利用模拟来测试碰撞部件、改善空气动力学性能，并为未来的研究提供信息。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "importance": 0.7597,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "kind": "official",
+          "published_at": "2026-12-09T16:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9e655c04bfdaf78b97c3",
+      "title": "Carl Pei表示，Nothing计划在人工智能可穿戴设备领域成为挑战者，仅此而已。",
+      "summary": "裴说，Nothing在流程上还不是一家原生人工智能公司，他希望公司在这方面能更快地发展。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "importance": 0.7412,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+          "kind": "media",
+          "published_at": "2026-12-10T02:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "55fc62274a1356a0525e",
+      "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
+      "summary": "OpenAI详细介绍了ChatGPT中的新安全措施，以干预“持续表现出对暴力感兴趣并令人担忧”的对话，包括自动聊天警告、结束对话以及暂停用户账户。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T23:19:04+00:00",
+      "importance": 0.7244,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "kind": "media",
+          "published_at": "2026-12-09T23:19:04+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "98e9787837f4dbf724b2",
+      "title": "人工智能药物研发初创公司Valkai在获得红杉资本、Index Ventures和a16z的投资后，估值达到15亿美元",
+      "summary": "由29岁的Vignesh Rajendran经营的初创公司Valkai于周三宣布完成B轮融资，使这家成立近两年的公司的估值达到15亿美元。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-09T22:19:32+00:00",
+      "importance": 0.7182,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+          "kind": "media",
+          "published_at": "2026-12-09T22:19:32+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "title": "人工智能消耗多少水和电？",
+      "summary": "一项新研究估算了回答 ChatGPT 和 Codex 查询所消耗的能源、水和排放量。探索研究结果、方法和局限性。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "importance": 0.7159,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "kind": "official",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "primary": true
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "609f9e5f02005efe702f",
+      "title": "World Mechanics 成立，并获得3000万美元的资金，用于深入研究为机器人提供动力的AI",
+      "summary": "一家新实验室表示，它将深入神经网络，了解生成式人工智能是如何理解物理世界的。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T21:17:22+00:00",
+      "importance": 0.7117,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+          "kind": "media",
+          "published_at": "2026-12-09T21:17:22+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "0de491219cfa48d446b8",
+      "title": "人工智能的杰文斯悖论可能正在失去动力",
+      "summary": "Citadel Securities和企业支出平台Ramp的最新研究表明，为人工智能基础设施支出热潮提供合理性的“人工智能杰文斯悖论”正开始显现裂痕。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-09T20:04:30+00:00",
+      "importance": 0.7042,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+          "kind": "media",
+          "published_at": "2026-12-09T20:04:30+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "497d41928df5ae758d2a",
+      "title": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
+      "summary": "2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份名为《AI 2027》的具有影响力的报告，该报告试图以极其详细的方式预测人工智能在未来几个月内可能的确切发展情况。",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "importance": 0.6988,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+          "kind": "media",
+          "published_at": "2026-12-09T14:54:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d20655e32f2d49c9bc33",
+      "title": "Matthew Prince的安全警告让X陷入了加密货币与Cloudflare的对峙",
+      "summary": "Cloudflare首席执行官Matthew Prince在X上引发轩然大波，由于他含糊地暗示比特币存在安全漏洞，导致加密货币社区对他群起而攻之。周二，普林斯引用并转发了X用户Sami Ferahi的帖子。Ferahi严厉批评了",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-09T18:20:18+00:00",
+      "importance": 0.6933,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+          "kind": "media",
+          "published_at": "2026-12-09T18:20:18+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "1e8021788ceb06ab3ed4",
+      "title": "随着谷歌推出其人工智能代理“minis”，Meta的Muse也登陆Messenger",
+      "summary": "此次扩展将以一种人们已经熟悉的形式——即时通讯应用——让更多人接触到Muse，而不是要求他们下载一个单独的应用来运行AI助手。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T17:50:19+00:00",
+      "importance": 0.6902,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+          "kind": "media",
+          "published_at": "2026-12-09T17:50:19+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a6b2de52473f39c3ca32",
+      "title": "ChatGPT再次成为苹果在美国最受欢迎的免费iPhone应用程序",
+      "summary": "ChatGPT之后是Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail和CapCut。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T17:47:47+00:00",
+      "importance": 0.6899,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+          "kind": "media",
+          "published_at": "2026-12-09T17:47:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b9e09f93b3e03c7e2c55",
+      "title": "向后量子密码学的过渡迫在眉睫，但令人困惑",
+      "summary": "互联网很大一部分的安全都建立在一个假设之上，即有些数学问题实在太难解决了。但是，从美国国家安全局发布关于需要“立即加速向",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-09T17:34:17+00:00",
+      "importance": 0.6885,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "kind": "media",
+          "published_at": "2026-12-09T17:34:17+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "51b09aa52f2b38ee0d2c",
+      "title": "曾将Fig出售给亚马逊的创始人筹集了4100万美元，旨在将Vibe Coding引入企业",
+      "summary": "Hercules 得到 General Catalyst 和 a16z 的支持，旨在帮助企业用 AI 生成的定制应用程序取代现成的软件。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "importance": 0.6849,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+          "kind": "media",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "f7f304ddc43b4d55fe70",
+      "title": "亿万富翁投资者Chamath Palihapitiya押注亚利桑那州将成为下一个人工智能数据中心的热点",
+      "summary": "查马斯·帕利哈皮蒂亚（Chamath Palihapitiya）和阿尼塔·维尔马-拉利安（Anita Verma-Lallian）正在押注数亿资金，赌亚利桑那州将成为下一个人工智能基础设施枢纽，因为电力限制和社区反对正在威胁着美国各地数据中心的",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-09T16:30:00+00:00",
+      "importance": 0.6818,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+          "kind": "media",
+          "published_at": "2026-12-09T16:30:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "27effc56dbe5387df8fc",
+      "title": "AgentPhone筹集450万美元，为AI代理提供专属电话号码",
+      "summary": "这家由YC支持的初创公司让AI代理自行注册电话号码，并在多个消息平台上进行沟通。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "importance": 0.6751,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+          "kind": "media",
+          "published_at": "2026-12-09T15:25:26+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-10.wav?v=1796899494139611800",
+  "chapters": [
+    {
+      "news_id": "e472e806ce2378d49626",
+      "title": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
+      "start_seconds": 14.16,
+      "duration_seconds": 32.32
+    },
+    {
+      "news_id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
+      "start_seconds": 46.48,
+      "duration_seconds": 29.46
+    },
+    {
+      "news_id": "ab54aee8fed58cfbedbc",
+      "title": "我们正在与政策制定者共同设计一款人工智能研究助理。",
+      "start_seconds": 75.94,
+      "duration_seconds": 26.58
+    },
+    {
+      "news_id": "8e6b1c07d0ac437b5810",
+      "title": "马自达和 OpenAI 如何借助 Astra 重新思考汽车设计",
+      "start_seconds": 102.52,
+      "duration_seconds": 28.14
+    },
+    {
+      "news_id": "9e655c04bfdaf78b97c3",
+      "title": "Carl Pei表示，Nothing计划在人工智能可穿戴设备领域成为挑战者，仅此而已。",
+      "start_seconds": 130.66,
+      "duration_seconds": 26.4
+    },
+    {
+      "news_id": "55fc62274a1356a0525e",
+      "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
+      "start_seconds": 157.06,
+      "duration_seconds": 31.48
+    },
+    {
+      "news_id": "98e9787837f4dbf724b2",
+      "title": "人工智能药物研发初创公司Valkai在获得红杉资本、Index Ventures和a16z的投资后，估值达到15亿美元",
+      "start_seconds": 188.54,
+      "duration_seconds": 32.68
+    },
+    {
+      "news_id": "d07834eb3d561c9210d3",
+      "title": "人工智能消耗多少水和电？",
+      "start_seconds": 221.22,
+      "duration_seconds": 24.78
+    },
+    {
+      "news_id": "609f9e5f02005efe702f",
+      "title": "World Mechanics 成立，并获得3000万美元的资金，用于深入研究为机器人提供动力的AI",
+      "start_seconds": 246.0,
+      "duration_seconds": 26.96
+    },
+    {
+      "news_id": "0de491219cfa48d446b8",
+      "title": "人工智能的杰文斯悖论可能正在失去动力",
+      "start_seconds": 272.96,
+      "duration_seconds": 27.48
+    },
+    {
+      "news_id": "497d41928df5ae758d2a",
+      "title": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
+      "start_seconds": 300.44,
+      "duration_seconds": 38.88
+    },
+    {
+      "news_id": "d20655e32f2d49c9bc33",
+      "title": "Matthew Prince的安全警告让X陷入了加密货币与Cloudflare的对峙",
+      "start_seconds": 339.32,
+      "duration_seconds": 37.14
+    },
+    {
+      "news_id": "1e8021788ceb06ab3ed4",
+      "title": "随着谷歌推出其人工智能代理“minis”，Meta的Muse也登陆Messenger",
+      "start_seconds": 376.46,
+      "duration_seconds": 28.82
+    },
+    {
+      "news_id": "a6b2de52473f39c3ca32",
+      "title": "ChatGPT再次成为苹果在美国最受欢迎的免费iPhone应用程序",
+      "start_seconds": 405.28,
+      "duration_seconds": 26.76
+    },
+    {
+      "news_id": "b9e09f93b3e03c7e2c55",
+      "title": "向后量子密码学的过渡迫在眉睫，但令人困惑",
+      "start_seconds": 432.04,
+      "duration_seconds": 28.28
+    },
+    {
+      "news_id": "51b09aa52f2b38ee0d2c",
+      "title": "曾将Fig出售给亚马逊的创始人筹集了4100万美元，旨在将Vibe Coding引入企业",
+      "start_seconds": 460.32,
+      "duration_seconds": 27.82
+    },
+    {
+      "news_id": "f7f304ddc43b4d55fe70",
+      "title": "亿万富翁投资者Chamath Palihapitiya押注亚利桑那州将成为下一个人工智能数据中心的热点",
+      "start_seconds": 488.14,
+      "duration_seconds": 40.68
+    },
+    {
+      "news_id": "27effc56dbe5387df8fc",
+      "title": "AgentPhone筹集450万美元，为AI代理提供专属电话号码",
+      "start_seconds": 528.82,
+      "duration_seconds": 25.16
+    }
+  ]
+}

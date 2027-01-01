@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:45:57.026119+08:00",
+  "title": "2026-12-07 AI 新闻",
+  "overview": "今日精选 18 条全球 AI 新闻，按影响力排序，并覆盖模型产品、研究开源、产业商业与政策安全。",
+  "items": [
+    {
+      "id": "ada9c56cad5a09a248aa",
+      "title": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭其AI应用生成器",
+      "summary": "Anything建议其应用开发客户迁移至竞争对手Replit。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "importance": 0.7388,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+          "kind": "media",
+          "published_at": "2026-12-06T21:42:49+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "2d5f451276cd678ec71e",
+      "title": "苹果公司可以为人工智能代理构建一个App Store",
+      "summary": "我们知道，苹果正争分夺秒地将Siri打造成一个具备完全自主性的AI聊天机器人，并正努力将其与第三方服务整合。此前有猜测称，这些第三方扩展功能可能会有自己的专区。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-06T19:11:59+00:00",
+      "importance": 0.7231,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "kind": "media",
+          "published_at": "2026-12-06T19:11:59+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "4a2e47593504bf011e4e",
+      "title": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
+      "summary": "就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。",
+      "analysis": "这项变化反映了 AI 市场的投入与竞争方向，后续应关注落地效果和商业可持续性。",
+      "category": "产业与商业",
+      "published_at": "2026-12-06T16:32:36+00:00",
+      "importance": 0.7065,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "kind": "media",
+          "published_at": "2026-12-06T16:32:36+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "37a15557d782a08091a4",
+      "title": "YouTube正在取消AI音乐的变现功能",
+      "summary": "YouTube正在取消其平台上由人工智能生成的音乐的变现功能。在此之前，包括Tidal和Deezer在内的其他流媒体平台已采取措施，从其版权金池中删除了大多数完全由人工智能生成的音乐。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-06T16:21:15+00:00",
+      "importance": 0.7053,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "kind": "media",
+          "published_at": "2026-12-06T16:21:15+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a8642312561aa06311d2",
+      "title": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛斥”",
+      "summary": "这可能是不可避免的。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "importance": 0.6097,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+          "kind": "media",
+          "published_at": "2026-12-06T21:03:40+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "506897dade422ccdb2ee",
+      "title": "总检察长托德·布兰奇（Todd Blanche）认为英伟达没有犯下任何罪行",
+      "summary": "美国司法部长在多个周日新闻节目中出镜为英伟达辩护。",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "importance": 0.6061,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+          "kind": "media",
+          "published_at": "2026-12-06T20:29:22+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "d603a7defdf355146933",
+      "title": "喜迎2027年——将1–3张照片制作成10秒钟的元旦AI视频",
+      "summary": "文章网址：https://welcome2027.org/评论网址：https://news.ycombinator.com/item?id=50791523积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T05:37:50+00:00",
+      "importance": 0.5982,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://welcome2027.org",
+          "kind": "social",
+          "published_at": "2026-12-07T05:37:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "5c70742f02ae298190ef",
+      "title": "Show HN：Agent-keyring – 我的AI代理需要我手动批准才能接触生产环境",
+      "summary": "文章网址：https://github.com/Skyxu-001/agent-keyring评论网址：https://news.ycombinator.com/item?id=50791445积分：2 #评论：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-07T05:25:09+00:00",
+      "importance": 0.5969,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/Skyxu-001/agent-keyring",
+          "kind": "social",
+          "published_at": "2026-12-07T05:25:09+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "53fe16972fed55a26a11",
+      "title": "埃里克·S·雷蒙德：黄仁勋被“拿下”是因为开源人工智能",
+      "summary": "文章网址：https://twitter.com/esrtweet/status/2129681978777600207评论网址：https://news.ycombinator.com/item?id=50791415积分：7 # 评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T05:20:21+00:00",
+      "importance": 0.5964,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+          "kind": "social",
+          "published_at": "2026-12-07T05:20:21+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "ea1ea82aff364a7e6d64",
+      "title": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹",
+      "summary": "位于布鲁克林红钩区的非营利艺术场所Pioneer Works在举办Palantir的假日派对后，正面临强烈的抵制，并被迫道歉。包括DJ Haram等驻场艺术家在内的数十位艺术家已",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-05T22:49:05+00:00",
+      "importance": 0.5957,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "kind": "media",
+          "published_at": "2026-12-05T22:49:05+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "21cd6754be185dec960e",
+      "title": "美国联邦调查局公布了102个与人工智能自动化网络攻击有关的IP地址",
+      "summary": "文章网址：https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government评论网址：https://news.ycombinator.com/item?id=50791373积分：2评论数：1",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T05:12:43+00:00",
+      "importance": 0.5956,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
+          "kind": "social",
+          "published_at": "2026-12-07T05:12:43+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "9998797db63e8ef0fc16",
+      "title": "我们为什么害怕人工智能？",
+      "summary": "文章网址：https://blog.a7ul.com/why-do-we-fear-ai.html评论网址：https://news.ycombinator.com/item?id=50791305积分：5 # 评论数：2",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T05:01:00+00:00",
+      "importance": 0.5944,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://blog.a7ul.com/why-do-we-fear-ai.html",
+          "kind": "social",
+          "published_at": "2026-12-07T05:01:00+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a49eccbfcf719c7f0c29",
+      "title": "Linux 7.4-Rc6 发布，包含大量 AI 漏洞修复",
+      "summary": "文章网址：https://www.phoronix.com/news/Linux-7.4-rc6评论网址：https://news.ycombinator.com/item?id=50791103积分：1 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T04:32:50+00:00",
+      "importance": 0.5915,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
+          "kind": "social",
+          "published_at": "2026-12-07T04:32:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "3b967ec027bebd525928",
+      "title": "随着人工智能改变音乐，YouTube如何保护和奖励艺术家",
+      "summary": "文章网址：https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/评论网址：https://news.ycombinator.com/item?id=50790991积分：3 # 评论：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T04:16:12+00:00",
+      "importance": 0.5897,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections",
+          "kind": "social",
+          "published_at": "2026-12-07T04:16:12+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "b5785d1f3eccbc586232",
+      "title": "Show HN：SplitNest – 为人工智能编码代理打造的Windows终端工作空间",
+      "summary": "文章网址：https://github.com/chafian/splitnest评论网址：https://news.ycombinator.com/item?id=50790978积分：1 # 评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-07T04:13:47+00:00",
+      "importance": 0.5895,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://github.com/chafian/splitnest",
+          "kind": "social",
+          "published_at": "2026-12-07T04:13:47+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "761da00ec8c2d555484f",
+      "title": "Show HN：HackTheNews.app v3 – 新闻和研究论文AI摘要等",
+      "summary": "文章网址： https://hackthenews.app/ 评论网址： https://news.ycombinator.com/item?id=50790961 得分：1 # 评论数：0",
+      "analysis": "这项进展为研究与开发提供了新线索，仍需结合论文、代码和独立复现判断价值。",
+      "category": "研究与开源",
+      "published_at": "2026-12-07T04:11:50+00:00",
+      "importance": 0.5893,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://hackthenews.app",
+          "kind": "social",
+          "published_at": "2026-12-07T04:11:50+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "a10561e4f1700fb8c7af",
+      "title": "美国各州要求公司在裁员时承认人工智能正在取代您的工作",
+      "summary": "文章网址：https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895评论网址：https://news.ycombinator.com/item?id=50790529积分：3 # 评论数：0",
+      "analysis": "这项动态可能影响模型能力或产品体验，后续应关注实际开放范围与用户反馈。",
+      "category": "模型与产品",
+      "published_at": "2026-12-07T03:09:16+00:00",
+      "importance": 0.5828,
+      "sources": [
+        {
+          "name": "Hacker News AI",
+          "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
+          "kind": "social",
+          "published_at": "2026-12-07T03:09:16+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    },
+    {
+      "id": "c8965f9fc3a845c3f397",
+      "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+      "analysis": "这项动态可能影响 AI 的治理和使用边界，后续应关注正式规则与执行细节。",
+      "category": "政策与安全",
+      "published_at": "2026-12-05T20:22:40+00:00",
+      "importance": 0.5804,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "kind": "media",
+          "published_at": "2026-12-05T20:22:40+00:00",
+          "primary": false
+        }
+      ],
+      "follow_up_to": null
+    }
+  ],
+  "audio_url": "audio/2026-12-07.wav?v=1796625964610866800",
+  "chapters": [
+    {
+      "news_id": "ada9c56cad5a09a248aa",
+      "title": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭其AI应用生成器",
+      "start_seconds": 14.16,
+      "duration_seconds": 22.0
+    },
+    {
+      "news_id": "2d5f451276cd678ec71e",
+      "title": "苹果公司可以为人工智能代理构建一个App Store",
+      "start_seconds": 36.16,
+      "duration_seconds": 32.52
+    },
+    {
+      "news_id": "4a2e47593504bf011e4e",
+      "title": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
+      "start_seconds": 68.68,
+      "duration_seconds": 25.42
+    },
+    {
+      "news_id": "37a15557d782a08091a4",
+      "title": "YouTube正在取消AI音乐的变现功能",
+      "start_seconds": 94.1,
+      "duration_seconds": 32.26
+    },
+    {
+      "news_id": "a8642312561aa06311d2",
+      "title": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛斥”",
+      "start_seconds": 126.36,
+      "duration_seconds": 17.18
+    },
+    {
+      "news_id": "506897dade422ccdb2ee",
+      "title": "总检察长托德·布兰奇（Todd Blanche）认为英伟达没有犯下任何罪行",
+      "start_seconds": 143.54,
+      "duration_seconds": 22.1
+    },
+    {
+      "news_id": "d603a7defdf355146933",
+      "title": "喜迎2027年——将1–3张照片制作成10秒钟的元旦AI视频",
+      "start_seconds": 165.64,
+      "duration_seconds": 34.84
+    },
+    {
+      "news_id": "5c70742f02ae298190ef",
+      "title": "Show HN：Agent-keyring – 我的AI代理需要我手动批准才能接触生产环境",
+      "start_seconds": 200.48,
+      "duration_seconds": 38.94
+    },
+    {
+      "news_id": "53fe16972fed55a26a11",
+      "title": "埃里克·S·雷蒙德：黄仁勋被“拿下”是因为开源人工智能",
+      "start_seconds": 239.42,
+      "duration_seconds": 39.3
+    },
+    {
+      "news_id": "ea1ea82aff364a7e6d64",
+      "title": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹",
+      "start_seconds": 278.72,
+      "duration_seconds": 31.84
+    },
+    {
+      "news_id": "21cd6754be185dec960e",
+      "title": "美国联邦调查局公布了102个与人工智能自动化网络攻击有关的IP地址",
+      "start_seconds": 310.56,
+      "duration_seconds": 48.12
+    },
+    {
+      "news_id": "9998797db63e8ef0fc16",
+      "title": "我们为什么害怕人工智能？",
+      "start_seconds": 358.68,
+      "duration_seconds": 35.6
+    },
+    {
+      "news_id": "a49eccbfcf719c7f0c29",
+      "title": "Linux 7.4-Rc6 发布，包含大量 AI 漏洞修复",
+      "start_seconds": 394.28,
+      "duration_seconds": 38.12
+    },
+    {
+      "news_id": "3b967ec027bebd525928",
+      "title": "随着人工智能改变音乐，YouTube如何保护和奖励艺术家",
+      "start_seconds": 432.4,
+      "duration_seconds": 40.04
+    },
+    {
+      "news_id": "b5785d1f3eccbc586232",
+      "title": "Show HN：SplitNest – 为人工智能编码代理打造的Windows终端工作空间",
+      "start_seconds": 472.44,
+      "duration_seconds": 36.86
+    },
+    {
+      "news_id": "761da00ec8c2d555484f",
+      "title": "Show HN：HackTheNews.app v3 – 新闻和研究论文AI摘要等",
+      "start_seconds": 509.3,
+      "duration_seconds": 34.34
+    },
+    {
+      "news_id": "a10561e4f1700fb8c7af",
+      "title": "美国各州要求公司在裁员时承认人工智能正在取代您的工作",
+      "start_seconds": 543.64,
+      "duration_seconds": 47.62
+    },
+    {
+      "news_id": "c8965f9fc3a845c3f397",
+      "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "start_seconds": 591.26,
+      "duration_seconds": 26.0
+    }
+  ]
+}
